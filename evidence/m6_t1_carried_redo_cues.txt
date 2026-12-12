@@ -1,0 +1,11 @@
+# operator cues shown by tools/capture_m2.py (PC time, 2026-12-13)
+00:58:08.825 sent: infer
+00:58:09.255 sent: infer log on
+00:58:12.141 cue: C01: walk normally (20 s)
+00:58:32.152 cue: stop
+00:58:41.128 sent: infer log off
+00:58:41.535 sent: infer
+00:58:41.965 sent: ui
+00:58:42.342 sent: log 40
+00:58:43.027 sent: diag mem
+00:58:43.450 sent: version
