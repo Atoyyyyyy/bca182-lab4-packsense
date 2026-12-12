@@ -1,0 +1,571 @@
+23:08:47.390 > [win] n=1051 t_end=530779 valid=1 raw=STILL base=ACCESS p=0.638,0.000,0.000,0.362 state=STILL conf=0.564 unc=0 fault=0x0 bad=0/0 t_feat_us=4668 t_inf_us=124 lat_ms=20
+23:08:47.888 > [win] n=1052 t_end=531279 valid=1 raw=STILL base=ACCESS p=0.713,0.000,0.000,0.287 state=STILL conf=0.643 unc=0 fault=0x0 bad=0/0 t_feat_us=4666 t_inf_us=124 lat_ms=21
+23:08:48.400 > [win] n=1053 t_end=531779 valid=1 raw=STILL base=ACCESS p=0.718,0.000,0.000,0.282 state=STILL conf=0.690 unc=0 fault=0x0 bad=0/0 t_feat_us=4658 t_inf_us=124 lat_ms=20
+23:08:48.910 > [win] n=1054 t_end=532279 valid=1 raw=STILL base=ACCESS p=0.731,0.000,0.000,0.269 state=STILL conf=0.721 unc=0 fault=0x0 bad=0/0 t_feat_us=4661 t_inf_us=124 lat_ms=20
+23:08:49.410 > [win] n=1055 t_end=532779 valid=1 raw=STILL base=ACCESS p=0.773,0.000,0.000,0.227 state=STILL conf=0.741 unc=0 fault=0x0 bad=0/0 t_feat_us=4667 t_inf_us=124 lat_ms=20
+23:08:49.920 > [win] n=1056 t_end=533279 valid=1 raw=STILL base=ACCESS p=0.705,0.000,0.000,0.295 state=STILL conf=0.736 unc=0 fault=0x0 bad=0/0 t_feat_us=4660 t_inf_us=124 lat_ms=21
+23:08:50.417 > [win] n=1057 t_end=533779 valid=1 raw=STILL base=ACCESS p=0.646,0.000,0.000,0.354 state=STILL conf=0.708 unc=0 fault=0x0 bad=0/0 t_feat_us=4674 t_inf_us=124 lat_ms=20
+23:08:50.912 > 
+23:08:50.912 > 
+23:08:50.912 > === PackSense 0.5.0-m5 (git 2b022d6) built Dec 12 2026 22:17:50 ===
+23:08:50.912 > [boot] board: RT-Spark HW1.1 | MCU dev_id=0x413 rev_id=0x101f flash=1024 KB
+23:08:50.913 > [boot] reset cause: PIN (RCC_CSR=0x04000000)
+23:08:50.913 > [boot] clock source: HSE 8 MHz crystal -> PLL
+23:08:50.913 > [boot] RCC: SWS=PLL PLLSRC=HSE M=8 N=336 P=2 Q=7 flash_latency=5 WS
+23:08:50.913 > [boot] clocks (computed, HSE_VALUE=8000000): SYSCLK=168000000 HCLK=168000000 PCLK1=42000000 PCLK2=84000000 Hz
+23:08:50.973 > [boot] HAL init OK: HAL v1.8.5, HAL tick on TIM6 (prio 4), NVIC grouping 4
+23:08:50.973 > [boot] FPU: CPACR CP10/CP11=full access
+23:08:50.973 > [boot] FreeRTOS V11.1.0: tick 1000 Hz, heap 40960 B (heap_4, 40944 B usable), max syscall prio 5
+23:08:50.973 > [boot] CCM RAM: 47848 of 65536 B used (.ccmram)
+23:08:50.974 > [boot] starting scheduler
+23:08:50.974 > [selftest] t=0 boot self-test
+23:08:50.974 > [cli] ready, type 'help'
+23:08:50.974 > > [rtos] scheduler started, first task running at tick 0
+23:08:51.099 > [log] event log: 519 records, next slot 519, boot 32
+23:08:51.349 > [selftest] LCD        OK
+23:08:51.473 > [selftest] IMU        OK
+23:08:51.722 > [selftest] ALS/PS     OK
+23:08:51.722 > [selftest] AHT        OK
+23:08:51.722 > [selftest] RTC        OK LSE time unset
+23:08:51.722 > [selftest] SPI flash  OK 8192 KB
+23:08:51.722 > [selftest] LED matrix OK
+23:08:51.724 > [selftest] SD card    absent
+23:08:51.724 > [selftest] Codec      OK
+23:08:52.754 > [selftest] Wi-Fi      OK 2.1.0-a7a0 off
+23:08:52.754 > [selftest] Model      OK 688210ce
+23:08:52.754 > [selftest] t=1788 boot: 10 OK, 1 absent, 0 FAIL (mask 0x000) in 1788 ms
+23:08:52.754 > [event] seq=584 t=1789 rtc-unset boot=32 BOOT mode=BOOT state=- conf=0 a=67108864 b=0
+23:08:54.791 > [wdg] t=3789 IWDG started: timeout 4000 ms, check-in window 2000 ms, 7 tasks
+23:08:54.791 > [mode] t=3789 BOOT -> RUN
+23:08:54.791 > [event] seq=585 t=3789 rtc-unset boot=32 MODE mode=RUN state=- conf=0 a=1 b=0
+23:08:54.852 > infer log off
+23:08:54.913 > > [event] seq=586 t=5792 rtc-unset boot=32 STATE mode=RUN state=STILL conf=85 a=0 b=0
+23:08:58.763 > [event] seq=587 t=7784 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=66 a=0 b=0
+23:08:58.763 > [event] seq=588 t=7784 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=66 a=0 b=0
+23:08:59.638 > ui
+23:08:59.700 > [ui] mode RUN, alarm off, muted no, climate ok, lcd ok; window-close -> feedback over 6 windows: median 20 ms p95 28 ms max 28 ms
+23:08:59.700 > > alarm test
+23:09:00.072 > > [ui] t=9113 alarm raised by `alarm test` (no detection; acknowledge with a key)
+23:09:01.997 > [ui] t=11014 alarm acknowledged with UP after 1901 ms
+23:09:01.997 > [key] t=11041 UP press edge=10958 settled=11014 edge_to_feedback_ms=83
+23:09:01.997 > [event] seq=589 t=11014 rtc-unset boot=32 ACK mode=RUN state=ACCESS conf=0 a=1901 b=0
+23:09:02.186 > [key] t=11221 UP release held=207 edge=11156 action=after_ack edge_to_action_ms=65
+23:09:04.766 > [event] seq=590 t=13784 rtc-unset boot=32 STATE mode=RUN state=STILL conf=61 a=0 b=0
+23:09:05.478 > alarm test
+23:09:05.542 > > [ui] t=14549 alarm raised by `alarm test` (no detection; acknowledge with a key)
+23:09:06.434 > [ui] t=15464 alarm acknowledged with UP after 915 ms
+23:09:06.496 > [key] t=15491 UP press edge=15433 settled=15464 edge_to_feedback_ms=58
+23:09:06.496 > [event] seq=591 t=15464 rtc-unset boot=32 ACK mode=RUN state=ACCESS conf=0 a=915 b=0
+23:09:06.618 > [key] t=15671 UP release held=207 edge=15617 action=after_ack edge_to_action_ms=54
+23:09:06.808 > [event] seq=592 t=15784 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=62 a=0 b=0
+23:09:06.808 > [event] seq=593 t=15784 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=62 a=0 b=0
+23:09:09.246 > [event] seq=594 t=18284 rtc-unset boot=32 STATE mode=RUN state=STILL conf=60 a=0 b=0
+23:09:09.553 > alarm test
+23:09:09.617 > > [ui] t=18649 alarm raised by `alarm test` (no detection; acknowledge with a key)
+23:09:10.732 > [event] seq=595 t=19784 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=51 a=0 b=0
+23:09:10.792 > [event] seq=596 t=19784 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=51 a=0 b=0
+23:09:10.792 > [ui] t=19814 alarm acknowledged with UP after 1165 ms
+23:09:10.792 > [key] t=19841 UP press edge=19774 settled=19814 edge_to_feedback_ms=67
+23:09:10.855 > [event] seq=597 t=19814 rtc-unset boot=32 ACK mode=RUN state=ACCESS conf=0 a=1165 b=0
+23:09:10.979 > [key] t=20021 UP release held=207 edge=19945 action=after_ack edge_to_action_ms=76
+23:09:13.390 > alarm test
+23:09:13.454 > > [ui] t=22499 alarm raised by `alarm test` (no detection; acknowledge with a key)
+23:09:13.753 > [event] seq=598 t=22784 rtc-unset boot=32 STATE mode=RUN state=STILL conf=59 a=0 b=0
+23:09:14.560 > [ui] t=23564 alarm acknowledged with UP after 1065 ms
+23:09:14.560 > [key] t=23591 UP press edge=23497 settled=23564 edge_to_feedback_ms=94
+23:09:14.560 > [event] seq=599 t=23564 rtc-unset boot=32 ACK mode=RUN state=ACCESS conf=0 a=1065 b=0
+23:09:14.683 > [key] t=23721 UP release held=157 edge=23677 action=after_ack edge_to_action_ms=44
+23:09:15.306 > [event] seq=600 t=24284 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=62 a=0 b=0
+23:09:15.306 > [event] seq=601 t=24284 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=62 a=0 b=0
+23:09:17.017 > alarm test
+23:09:17.017 > > [ui] t=26099 alarm raised by `alarm test` (no detection; acknowledge with a key)
+23:09:17.260 > [event] seq=602 t=26284 rtc-unset boot=32 STATE mode=RUN state=STILL conf=58 a=0 b=0
+23:09:18.269 > [ui] t=27314 alarm acknowledged with UP after 1215 ms
+23:09:18.332 > [key] t=27341 UP press edge=27254 settled=27314 edge_to_feedback_ms=87
+23:09:18.332 > [event] seq=603 t=27314 rtc-unset boot=32 ACK mode=RUN state=ACCESS conf=0 a=1215 b=0
+23:09:18.455 > [key] t=27471 UP release held=157 edge=27412 action=after_ack edge_to_action_ms=59
+23:09:18.765 > [event] seq=604 t=27784 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=79 a=0 b=0
+23:09:18.765 > [event] seq=605 t=27784 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=79 a=0 b=0
+23:09:21.282 > [event] seq=606 t=30284 rtc-unset boot=32 STATE mode=RUN state=STILL conf=48 a=0 b=0
+23:09:22.169 > alarm test
+23:09:22.169 > > [ui] t=31249 alarm raised by `alarm test` (no detection; acknowledge with a key)
+23:09:23.289 > [event] seq=607 t=32284 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=52 a=0 b=0
+23:09:23.289 > [event] seq=608 t=32284 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=52 a=0 b=0
+23:09:23.598 > [ui] t=32634 alarm acknowledged with UP after 1385 ms
+23:09:23.660 > [key] t=32661 UP press edge=32556 settled=32634 edge_to_feedback_ms=105
+23:09:23.660 > [event] seq=609 t=32634 rtc-unset boot=32 ACK mode=RUN state=ACCESS conf=0 a=1385 b=0
+23:09:23.786 > [key] t=32791 UP release held=157 edge=32722 action=after_ack edge_to_action_ms=69
+23:09:26.278 > [event] seq=610 t=35284 rtc-unset boot=32 STATE mode=RUN state=STILL conf=42 a=0 b=0
+23:09:26.876 > alarm test
+23:09:26.939 > > [ui] t=35949 alarm raised by `alarm test` (no detection; acknowledge with a key)
+23:09:27.745 > [event] seq=611 t=36784 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=59 a=0 b=0
+23:09:27.745 > [event] seq=612 t=36784 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=59 a=0 b=0
+23:09:28.179 > [ui] t=37184 alarm acknowledged with UP after 1235 ms
+23:09:28.179 > [key] t=37211 UP press edge=37141 settled=37184 edge_to_feedback_ms=70
+23:09:28.179 > [event] seq=613 t=37184 rtc-unset boot=32 ACK mode=RUN state=ACCESS conf=0 a=1235 b=0
+23:09:28.366 > [key] t=37379 UP release held=195 edge=37306 action=after_ack edge_to_action_ms=73
+23:09:30.862 > alarm test
+23:09:30.925 > > [ui] t=39949 alarm raised by `alarm test` (no detection; acknowledge with a key)
+23:09:32.280 > [ui] t=41284 alarm acknowledged with UP after 1335 ms
+23:09:32.280 > [key] t=41312 UP press edge=41217 settled=41284 edge_to_feedback_ms=95
+23:09:32.280 > [event] seq=614 t=41284 rtc-unset boot=32 ACK mode=RUN state=ACCESS conf=0 a=1335 b=0
+23:09:32.466 > [key] t=41457 UP release held=173 edge=41403 action=after_ack edge_to_action_ms=54
+23:09:34.567 > alarm test
+23:09:34.630 > > [ui] t=43663 alarm raised by `alarm test` (no detection; acknowledge with a key)
+23:09:35.920 > [ui] t=44964 alarm acknowledged with UP after 1301 ms
+23:09:35.975 > [key] t=44991 UP press edge=44887 settled=44964 edge_to_feedback_ms=104
+23:09:35.975 > [event] seq=615 t=44964 rtc-unset boot=32 ACK mode=RUN state=ACCESS conf=0 a=1301 b=0
+23:09:36.091 > [key] t=45121 UP release held=157 edge=45056 action=after_ack edge_to_action_ms=65
+23:09:38.231 > alarm test
+23:09:38.293 > > [ui] t=47349 alarm raised by `alarm test` (no detection; acknowledge with a key)
+23:09:39.287 > [ui] t=48314 alarm acknowledged with UP after 965 ms
+23:09:39.349 > [key] t=48341 UP press edge=48275 settled=48314 edge_to_feedback_ms=66
+23:09:39.349 > [event] seq=616 t=48314 rtc-unset boot=32 ACK mode=RUN state=ACCESS conf=0 a=965 b=0
+23:09:39.536 > [key] t=48571 UP release held=257 edge=48494 action=after_ack edge_to_action_ms=77
+23:09:42.293 > [event] seq=617 t=51284 rtc-unset boot=32 STATE mode=RUN state=STILL conf=57 a=0 b=0
+23:09:46.668 > [key] t=55693 LEFT press edge=55641 settled=55679 edge_to_feedback_ms=52
+23:09:47.480 > [mode] t=56479 RUN -> GUARD
+23:09:47.480 > [key] t=56507 LEFT release held=800 edge=56447 action=arm edge_to_action_ms=60
+23:09:47.480 > [event] seq=618 t=56479 rtc-unset boot=32 MODE mode=GUARD state=- conf=0 a=2 b=1
+23:09:48.261 > [ui] t=57284 GUARD alarm: ACCESS (conf 77 %)
+23:09:48.261 > [event] seq=619 t=57284 rtc-unset boot=32 STATE mode=GUARD state=ACCESS conf=77 a=0 b=0
+23:09:48.261 > [event] seq=620 t=57284 rtc-unset boot=32 ACCESS mode=GUARD state=ACCESS conf=77 a=1 b=0
+23:09:49.729 > [ui] t=58734 alarm acknowledged with UP after 1450 ms
+23:09:49.729 > [key] t=58761 UP press edge=58683 settled=58734 edge_to_feedback_ms=78
+23:09:49.729 > [event] seq=621 t=58734 rtc-unset boot=32 ACK mode=GUARD state=ACCESS conf=0 a=1450 b=0
+23:09:49.857 > [key] t=58879 UP release held=145 edge=58841 action=after_ack edge_to_action_ms=38
+23:09:52.774 > [event] seq=622 t=61784 rtc-unset boot=32 STATE mode=GUARD state=STILL conf=42 a=0 b=0
+23:09:54.644 > [key] t=63644 LEFT press edge=63561 settled=63630 edge_to_feedback_ms=83
+23:09:55.367 > [key] t=64379 LEFT release held=749 edge=64330 action=none edge_to_action_ms=49
+23:09:56.241 > [ui] t=65285 GUARD alarm: ACCESS (conf 81 %)
+23:09:56.305 > [event] seq=623 t=65285 rtc-unset boot=32 STATE mode=GUARD state=ACCESS conf=81 a=0 b=0
+23:09:56.305 > [event] seq=624 t=65285 rtc-unset boot=32 ACCESS mode=GUARD state=ACCESS conf=81 a=1 b=0
+23:09:57.428 > [ui] t=66434 alarm acknowledged with UP after 1149 ms
+23:09:57.428 > [key] t=66461 UP press edge=66396 settled=66434 edge_to_feedback_ms=65
+23:09:57.428 > [event] seq=625 t=66434 rtc-unset boot=32 ACK mode=GUARD state=ACCESS conf=0 a=1149 b=0
+23:09:57.552 > [key] t=66591 UP release held=157 edge=66541 action=after_ack edge_to_action_ms=50
+23:09:58.296 > [key] t=67321 LEFT press edge=67237 settled=67307 edge_to_feedback_ms=84
+23:09:58.957 > [key] t=67979 LEFT release held=672 edge=67928 action=none edge_to_action_ms=51
+23:10:00.635 > [key] t=69644 LEFT press edge=69588 settled=69630 edge_to_feedback_ms=56
+23:10:01.318 > [key] t=70329 LEFT release held=699 edge=70276 action=none edge_to_action_ms=53
+23:10:02.488 > [key] t=71494 LEFT press edge=71403 settled=71480 edge_to_feedback_ms=91
+23:10:03.492 > [mode] t=72529 GUARD -> RUN
+23:10:03.558 > [key] t=72557 LEFT release held=1049 edge=72467 action=disarm edge_to_action_ms=90
+23:10:03.558 > [event] seq=626 t=72529 rtc-unset boot=32 MODE mode=RUN state=- conf=0 a=1 b=2
+23:10:06.275 > [event] seq=627 t=75285 rtc-unset boot=32 STATE mode=RUN state=STILL conf=56 a=0 b=0
+23:10:08.554 > [key] t=77594 LEFT press edge=77541 settled=77580 edge_to_feedback_ms=53
+23:10:09.681 > [mode] t=78679 RUN -> GUARD
+23:10:09.681 > [key] t=78707 LEFT release held=1099 edge=78616 action=arm edge_to_action_ms=91
+23:10:09.681 > [event] seq=628 t=78679 rtc-unset boot=32 MODE mode=GUARD state=- conf=0 a=2 b=1
+23:10:10.242 > [ui] t=79285 GUARD alarm: ACCESS (conf 71 %)
+23:10:10.305 > [event] seq=629 t=79285 rtc-unset boot=32 STATE mode=GUARD state=ACCESS conf=71 a=0 b=0
+23:10:10.305 > [event] seq=630 t=79285 rtc-unset boot=32 ACCESS mode=GUARD state=ACCESS conf=71 a=1 b=0
+23:10:11.483 > [ui] t=80534 alarm acknowledged with UP after 1249 ms
+23:10:11.544 > [key] t=80561 UP press edge=80495 settled=80534 edge_to_feedback_ms=66
+23:10:11.544 > [event] seq=631 t=80534 rtc-unset boot=32 ACK mode=GUARD state=ACCESS conf=0 a=1249 b=0
+23:10:11.667 > [key] t=80691 UP release held=157 edge=80639 action=after_ack edge_to_action_ms=52
+23:10:13.773 > [event] seq=632 t=82784 rtc-unset boot=32 STATE mode=GUARD state=STILL conf=47 a=0 b=0
+23:10:16.093 > [key] t=85143 LEFT press edge=85087 settled=85129 edge_to_feedback_ms=56
+23:10:17.148 > [mode] t=86179 GUARD -> RUN
+23:10:17.210 > [key] t=86207 LEFT release held=1050 edge=86117 action=disarm edge_to_action_ms=90
+23:10:17.210 > [event] seq=633 t=86179 rtc-unset boot=32 MODE mode=RUN state=- conf=0 a=1 b=2
+23:10:17.770 > [event] seq=634 t=86784 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=72 a=0 b=0
+23:10:17.770 > [event] seq=635 t=86784 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=72 a=0 b=0
+23:10:19.757 > [event] seq=636 t=88784 rtc-unset boot=32 STATE mode=RUN state=STILL conf=52 a=0 b=0
+23:10:23.293 > [key] t=92298 LEFT press edge=92203 settled=92279 edge_to_feedback_ms=95
+23:10:24.476 > [mode] t=93494 RUN -> GUARD
+23:10:24.476 > [key] t=93522 LEFT release held=1215 edge=93414 action=arm edge_to_action_ms=108
+23:10:24.539 > [event] seq=637 t=93494 rtc-unset boot=32 MODE mode=GUARD state=- conf=0 a=2 b=1
+23:10:24.787 > [ui] t=93784 GUARD alarm: ACCESS (conf 62 %)
+23:10:24.787 > [event] seq=638 t=93784 rtc-unset boot=32 STATE mode=GUARD state=ACCESS conf=62 a=0 b=0
+23:10:24.787 > [event] seq=639 t=93784 rtc-unset boot=32 ACCESS mode=GUARD state=ACCESS conf=62 a=1 b=0
+23:10:25.847 > [ui] t=94884 alarm acknowledged with UP after 1100 ms
+23:10:25.910 > [key] t=94911 UP press edge=94835 settled=94884 edge_to_feedback_ms=76
+23:10:25.910 > [event] seq=640 t=94884 rtc-unset boot=32 ACK mode=GUARD state=ACCESS conf=0 a=1100 b=0
+23:10:26.034 > [key] t=95041 UP release held=157 edge=94989 action=after_ack edge_to_action_ms=52
+23:10:28.763 > [event] seq=641 t=97784 rtc-unset boot=32 STATE mode=GUARD state=STILL conf=56 a=0 b=0
+23:10:31.183 > [key] t=100193 LEFT press edge=100146 settled=100179 edge_to_feedback_ms=47
+23:10:32.102 > [mode] t=101129 GUARD -> RUN
+23:10:32.166 > [key] t=101157 LEFT release held=950 edge=101083 action=disarm edge_to_action_ms=74
+23:10:32.166 > [event] seq=642 t=101129 rtc-unset boot=32 MODE mode=RUN state=- conf=0 a=1 b=2
+23:10:32.778 > [event] seq=643 t=101784 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=78 a=0 b=0
+23:10:32.778 > [event] seq=644 t=101784 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=78 a=0 b=0
+23:10:34.794 > [event] seq=645 t=103784 rtc-unset boot=32 STATE mode=RUN state=STILL conf=43 a=0 b=0
+23:10:36.607 > [key] t=105594 LEFT press edge=105547 settled=105580 edge_to_feedback_ms=47
+23:10:37.547 > [mode] t=106579 RUN -> GUARD
+23:10:37.610 > [key] t=106607 LEFT release held=999 edge=106544 action=arm edge_to_action_ms=63
+23:10:37.610 > [event] seq=646 t=106579 rtc-unset boot=32 MODE mode=GUARD state=- conf=0 a=2 b=1
+23:10:38.291 > [ui] t=107285 GUARD alarm: ACCESS (conf 57 %)
+23:10:38.291 > [event] seq=647 t=107285 rtc-unset boot=32 STATE mode=GUARD state=ACCESS conf=57 a=0 b=0
+23:10:38.291 > [event] seq=648 t=107285 rtc-unset boot=32 ACCESS mode=GUARD state=ACCESS conf=57 a=1 b=0
+23:10:39.166 > [ui] t=108184 alarm acknowledged with UP after 899 ms
+23:10:39.166 > [key] t=108211 UP press edge=108146 settled=108184 edge_to_feedback_ms=65
+23:10:39.227 > [event] seq=649 t=108184 rtc-unset boot=32 ACK mode=GUARD state=ACCESS conf=0 a=899 b=0
+23:10:39.289 > [key] t=108329 UP release held=145 edge=108294 action=after_ack edge_to_action_ms=35
+23:10:41.286 > [event] seq=650 t=110284 rtc-unset boot=32 STATE mode=GUARD state=STILL conf=56 a=0 b=0
+23:10:44.957 > [key] t=114007 LEFT press edge=113961 settled=113993 edge_to_feedback_ms=46
+23:10:45.895 > [mode] t=114943 GUARD -> RUN
+23:10:45.955 > [key] t=114971 LEFT release held=950 edge=114872 action=disarm edge_to_action_ms=99
+23:10:45.955 > [event] seq=651 t=114943 rtc-unset boot=32 MODE mode=RUN state=- conf=0 a=1 b=2
+23:10:47.290 > [event] seq=652 t=116284 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=50 a=0 b=0
+23:10:47.290 > [event] seq=653 t=116284 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=50 a=0 b=0
+23:10:48.777 > [event] seq=654 t=117784 rtc-unset boot=32 STATE mode=RUN state=STILL conf=69 a=0 b=0
+23:10:50.211 > [key] t=119207 LEFT press edge=119155 settled=119193 edge_to_feedback_ms=52
+23:10:51.413 > [mode] t=120429 RUN -> GUARD
+23:10:51.413 > [key] t=120457 LEFT release held=1236 edge=120393 action=arm edge_to_action_ms=64
+23:10:51.478 > [event] seq=655 t=120429 rtc-unset boot=32 MODE mode=GUARD state=- conf=0 a=2 b=1
+23:10:52.264 > [ui] t=121285 GUARD alarm: ACCESS (conf 55 %)
+23:10:52.264 > [event] seq=656 t=121285 rtc-unset boot=32 STATE mode=GUARD state=ACCESS conf=55 a=0 b=0
+23:10:52.264 > [event] seq=657 t=121285 rtc-unset boot=32 ACCESS mode=GUARD state=ACCESS conf=55 a=1 b=0
+23:10:53.258 > [ui] t=122284 alarm acknowledged with UP after 999 ms
+23:10:53.320 > [key] t=122312 UP press edge=122215 settled=122284 edge_to_feedback_ms=97
+23:10:53.320 > [event] seq=658 t=122284 rtc-unset boot=32 ACK mode=GUARD state=ACCESS conf=0 a=999 b=0
+23:10:53.443 > [key] t=122457 UP release held=173 edge=122386 action=after_ack edge_to_action_ms=71
+23:10:55.308 > [event] seq=659 t=124284 rtc-unset boot=32 STATE mode=GUARD state=STILL conf=51 a=0 b=0
+23:10:57.726 > [key] t=126743 LEFT press edge=126650 settled=126729 edge_to_feedback_ms=93
+23:10:58.751 > [mode] t=127784 GUARD -> RUN
+23:10:58.816 > [key] t=127813 LEFT release held=1055 edge=127734 action=disarm edge_to_action_ms=79
+23:10:58.816 > [event] seq=660 t=127784 rtc-unset boot=32 MODE mode=RUN state=- conf=0 a=1 b=2
+23:10:59.260 > [event] seq=661 t=128284 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=60 a=0 b=0
+23:10:59.260 > [event] seq=662 t=128284 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=60 a=0 b=0
+23:11:01.275 > [event] seq=663 t=130284 rtc-unset boot=32 STATE mode=RUN state=STILL conf=59 a=0 b=0
+23:11:04.380 > [key] t=133393 LEFT press edge=133320 settled=133379 edge_to_feedback_ms=73
+23:11:05.371 > [mode] t=134379 RUN -> GUARD
+23:11:05.371 > [key] t=134407 LEFT release held=1000 edge=134306 action=arm edge_to_action_ms=101
+23:11:05.371 > [event] seq=664 t=134379 rtc-unset boot=32 MODE mode=GUARD state=- conf=0 a=2 b=1
+23:11:06.298 > [event] seq=665 t=135284 rtc-unset boot=32 STATE mode=GUARD state=ACCESS conf=46 a=0 b=0
+23:11:07.292 > [event] seq=666 t=136284 rtc-unset boot=32 STATE mode=GUARD state=STILL conf=54 a=0 b=0
+23:11:10.585 > [key] t=139593 LEFT press edge=139512 settled=139579 edge_to_feedback_ms=81
+23:11:11.574 > [mode] t=140579 GUARD -> RUN
+23:11:11.574 > [key] t=140607 LEFT release held=1000 edge=140541 action=disarm edge_to_action_ms=66
+23:11:11.574 > [event] seq=667 t=140579 rtc-unset boot=32 MODE mode=RUN state=- conf=0 a=1 b=2
+23:11:12.255 > [event] seq=668 t=141284 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=78 a=0 b=0
+23:11:12.316 > [event] seq=669 t=141284 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=78 a=0 b=0
+23:11:14.310 > [event] seq=670 t=143284 rtc-unset boot=32 STATE mode=RUN state=STILL conf=41 a=0 b=0
+23:11:17.210 > [key] t=146207 LEFT press edge=146154 settled=146193 edge_to_feedback_ms=53
+23:11:18.149 > [mode] t=147143 RUN -> GUARD
+23:11:18.149 > [key] t=147171 LEFT release held=950 edge=147110 action=arm edge_to_action_ms=61
+23:11:18.150 > [event] seq=671 t=147143 rtc-unset boot=32 MODE mode=GUARD state=- conf=0 a=2 b=1
+23:11:18.764 > [ui] t=147784 GUARD alarm: ACCESS (conf 59 %)
+23:11:18.764 > [event] seq=672 t=147784 rtc-unset boot=32 STATE mode=GUARD state=ACCESS conf=59 a=0 b=0
+23:11:18.765 > [event] seq=673 t=147784 rtc-unset boot=32 ACCESS mode=GUARD state=ACCESS conf=59 a=1 b=0
+23:11:19.637 > [ui] t=148634 alarm acknowledged with UP after 850 ms
+23:11:19.637 > [key] t=148661 UP press edge=148587 settled=148634 edge_to_feedback_ms=74
+23:11:19.637 > [event] seq=674 t=148634 rtc-unset boot=32 ACK mode=GUARD state=ACCESS conf=0 a=850 b=0
+23:11:19.759 > [key] t=148791 UP release held=157 edge=148746 action=after_ack edge_to_action_ms=45
+23:11:21.800 > [event] seq=675 t=150784 rtc-unset boot=32 STATE mode=GUARD state=STILL conf=56 a=0 b=0
+23:11:24.042 > [key] t=153057 LEFT press edge=152967 settled=153043 edge_to_feedback_ms=90
+23:11:24.788 > [key] t=153793 LEFT release held=750 edge=153717 action=none edge_to_action_ms=76
+23:11:25.782 > [ui] t=154784 GUARD alarm: ACCESS (conf 54 %)
+23:11:25.782 > [event] seq=676 t=154784 rtc-unset boot=32 STATE mode=GUARD state=ACCESS conf=54 a=0 b=0
+23:11:25.782 > [event] seq=677 t=154784 rtc-unset boot=32 ACCESS mode=GUARD state=ACCESS conf=54 a=1 b=0
+23:11:26.785 > [ui] t=155834 alarm acknowledged with UP after 1050 ms
+23:11:26.850 > [key] t=155861 UP press edge=155794 settled=155834 edge_to_feedback_ms=67
+23:11:26.850 > [event] seq=678 t=155834 rtc-unset boot=32 ACK mode=GUARD state=ACCESS conf=0 a=1050 b=0
+23:11:26.966 > [key] t=155991 UP release held=157 edge=155948 action=after_ack edge_to_action_ms=43
+23:11:27.504 > [key] t=156543 LEFT press edge=156472 settled=156529 edge_to_feedback_ms=71
+23:11:28.368 > [mode] t=157380 GUARD -> RUN
+23:11:28.368 > [key] t=157408 LEFT release held=851 edge=157336 action=disarm edge_to_action_ms=72
+23:11:28.368 > [event] seq=679 t=157380 rtc-unset boot=32 MODE mode=RUN state=- conf=0 a=1 b=2
+23:11:31.305 > [event] seq=680 t=160284 rtc-unset boot=32 STATE mode=RUN state=STILL conf=50 a=0 b=0
+23:11:33.307 > [key] t=162343 LEFT press edge=162267 settled=162329 edge_to_feedback_ms=76
+23:11:34.428 > [mode] t=163430 RUN -> GUARD
+23:11:34.428 > [key] t=163458 LEFT release held=1101 edge=163386 action=arm edge_to_action_ms=72
+23:11:34.428 > [event] seq=681 t=163430 rtc-unset boot=32 MODE mode=GUARD state=- conf=0 a=2 b=1
+23:11:35.298 > [event] seq=682 t=164284 rtc-unset boot=32 STATE mode=GUARD state=ACCESS conf=42 a=0 b=0
+23:11:37.283 > [event] seq=683 t=166284 rtc-unset boot=32 STATE mode=GUARD state=STILL conf=65 a=0 b=0
+23:11:39.949 > [key] t=168993 LEFT press edge=168931 settled=168979 edge_to_feedback_ms=62
+23:11:41.189 > [mode] t=170179 GUARD -> RUN
+23:11:41.189 > [key] t=170207 LEFT release held=1200 edge=170113 action=disarm edge_to_action_ms=94
+23:11:41.189 > [event] seq=684 t=170179 rtc-unset boot=32 MODE mode=RUN state=- conf=0 a=1 b=2
+23:11:41.252 > [event] seq=685 t=170284 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=52 a=0 b=0
+23:11:41.314 > [event] seq=686 t=170284 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=52 a=0 b=0
+23:11:41.811 > [event] seq=687 t=170784 rtc-unset boot=32 STATE mode=RUN state=STILL conf=49 a=0 b=0
+23:11:42.306 > [event] seq=688 t=171284 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=55 a=0 b=0
+23:11:42.306 > [event] seq=689 t=171284 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=55 a=0 b=0
+23:11:43.798 > [event] seq=690 t=172784 rtc-unset boot=32 STATE mode=RUN state=STILL conf=64 a=0 b=0
+23:11:45.721 > [key] t=174757 LEFT press edge=174692 settled=174743 edge_to_feedback_ms=65
+23:11:46.670 > [mode] t=175693 RUN -> GUARD
+23:11:46.734 > [key] t=175721 LEFT release held=950 edge=175620 action=arm edge_to_action_ms=101
+23:11:46.734 > [event] seq=691 t=175693 rtc-unset boot=32 MODE mode=GUARD state=- conf=0 a=2 b=1
+23:11:51.003 > [key] t=179993 LEFT press edge=179907 settled=179979 edge_to_feedback_ms=86
+23:11:51.874 > [mode] t=180879 GUARD -> RUN
+23:11:51.874 > [key] t=180907 LEFT release held=900 edge=180819 action=disarm edge_to_action_ms=88
+23:11:51.876 > [event] seq=692 t=180879 rtc-unset boot=32 MODE mode=RUN state=- conf=0 a=1 b=2
+23:11:56.189 > [key] t=185193 LEFT press edge=185128 settled=185179 edge_to_feedback_ms=65
+23:11:57.183 > [mode] t=186229 RUN -> GUARD
+23:11:57.244 > [key] t=186257 LEFT release held=1050 edge=186195 action=arm edge_to_action_ms=62
+23:11:57.244 > [event] seq=693 t=186229 rtc-unset boot=32 MODE mode=GUARD state=- conf=0 a=2 b=1
+23:11:57.743 > [ui] t=186784 GUARD alarm: ACCESS (conf 54 %)
+23:11:57.805 > [event] seq=694 t=186784 rtc-unset boot=32 STATE mode=GUARD state=ACCESS conf=54 a=0 b=0
+23:11:57.805 > [event] seq=695 t=186784 rtc-unset boot=32 ACCESS mode=GUARD state=ACCESS conf=54 a=1 b=0
+23:11:59.075 > [ui] t=188084 alarm acknowledged with UP after 1300 ms
+23:11:59.075 > [key] t=188111 UP press edge=188026 settled=188084 edge_to_feedback_ms=85
+23:11:59.075 > [event] seq=696 t=188084 rtc-unset boot=32 ACK mode=GUARD state=ACCESS conf=0 a=1300 b=0
+23:11:59.202 > [key] t=188241 UP release held=157 edge=188171 action=after_ack edge_to_action_ms=70
+23:12:01.766 > [event] seq=697 t=190784 rtc-unset boot=32 STATE mode=GUARD state=STILL conf=58 a=0 b=0
+23:12:02.144 > [key] t=191143 LEFT press edge=191050 settled=191129 edge_to_feedback_ms=93
+23:12:02.991 > [mode] t=192029 GUARD -> RUN
+23:12:03.054 > [key] t=192057 LEFT release held=900 edge=191960 action=disarm edge_to_action_ms=97
+23:12:03.054 > [event] seq=698 t=192029 rtc-unset boot=32 MODE mode=RUN state=- conf=0 a=1 b=2
+23:12:03.759 > [event] seq=699 t=192784 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=71 a=0 b=0
+23:12:03.829 > [event] seq=700 t=192784 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=71 a=0 b=0
+23:12:05.755 > [event] seq=701 t=194784 rtc-unset boot=32 STATE mode=RUN state=STILL conf=39 a=0 b=0
+23:12:08.775 > [key] t=197798 DOWN press edge=197728 settled=197784 edge_to_feedback_ms=70
+23:12:09.586 > [ui] t=198629 buzzer muted
+23:12:09.650 > [key] t=198643 DOWN release held=845 edge=198593 action=mute edge_to_action_ms=50
+23:12:10.260 > [event] seq=702 t=199284 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=54 a=0 b=0
+23:12:10.324 > [event] seq=703 t=199284 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=54 a=0 b=0
+23:12:12.284 > [event] seq=704 t=201284 rtc-unset boot=32 STATE mode=RUN state=STILL conf=54 a=0 b=0
+23:12:13.342 > [key] t=202343 DOWN press edge=202284 settled=202329 edge_to_feedback_ms=59
+23:12:14.255 > [ui] t=203243 buzzer on
+23:12:14.255 > [key] t=203257 DOWN release held=914 edge=203185 action=unmute edge_to_action_ms=72
+23:12:14.820 > [event] seq=705 t=203784 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=54 a=0 b=0
+23:12:14.883 > [event] seq=706 t=203784 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=54 a=0 b=0
+23:12:16.801 > [event] seq=707 t=205784 rtc-unset boot=32 STATE mode=RUN state=STILL conf=50 a=0 b=0
+23:12:17.726 > [key] t=206743 DOWN press edge=206656 settled=206729 edge_to_feedback_ms=87
+23:12:18.827 > [ui] t=207829 buzzer muted
+23:12:18.827 > [key] t=207843 DOWN release held=1100 edge=207755 action=mute edge_to_action_ms=88
+23:12:23.201 > [key] t=212207 DOWN press edge=212144 settled=212193 edge_to_feedback_ms=63
+23:12:24.081 > [ui] t=213093 buzzer on
+23:12:24.081 > [key] t=213107 DOWN release held=900 edge=213050 action=unmute edge_to_action_ms=57
+23:12:24.770 > [event] seq=708 t=213784 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=51 a=0 b=0
+23:12:24.770 > [event] seq=709 t=213784 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=51 a=0 b=0
+23:12:26.781 > [event] seq=710 t=215784 rtc-unset boot=32 STATE mode=RUN state=STILL conf=66 a=0 b=0
+23:12:28.020 > [key] t=217057 DOWN press edge=216976 settled=217043 edge_to_feedback_ms=81
+23:12:29.075 > [ui] t=218093 buzzer muted
+23:12:29.075 > [key] t=218107 DOWN release held=1050 edge=218038 action=mute edge_to_action_ms=69
+23:12:29.759 > [event] seq=711 t=218784 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=77 a=0 b=0
+23:12:29.821 > [event] seq=712 t=218784 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=77 a=0 b=0
+23:12:31.788 > [event] seq=713 t=220784 rtc-unset boot=32 STATE mode=RUN state=STILL conf=44 a=0 b=0
+23:12:33.266 > [key] t=222257 DOWN press edge=222181 settled=222243 edge_to_feedback_ms=76
+23:12:34.295 > [ui] t=223293 buzzer on
+23:12:34.295 > [key] t=223307 DOWN release held=1050 edge=223233 action=unmute edge_to_action_ms=74
+23:12:35.278 > [event] seq=714 t=224284 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=77 a=0 b=0
+23:12:35.278 > [event] seq=715 t=224284 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=77 a=0 b=0
+23:12:37.763 > [event] seq=716 t=226784 rtc-unset boot=32 STATE mode=RUN state=STILL conf=55 a=0 b=0
+23:12:38.372 > [key] t=227394 DOWN press edge=227326 settled=227380 edge_to_feedback_ms=68
+23:12:39.382 > [ui] t=228379 buzzer muted
+23:12:39.382 > [key] t=228393 DOWN release held=999 edge=228344 action=mute edge_to_action_ms=49
+23:12:40.267 > [event] seq=717 t=229284 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=42 a=0 b=0
+23:12:41.257 > [event] seq=718 t=230284 rtc-unset boot=32 STATE mode=RUN state=STILL conf=51 a=0 b=0
+23:12:42.567 > [key] t=231594 DOWN press edge=231546 settled=231580 edge_to_feedback_ms=48
+23:12:43.621 > [ui] t=232629 buzzer on
+23:12:43.621 > [key] t=232643 DOWN release held=1049 edge=232570 action=unmute edge_to_action_ms=73
+23:12:44.305 > [event] seq=719 t=233284 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=69 a=0 b=0
+23:12:44.306 > [event] seq=720 t=233284 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=69 a=0 b=0
+23:12:46.315 > [event] seq=721 t=235284 rtc-unset boot=32 STATE mode=RUN state=STILL conf=49 a=0 b=0
+23:12:47.558 > [key] t=236543 DOWN press edge=236464 settled=236529 edge_to_feedback_ms=79
+23:12:48.556 > [ui] t=237580 buzzer muted
+23:12:48.556 > [key] t=237594 DOWN release held=1051 edge=237504 action=mute edge_to_action_ms=90
+23:12:49.296 > [event] seq=722 t=238284 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=74 a=0 b=0
+23:12:49.296 > [event] seq=723 t=238284 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=74 a=0 b=0
+23:12:51.287 > [event] seq=724 t=240284 rtc-unset boot=32 STATE mode=RUN state=STILL conf=50 a=0 b=0
+23:12:52.651 > [key] t=241644 DOWN press edge=241568 settled=241630 edge_to_feedback_ms=76
+23:12:53.460 > [ui] t=242479 buzzer on
+23:12:53.460 > [key] t=242493 DOWN release held=849 edge=242439 action=unmute edge_to_action_ms=54
+23:12:53.772 > [event] seq=725 t=242784 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=51 a=0 b=0
+23:12:53.772 > [event] seq=726 t=242784 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=51 a=0 b=0
+23:12:56.307 > [event] seq=727 t=245284 rtc-unset boot=32 STATE mode=RUN state=STILL conf=51 a=0 b=0
+23:12:57.608 > [key] t=246643 DOWN press edge=246562 settled=246629 edge_to_feedback_ms=81
+23:12:58.537 > [ui] t=247530 buzzer muted
+23:12:58.537 > [key] t=247544 DOWN release held=901 edge=247474 action=mute edge_to_action_ms=70
+23:12:59.284 > [event] seq=728 t=248284 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=48 a=0 b=0
+23:13:00.771 > [event] seq=729 t=249784 rtc-unset boot=32 STATE mode=RUN state=STILL conf=60 a=0 b=0
+23:13:02.321 > [key] t=251307 DOWN press edge=251234 settled=251293 edge_to_feedback_ms=73
+23:13:03.185 > [ui] t=252193 buzzer on
+23:13:03.185 > [key] t=252207 DOWN release held=900 edge=252126 action=unmute edge_to_action_ms=81
+23:13:03.806 > [event] seq=730 t=252784 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=59 a=0 b=0
+23:13:03.806 > [event] seq=731 t=252784 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=59 a=0 b=0
+23:13:05.782 > [event] seq=732 t=254784 rtc-unset boot=32 STATE mode=RUN state=STILL conf=50 a=0 b=0
+23:13:06.657 > [key] t=255694 DOWN press edge=255644 settled=255680 edge_to_feedback_ms=50
+23:13:07.771 > [ui] t=256779 buzzer muted
+23:13:07.771 > [key] t=256798 DOWN release held=1099 edge=256737 action=mute edge_to_action_ms=61
+23:13:08.304 > [event] seq=733 t=257284 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=76 a=0 b=0
+23:13:08.304 > [event] seq=734 t=257284 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=76 a=0 b=0
+23:13:10.801 > [event] seq=735 t=259784 rtc-unset boot=32 STATE mode=RUN state=STILL conf=58 a=0 b=0
+23:13:11.986 > [key] t=260993 DOWN press edge=260937 settled=260979 edge_to_feedback_ms=56
+23:13:12.734 > [key] t=261743 DOWN release held=764 edge=261711 action=none edge_to_action_ms=32
+23:13:14.399 > [key] t=263443 DOWN press edge=263384 settled=263429 edge_to_feedback_ms=59
+23:13:15.279 > [ui] t=264307 buzzer on
+23:13:15.279 > [key] t=264321 DOWN release held=878 edge=264247 action=unmute edge_to_action_ms=74
+23:13:15.775 > [event] seq=736 t=264784 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=63 a=0 b=0
+23:13:15.775 > [event] seq=737 t=264784 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=63 a=0 b=0
+23:13:17.755 > [event] seq=738 t=266784 rtc-unset boot=32 STATE mode=RUN state=STILL conf=41 a=0 b=0
+23:13:19.059 > [key] t=268093 DOWN press edge=268041 settled=268079 edge_to_feedback_ms=52
+23:13:19.802 > [event] seq=739 t=268784 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=62 a=0 b=0
+23:13:19.802 > [event] seq=740 t=268784 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=62 a=0 b=0
+23:13:19.984 > [ui] t=269029 buzzer muted
+23:13:20.047 > [key] t=269043 DOWN release held=950 edge=268990 action=mute edge_to_action_ms=53
+23:13:21.787 > [event] seq=741 t=270784 rtc-unset boot=32 STATE mode=RUN state=STILL conf=49 a=0 b=0
+23:13:23.754 > [key] t=272798 DOWN press edge=272706 settled=272779 edge_to_feedback_ms=92
+23:13:24.886 > [ui] t=273929 buzzer on
+23:13:24.937 > [key] t=273943 DOWN release held=1150 edge=273864 action=unmute edge_to_action_ms=79
+23:13:25.286 > [event] seq=742 t=274284 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=66 a=0 b=0
+23:13:25.286 > [event] seq=743 t=274284 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=66 a=0 b=0
+23:13:27.756 > [event] seq=744 t=276784 rtc-unset boot=32 STATE mode=RUN state=STILL conf=47 a=0 b=0
+23:13:28.835 > [key] t=277843 DOWN press edge=277772 settled=277829 edge_to_feedback_ms=71
+23:13:29.961 > [ui] t=278979 buzzer muted
+23:13:29.961 > [key] t=278993 DOWN release held=1150 edge=278911 action=mute edge_to_action_ms=82
+23:13:31.765 > [event] seq=745 t=280784 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=51 a=0 b=0
+23:13:31.765 > [event] seq=746 t=280784 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=51 a=0 b=0
+23:13:32.815 > [event] seq=747 t=281784 rtc-unset boot=32 STATE mode=RUN state=STILL conf=64 a=0 b=0
+23:13:33.313 > [key] t=282307 DOWN press edge=282246 settled=282293 edge_to_feedback_ms=61
+23:13:34.295 > [ui] t=283293 buzzer on
+23:13:34.295 > [key] t=283307 DOWN release held=1000 edge=283218 action=unmute edge_to_action_ms=89
+23:13:35.281 > [event] seq=748 t=284284 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=57 a=0 b=0
+23:13:35.281 > [event] seq=749 t=284284 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=57 a=0 b=0
+23:13:36.803 > [event] seq=750 t=285784 rtc-unset boot=32 STATE mode=RUN state=STILL conf=58 a=0 b=0
+23:13:37.859 > [key] t=286843 DOWN press edge=286781 settled=286829 edge_to_feedback_ms=62
+23:13:38.793 > [ui] t=287829 buzzer muted
+23:13:38.855 > [key] t=287843 DOWN release held=1000 edge=287775 action=mute edge_to_action_ms=68
+23:13:39.789 > [event] seq=751 t=288784 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=78 a=0 b=0
+23:13:39.789 > [event] seq=752 t=288784 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=78 a=0 b=0
+23:13:42.261 > [event] seq=753 t=291284 rtc-unset boot=32 STATE mode=RUN state=STILL conf=59 a=0 b=0
+23:13:42.515 > [key] t=291558 DOWN press edge=291495 settled=291544 edge_to_feedback_ms=63
+23:13:43.657 > [ui] t=292693 buzzer on
+23:13:43.718 > [key] t=292707 DOWN release held=1149 edge=292644 action=unmute edge_to_action_ms=63
+23:13:44.271 > [event] seq=754 t=293284 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=70 a=0 b=0
+23:13:44.271 > [event] seq=755 t=293284 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=70 a=0 b=0
+23:13:46.318 > [event] seq=756 t=295284 rtc-unset boot=32 STATE mode=RUN state=STILL conf=44 a=0 b=0
+23:13:48.547 > [key] t=297544 UP press edge=297456 settled=297530 edge_to_feedback_ms=88
+23:13:48.671 > [mode] t=297688 RUN -> DIAG
+23:13:48.734 > [key] t=297717 UP release held=158 edge=297630 action=diag_enter edge_to_action_ms=87
+23:13:48.734 > [event] seq=757 t=297688 rtc-unset boot=32 MODE mode=DIAG state=- conf=0 a=4 b=1
+23:13:49.290 > [event] seq=758 t=298284 rtc-unset boot=32 STATE mode=DIAG state=ACCESS conf=54 a=0 b=0
+23:13:49.290 > [event] seq=759 t=298284 rtc-unset boot=32 ACCESS mode=DIAG state=ACCESS conf=54 a=0 b=0
+23:13:51.279 > [event] seq=760 t=300284 rtc-unset boot=32 STATE mode=DIAG state=STILL conf=63 a=0 b=0
+23:13:53.134 > [key] t=302145 UP press edge=302068 settled=302130 edge_to_feedback_ms=77
+23:13:53.319 > [mode] t=302330 DIAG -> RUN
+23:13:53.320 > [key] t=302358 UP release held=200 edge=302276 action=diag_exit edge_to_action_ms=82
+23:13:53.382 > [event] seq=761 t=302330 rtc-unset boot=32 MODE mode=RUN state=- conf=0 a=1 b=4
+23:13:53.814 > [event] seq=762 t=302784 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=52 a=0 b=0
+23:13:53.814 > [event] seq=763 t=302784 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=52 a=0 b=0
+23:13:55.312 > [event] seq=764 t=304284 rtc-unset boot=32 STATE mode=RUN state=STILL conf=56 a=0 b=0
+23:13:57.757 > [key] t=306798 UP press edge=306725 settled=306779 edge_to_feedback_ms=73
+23:13:57.877 > [mode] t=306907 RUN -> DIAG
+23:13:57.931 > [key] t=306936 UP release held=128 edge=306867 action=diag_enter edge_to_action_ms=69
+23:13:57.931 > [event] seq=765 t=306907 rtc-unset boot=32 MODE mode=DIAG state=- conf=0 a=4 b=1
+23:14:01.920 > [key] t=310910 UP press edge=310850 settled=310895 edge_to_feedback_ms=60
+23:14:02.103 > [mode] t=311140 DIAG -> RUN
+23:14:02.165 > [key] t=311168 UP release held=245 edge=311085 action=diag_exit edge_to_action_ms=83
+23:14:02.165 > [event] seq=766 t=311140 rtc-unset boot=32 MODE mode=RUN state=- conf=0 a=1 b=4
+23:14:02.787 > [event] seq=767 t=311784 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=58 a=0 b=0
+23:14:02.787 > [event] seq=768 t=311784 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=58 a=0 b=0
+23:14:04.777 > [event] seq=769 t=313784 rtc-unset boot=32 STATE mode=RUN state=STILL conf=52 a=0 b=0
+23:14:06.688 > [key] t=315694 UP press edge=315615 settled=315680 edge_to_feedback_ms=79
+23:14:06.814 > [mode] t=315829 RUN -> DIAG
+23:14:06.876 > [key] t=315858 UP release held=149 edge=315787 action=diag_enter edge_to_action_ms=71
+23:14:06.876 > [event] seq=770 t=315829 rtc-unset boot=32 MODE mode=DIAG state=- conf=0 a=4 b=1
+23:14:11.403 > [key] t=320445 UP press edge=320374 settled=320430 edge_to_feedback_ms=71
+23:14:11.653 > [mode] t=320690 DIAG -> RUN
+23:14:11.715 > [key] t=320718 UP release held=260 edge=320617 action=diag_exit edge_to_action_ms=101
+23:14:11.715 > [event] seq=771 t=320690 rtc-unset boot=32 MODE mode=RUN state=- conf=0 a=1 b=4
+23:14:12.272 > [event] seq=772 t=321284 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=51 a=0 b=0
+23:14:12.272 > [event] seq=773 t=321284 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=51 a=0 b=0
+23:14:14.261 > [event] seq=774 t=323285 rtc-unset boot=32 STATE mode=RUN state=STILL conf=70 a=0 b=0
+23:14:16.274 > [key] t=325257 UP press edge=325185 settled=325243 edge_to_feedback_ms=72
+23:14:16.401 > [mode] t=325429 RUN -> DIAG
+23:14:16.464 > [key] t=325458 UP release held=186 edge=325362 action=diag_enter edge_to_action_ms=96
+23:14:16.464 > [event] seq=775 t=325429 rtc-unset boot=32 MODE mode=DIAG state=- conf=0 a=4 b=1
+23:14:20.973 > [key] t=329995 UP press edge=329918 settled=329980 edge_to_feedback_ms=77
+23:14:21.157 > [mode] t=330140 DIAG -> RUN
+23:14:21.157 > [key] t=330168 UP release held=160 edge=330104 action=diag_exit edge_to_action_ms=64
+23:14:21.157 > [event] seq=776 t=330140 rtc-unset boot=32 MODE mode=RUN state=- conf=0 a=1 b=4
+23:14:25.442 > [key] t=334443 UP press edge=334397 settled=334429 edge_to_feedback_ms=46
+23:14:25.629 > [mode] t=334623 RUN -> DIAG
+23:14:25.629 > [key] t=334652 UP release held=194 edge=334576 action=diag_enter edge_to_action_ms=76
+23:14:25.629 > [event] seq=777 t=334623 rtc-unset boot=32 MODE mode=DIAG state=- conf=0 a=4 b=1
+23:14:29.606 > [key] t=338595 UP press edge=338547 settled=338580 edge_to_feedback_ms=48
+23:14:29.730 > [mode] t=338740 DIAG -> RUN
+23:14:29.730 > [key] t=338768 UP release held=160 edge=338702 action=diag_exit edge_to_action_ms=66
+23:14:29.791 > [event] seq=778 t=338740 rtc-unset boot=32 MODE mode=RUN state=- conf=0 a=1 b=4
+23:14:34.455 > [key] t=343444 UP press edge=343368 settled=343430 edge_to_feedback_ms=76
+23:14:34.580 > [mode] t=343574 RUN -> DIAG
+23:14:34.580 > [key] t=343603 UP release held=144 edge=343532 action=diag_enter edge_to_action_ms=71
+23:14:34.580 > [event] seq=779 t=343574 rtc-unset boot=32 MODE mode=DIAG state=- conf=0 a=4 b=1
+23:14:35.264 > [event] seq=780 t=344284 rtc-unset boot=32 STATE mode=DIAG state=ACCESS conf=58 a=0 b=0
+23:14:35.327 > [event] seq=781 t=344284 rtc-unset boot=32 ACCESS mode=DIAG state=ACCESS conf=58 a=0 b=0
+23:14:37.307 > [event] seq=782 t=346284 rtc-unset boot=32 STATE mode=DIAG state=STILL conf=59 a=0 b=0
+23:14:38.799 > [key] t=347811 UP press edge=347727 settled=347796 edge_to_feedback_ms=84
+23:14:38.923 > [mode] t=347957 DIAG -> RUN
+23:14:38.986 > [key] t=347985 UP release held=161 edge=347892 action=diag_exit edge_to_action_ms=93
+23:14:38.986 > [event] seq=783 t=347957 rtc-unset boot=32 MODE mode=RUN state=- conf=0 a=1 b=4
+23:14:39.796 > [event] seq=784 t=348784 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=52 a=0 b=0
+23:14:39.796 > [event] seq=785 t=348784 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=52 a=0 b=0
+23:14:42.277 > [event] seq=786 t=351284 rtc-unset boot=32 STATE mode=RUN state=STILL conf=57 a=0 b=0
+23:14:43.084 > [key] t=352093 UP press edge=352020 settled=352079 edge_to_feedback_ms=73
+23:14:43.209 > [mode] t=352223 RUN -> DIAG
+23:14:43.271 > [key] t=352252 UP release held=144 edge=352185 action=diag_enter edge_to_action_ms=67
+23:14:43.271 > [event] seq=787 t=352223 rtc-unset boot=32 MODE mode=DIAG state=- conf=0 a=4 b=1
+23:14:48.474 > [key] t=357511 UP press edge=357462 settled=357496 edge_to_feedback_ms=49
+23:14:48.661 > [mode] t=357691 DIAG -> RUN
+23:14:48.722 > [key] t=357719 UP release held=195 edge=357639 action=diag_exit edge_to_action_ms=80
+23:14:48.723 > [event] seq=788 t=357691 rtc-unset boot=32 MODE mode=RUN state=- conf=0 a=1 b=4
+23:14:49.279 > [event] seq=789 t=358284 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=53 a=0 b=0
+23:14:49.279 > [event] seq=790 t=358284 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=53 a=0 b=0
+23:14:51.809 > [event] seq=791 t=360784 rtc-unset boot=32 STATE mode=RUN state=STILL conf=52 a=0 b=0
+23:14:52.795 > [key] t=361808 UP press edge=361753 settled=361794 edge_to_feedback_ms=55
+23:14:52.979 > [mode] t=362002 RUN -> DIAG
+23:14:53.040 > [key] t=362031 UP release held=208 edge=361934 action=diag_enter edge_to_action_ms=97
+23:14:53.040 > [event] seq=792 t=362002 rtc-unset boot=32 MODE mode=DIAG state=- conf=0 a=4 b=1
+23:14:57.665 > [key] t=366660 UP press edge=366566 settled=366645 edge_to_feedback_ms=94
+23:14:57.791 > [mode] t=366790 DIAG -> RUN
+23:14:57.791 > [key] t=366818 UP release held=145 edge=366723 action=diag_exit edge_to_action_ms=95
+23:14:57.853 > [event] seq=793 t=366790 rtc-unset boot=32 MODE mode=RUN state=- conf=0 a=1 b=4
+23:14:58.282 > [event] seq=794 t=367284 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=58 a=0 b=0
+23:14:58.282 > [event] seq=795 t=367285 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=58 a=0 b=0
+23:15:00.267 > [event] seq=796 t=369284 rtc-unset boot=32 STATE mode=RUN state=STILL conf=53 a=0 b=0
+23:15:02.624 > [key] t=371644 UP press edge=371565 settled=371630 edge_to_feedback_ms=79
+23:15:02.748 > [mode] t=371788 RUN -> DIAG
+23:15:02.811 > [key] t=371817 UP release held=158 edge=371753 action=diag_enter edge_to_action_ms=64
+23:15:02.811 > [event] seq=797 t=371788 rtc-unset boot=32 MODE mode=DIAG state=- conf=0 a=4 b=1
+23:15:03.305 > [event] seq=798 t=372284 rtc-unset boot=32 STATE mode=DIAG state=ACCESS conf=47 a=0 b=0
+23:15:05.298 > [event] seq=799 t=374284 rtc-unset boot=32 STATE mode=DIAG state=STILL conf=61 a=0 b=0
+23:15:07.122 > [key] t=376160 UP press edge=376113 settled=376145 edge_to_feedback_ms=47
+23:15:07.364 > [mode] t=376345 DIAG -> RUN
+23:15:07.364 > [key] t=376373 UP release held=200 edge=376290 action=diag_exit edge_to_action_ms=83
+23:15:07.364 > [event] seq=800 t=376345 rtc-unset boot=32 MODE mode=RUN state=- conf=0 a=1 b=4
+23:15:08.291 > [event] seq=801 t=377284 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=56 a=0 b=0
+23:15:08.291 > [event] seq=802 t=377284 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=56 a=0 b=0
+23:15:10.274 > [event] seq=803 t=379284 rtc-unset boot=32 STATE mode=RUN state=STILL conf=62 a=0 b=0
+23:15:12.196 > [key] t=381207 UP press edge=381139 settled=381193 edge_to_feedback_ms=68
+23:15:12.383 > [mode] t=381379 RUN -> DIAG
+23:15:12.383 > [key] t=381408 UP release held=186 edge=381335 action=diag_enter edge_to_action_ms=73
+23:15:12.383 > [event] seq=804 t=381379 rtc-unset boot=32 MODE mode=DIAG state=- conf=0 a=4 b=1
+23:15:14.324 > [event] seq=805 t=383284 rtc-unset boot=32 STATE mode=DIAG state=ACCESS conf=51 a=0 b=0
+23:15:14.324 > [event] seq=806 t=383284 rtc-unset boot=32 ACCESS mode=DIAG state=ACCESS conf=51 a=0 b=0
+23:15:15.289 > [event] seq=807 t=384284 rtc-unset boot=32 STATE mode=DIAG state=STILL conf=60 a=0 b=0
+23:15:16.545 > [key] t=385561 UP press edge=385511 settled=385546 edge_to_feedback_ms=50
+23:15:16.793 > [mode] t=385791 DIAG -> RUN
+23:15:16.793 > [key] t=385819 UP release held=245 edge=385719 action=diag_exit edge_to_action_ms=100
+23:15:16.854 > [event] seq=808 t=385791 rtc-unset boot=32 MODE mode=RUN state=- conf=0 a=1 b=4
+23:15:17.784 > [event] seq=809 t=386784 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=56 a=0 b=0
+23:15:17.784 > [event] seq=810 t=386784 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=56 a=0 b=0
+23:15:19.275 > [event] seq=811 t=388284 rtc-unset boot=32 STATE mode=RUN state=STILL conf=49 a=0 b=0
+23:15:19.832 > ui
+23:15:19.832 > [ui] mode RUN, alarm off, muted no, climate ok, lcd ok; window-close -> feedback over 128 windows: median 21 ms p95 22 ms max 54 ms
+23:15:19.893 > > mode
+23:15:20.262 > [mode] RUN
+23:15:20.262 > > log 20
+23:15:20.650 > [log] flash OK, 619 records (capacity 2048), boot 32, written 228, write errors 0, dropped 0
+23:15:20.650 > [log] seq=792 t=362002 rtc-unset boot=32 MODE mode=DIAG state=- conf=0 a=4 b=1
+23:15:20.650 > [log] seq=793 t=366790 rtc-unset boot=32 MODE mode=RUN state=- conf=0 a=1 b=4
+23:15:20.650 > [log] seq=794 t=367284 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=58 a=0 b=0
+23:15:20.650 > [log] seq=795 t=367285 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=58 a=0 b=0
+23:15:20.713 > [log] seq=796 t=369284 rtc-unset boot=32 STATE mode=RUN state=STILL conf=53 a=0 b=0
+23:15:20.713 > [log] seq=797 t=371788 rtc-unset boot=32 MODE mode=DIAG state=- conf=0 a=4 b=1
+23:15:20.713 > [log] seq=798 t=372284 rtc-unset boot=32 STATE mode=DIAG state=ACCESS conf=47 a=0 b=0
+23:15:20.713 > [log] seq=799 t=374284 rtc-unset boot=32 STATE mode=DIAG state=STILL conf=61 a=0 b=0
+23:15:20.713 > [log] seq=800 t=376345 rtc-unset boot=32 MODE mode=RUN state=- conf=0 a=1 b=4
+23:15:20.713 > [log] seq=801 t=377284 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=56 a=0 b=0
+23:15:20.713 > [log] seq=802 t=377284 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=56 a=0 b=0
+23:15:20.713 > [log] seq=803 t=379284 rtc-unset boot=32 STATE mode=RUN state=STILL conf=62 a=0 b=0
+23:15:20.777 > [log] seq=804 t=381379 rtc-unset boot=32 MODE mode=DIAG state=- conf=0 a=4 b=1
+23:15:20.777 > [log] seq=805 t=383284 rtc-unset boot=32 STATE mode=DIAG state=ACCESS conf=51 a=0 b=0
+23:15:20.777 > [log] seq=806 t=383284 rtc-unset boot=32 ACCESS mode=DIAG state=ACCESS conf=51 a=0 b=0
+23:15:20.777 > [log] seq=807 t=384284 rtc-unset boot=32 STATE mode=DIAG state=STILL conf=60 a=0 b=0
+23:15:20.777 > [log] seq=808 t=385791 rtc-unset boot=32 MODE mode=RUN state=- conf=0 a=1 b=4
+23:15:20.777 > [log] seq=809 t=386784 rtc-unset boot=32 STATE mode=RUN state=ACCESS conf=56 a=0 b=0
+23:15:20.777 > [log] seq=810 t=386784 rtc-unset boot=32 ACCESS mode=RUN state=ACCESS conf=56 a=0 b=0
+23:15:20.777 > [log] seq=811 t=388284 rtc-unset boot=32 STATE mode=RUN state=STILL conf=49 a=0 b=0

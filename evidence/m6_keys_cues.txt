@@ -1,0 +1,155 @@
+# operator cues shown by tools/capture_m2.py (PC time, 2026-12-12)
+23:08:59.633 sent: ui
+23:09:00.009 sent: alarm test
+23:09:00.380 cue: ACK 1/10: the alarm is on - press ANY key on the board once (until Enter)
+23:09:03.911 cue: stop
+23:09:05.429 sent: alarm test
+23:09:05.873 cue: ACK 2/10: the alarm is on - press ANY key on the board once (until Enter)
+23:09:08.017 cue: stop
+23:09:09.531 sent: alarm test
+23:09:09.924 cue: ACK 3/10: the alarm is on - press ANY key on the board once (until Enter)
+23:09:11.861 cue: stop
+23:09:13.365 sent: alarm test
+23:09:13.763 cue: ACK 4/10: the alarm is on - press ANY key on the board once (until Enter)
+23:09:15.447 cue: stop
+23:09:16.951 sent: alarm test
+23:09:17.327 cue: ACK 5/10: the alarm is on - press ANY key on the board once (until Enter)
+23:09:20.598 cue: stop
+23:09:22.115 sent: alarm test
+23:09:22.486 cue: ACK 6/10: the alarm is on - press ANY key on the board once (until Enter)
+23:09:25.325 cue: stop
+23:09:26.839 sent: alarm test
+23:09:27.260 cue: ACK 7/10: the alarm is on - press ANY key on the board once (until Enter)
+23:09:29.314 cue: stop
+23:09:30.833 sent: alarm test
+23:09:31.259 cue: ACK 8/10: the alarm is on - press ANY key on the board once (until Enter)
+23:09:33.025 cue: stop
+23:09:34.533 sent: alarm test
+23:09:34.945 cue: ACK 9/10: the alarm is on - press ANY key on the board once (until Enter)
+23:09:36.679 cue: stop
+23:09:38.195 sent: alarm test
+23:09:38.607 cue: ACK 10/10: the alarm is on - press ANY key on the board once (until Enter)
+23:09:40.202 cue: stop
+23:09:41.710 cue: ARM 1/10: hold LEFT ~1 s, let go (header turns red: GUARD) (until Enter)
+23:09:51.366 cue: stop
+23:09:52.871 cue: DISARM 1/10: hold LEFT ~1 s, let go (header back to RUN) (until Enter)
+23:10:05.529 cue: stop
+23:10:07.050 cue: ARM 2/10: hold LEFT ~1 s, let go (header turns red: GUARD) (until Enter)
+23:10:13.416 cue: stop
+23:10:14.920 cue: DISARM 2/10: hold LEFT ~1 s, let go (header back to RUN) (until Enter)
+23:10:19.730 cue: stop
+23:10:21.236 cue: ARM 3/10: hold LEFT ~1 s, let go (header turns red: GUARD) (until Enter)
+23:10:27.525 cue: stop
+23:10:29.032 cue: DISARM 3/10: hold LEFT ~1 s, let go (header back to RUN) (until Enter)
+23:10:33.114 cue: stop
+23:10:34.634 cue: ARM 4/10: hold LEFT ~1 s, let go (header turns red: GUARD) (until Enter)
+23:10:41.226 cue: stop
+23:10:42.740 cue: DISARM 4/10: hold LEFT ~1 s, let go (header back to RUN) (until Enter)
+23:10:47.309 cue: stop
+23:10:48.819 cue: ARM 5/10: hold LEFT ~1 s, let go (header turns red: GUARD) (until Enter)
+23:10:54.128 cue: stop
+23:10:55.632 cue: DISARM 5/10: hold LEFT ~1 s, let go (header back to RUN) (until Enter)
+23:11:00.502 cue: stop
+23:11:02.008 cue: ARM 6/10: hold LEFT ~1 s, let go (header turns red: GUARD) (until Enter)
+23:11:07.293 cue: stop
+23:11:08.809 cue: DISARM 6/10: hold LEFT ~1 s, let go (header back to RUN) (until Enter)
+23:11:13.110 cue: stop
+23:11:14.626 cue: ARM 7/10: hold LEFT ~1 s, let go (header turns red: GUARD) (until Enter)
+23:11:20.838 cue: stop
+23:11:22.345 cue: DISARM 7/10: hold LEFT ~1 s, let go (header back to RUN) (until Enter)
+23:11:29.630 cue: stop
+23:11:31.132 cue: ARM 8/10: hold LEFT ~1 s, let go (header turns red: GUARD) (until Enter)
+23:11:36.101 cue: stop
+23:11:37.608 cue: DISARM 8/10: hold LEFT ~1 s, let go (header back to RUN) (until Enter)
+23:11:42.306 cue: stop
+23:11:43.811 cue: ARM 9/10: hold LEFT ~1 s, let go (header turns red: GUARD) (until Enter)
+23:11:48.180 cue: stop
+23:11:49.685 cue: DISARM 9/10: hold LEFT ~1 s, let go (header back to RUN) (until Enter)
+23:11:52.848 cue: stop
+23:11:54.357 cue: ARM 10/10: hold LEFT ~1 s, let go (header turns red: GUARD) (until Enter)
+23:11:59.756 cue: stop
+23:12:01.262 cue: DISARM 10/10: hold LEFT ~1 s, let go (header back to RUN) (until Enter)
+23:12:03.964 cue: stop
+23:12:05.471 cue: MUTE 1/10: hold DOWN ~1 s, let go (MUTE in the header) (until Enter)
+23:12:10.599 cue: stop
+23:12:12.105 cue: UNMUTE 1/10: hold DOWN ~1 s, let go (chirp, MUTE gone) (until Enter)
+23:12:15.017 cue: stop
+23:12:16.518 cue: MUTE 2/10: hold DOWN ~1 s, let go (MUTE in the header) (until Enter)
+23:12:20.479 cue: stop
+23:12:21.987 cue: UNMUTE 2/10: hold DOWN ~1 s, let go (chirp, MUTE gone) (until Enter)
+23:12:25.078 cue: stop
+23:12:26.584 cue: MUTE 3/10: hold DOWN ~1 s, let go (MUTE in the header) (until Enter)
+23:12:30.498 cue: stop
+23:12:32.004 cue: UNMUTE 3/10: hold DOWN ~1 s, let go (chirp, MUTE gone) (until Enter)
+23:12:35.442 cue: stop
+23:12:36.959 cue: MUTE 4/10: hold DOWN ~1 s, let go (MUTE in the header) (until Enter)
+23:12:40.174 cue: stop
+23:12:41.678 cue: UNMUTE 4/10: hold DOWN ~1 s, let go (chirp, MUTE gone) (until Enter)
+23:12:44.355 cue: stop
+23:12:45.862 cue: MUTE 5/10: hold DOWN ~1 s, let go (MUTE in the header) (until Enter)
+23:12:49.629 cue: stop
+23:12:51.145 cue: UNMUTE 5/10: hold DOWN ~1 s, let go (chirp, MUTE gone) (until Enter)
+23:12:54.844 cue: stop
+23:12:56.347 cue: MUTE 6/10: hold DOWN ~1 s, let go (MUTE in the header) (until Enter)
+23:12:59.501 cue: stop
+23:13:01.005 cue: UNMUTE 6/10: hold DOWN ~1 s, let go (chirp, MUTE gone) (until Enter)
+23:13:03.972 cue: stop
+23:13:05.477 cue: MUTE 7/10: hold DOWN ~1 s, let go (MUTE in the header) (until Enter)
+23:13:08.606 cue: stop
+23:13:10.114 cue: UNMUTE 7/10: hold DOWN ~1 s, let go (chirp, MUTE gone) (until Enter)
+23:13:16.116 cue: stop
+23:13:17.626 cue: MUTE 8/10: hold DOWN ~1 s, let go (MUTE in the header) (until Enter)
+23:13:21.258 cue: stop
+23:13:22.777 cue: UNMUTE 8/10: hold DOWN ~1 s, let go (chirp, MUTE gone) (until Enter)
+23:13:25.661 cue: stop
+23:13:27.170 cue: MUTE 9/10: hold DOWN ~1 s, let go (MUTE in the header) (until Enter)
+23:13:30.763 cue: stop
+23:13:32.270 cue: UNMUTE 9/10: hold DOWN ~1 s, let go (chirp, MUTE gone) (until Enter)
+23:13:34.968 cue: stop
+23:13:36.470 cue: MUTE 10/10: hold DOWN ~1 s, let go (MUTE in the header) (until Enter)
+23:13:39.730 cue: stop
+23:13:41.238 cue: UNMUTE 10/10: hold DOWN ~1 s, let go (chirp, MUTE gone) (until Enter)
+23:13:44.434 cue: stop
+23:13:45.941 cue: MODE 1/10: press UP once (DIAG page 1) (until Enter)
+23:13:50.034 cue: stop
+23:13:51.540 cue: MODE 1/10: press UP once (back to RUN) (until Enter)
+23:13:54.881 cue: stop
+23:13:56.389 cue: MODE 2/10: press UP once (DIAG page 1) (until Enter)
+23:13:58.907 cue: stop
+23:14:00.415 cue: MODE 2/10: press UP once (back to RUN) (until Enter)
+23:14:03.502 cue: stop
+23:14:05.016 cue: MODE 3/10: press UP once (DIAG page 1) (until Enter)
+23:14:08.169 cue: stop
+23:14:09.688 cue: MODE 3/10: press UP once (back to RUN) (until Enter)
+23:14:12.991 cue: stop
+23:14:14.503 cue: MODE 4/10: press UP once (DIAG page 1) (until Enter)
+23:14:18.066 cue: stop
+23:14:19.574 cue: MODE 4/10: press UP once (back to RUN) (until Enter)
+23:14:22.042 cue: stop
+23:14:23.550 cue: MODE 5/10: press UP once (DIAG page 1) (until Enter)
+23:14:26.809 cue: stop
+23:14:28.316 cue: MODE 5/10: press UP once (back to RUN) (until Enter)
+23:14:31.497 cue: stop
+23:14:33.003 cue: MODE 6/10: press UP once (DIAG page 1) (until Enter)
+23:14:35.691 cue: stop
+23:14:37.201 cue: MODE 6/10: press UP once (back to RUN) (until Enter)
+23:14:39.770 cue: stop
+23:14:41.273 cue: MODE 7/10: press UP once (DIAG page 1) (until Enter)
+23:14:44.244 cue: stop
+23:14:45.752 cue: MODE 7/10: press UP once (back to RUN) (until Enter)
+23:14:49.950 cue: stop
+23:14:51.469 cue: MODE 8/10: press UP once (DIAG page 1) (until Enter)
+23:14:54.411 cue: stop
+23:14:55.931 cue: MODE 8/10: press UP once (back to RUN) (until Enter)
+23:14:59.421 cue: stop
+23:15:00.927 cue: MODE 9/10: press UP once (DIAG page 1) (until Enter)
+23:15:04.094 cue: stop
+23:15:05.601 cue: MODE 9/10: press UP once (back to RUN) (until Enter)
+23:15:08.574 cue: stop
+23:15:10.083 cue: MODE 10/10: press UP once (DIAG page 1) (until Enter)
+23:15:13.920 cue: stop
+23:15:15.439 cue: MODE 10/10: press UP once (back to RUN) (until Enter)
+23:15:18.313 cue: stop
+23:15:19.819 sent: ui
+23:15:20.221 sent: mode
+23:15:20.589 sent: log 20
