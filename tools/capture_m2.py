@@ -381,22 +381,26 @@ if os.path.exists(T1_SHEET):
 def _keys_plan():
     steps = [
         ("say", "T7 input control: board flat on the desk, LCD visible. Every step names ONE key action:\n"
-                "   do it once, then wait for the next line. 'hold' = keep the key down about 1 s, then let go.\n"
-                "   About 5 minutes."),
+                "   do it once on the board, then press Enter here for the next one. No hurry: the board times\n"
+                "   its own response. 'hold' = keep the key down about 1 s, then let go. About 5 minutes."),
         ("cmd", "ui", 10, []),
     ]
+    # Operator-paced ("pseg"): a fixed 3-4 s per action was too short to read the
+    # line, find the key and hold it (first T7 run, 2026-12-12: 22/70 done, all
+    # responses < 150 ms). The response times come from the board's own lines, so
+    # the pacing does not change what is measured.
     for i in range(1, 11):
         steps.append(("cmd", "alarm test", 5, []))
-        steps.append(("seg", 4, "ack", "ACK %d/10: the alarm is on - press ANY key once" % i))
+        steps.append(("pseg", "ack", "ACK %d/10: the alarm is on - press ANY key on the board once" % i))
     for i in range(1, 11):
-        steps.append(("seg", 4, "arm", "ARM %d/10: hold LEFT ~1 s, let go (header turns red: GUARD)" % i))
-        steps.append(("seg", 4, "disarm", "DISARM %d/10: hold LEFT ~1 s, let go (header back to RUN)" % i))
+        steps.append(("pseg", "arm", "ARM %d/10: hold LEFT ~1 s, let go (header turns red: GUARD)" % i))
+        steps.append(("pseg", "disarm", "DISARM %d/10: hold LEFT ~1 s, let go (header back to RUN)" % i))
     for i in range(1, 11):
-        steps.append(("seg", 4, "mute", "MUTE %d/10: hold DOWN ~1 s, let go (MUTE in the header)" % i))
-        steps.append(("seg", 4, "unmute", "UNMUTE %d/10: hold DOWN ~1 s, let go (chirp, MUTE gone)" % i))
+        steps.append(("pseg", "mute", "MUTE %d/10: hold DOWN ~1 s, let go (MUTE in the header)" % i))
+        steps.append(("pseg", "unmute", "UNMUTE %d/10: hold DOWN ~1 s, let go (chirp, MUTE gone)" % i))
     for i in range(1, 11):
-        steps.append(("seg", 3, "diag_enter", "MODE %d/10: press UP once (DIAG page 1)" % i))
-        steps.append(("seg", 3, "diag_exit", "MODE %d/10: press UP once (back to RUN)" % i))
+        steps.append(("pseg", "diag_enter", "MODE %d/10: press UP once (DIAG page 1)" % i))
+        steps.append(("pseg", "diag_exit", "MODE %d/10: press UP once (back to RUN)" % i))
     steps += [
         ("cmd", "ui", 10, []),
         ("cmd", "mode", 5, []),
@@ -698,6 +702,25 @@ def after_boot(board, n_lines):
     board.wait_for(board.at_prompt, 3)
 
 
+def run_pseg(board, step, cues, notes):
+    """Operator-paced step with an expected label: it lasts until the operator has
+    done the action and pressed Enter. The reader thread keeps logging the board
+    meanwhile. A 1.5 s pause follows, longer than the 1 s grace t7_keys.py allows
+    after a step, so a late board line can never count for the next step."""
+    expected, text = step[1], step[2]
+    print("\n   ##########  NOW: %s  ##########" % text)
+    t_start = ts()
+    cues.write("%s cue: %s (until Enter)\n" % (t_start, text))
+    cues.flush()
+    input("   Done? Press Enter here. ")
+    t_end = ts()
+    cues.write("%s cue: stop\n" % t_end)
+    notes.write(",%s,%s,%s,1\n" % (t_start, t_end, expected))
+    notes.flush()
+    cues.flush()
+    board.wait_for(lambda: False, 1.5)
+
+
 def run_seg(board, step, cues, notes):
     """Timed step with an expected label: start/end PC times go to the notes CSV."""
     secs, expected, text = step[1], step[2], step[3]
@@ -823,6 +846,9 @@ def run_plan(name, port, force, out_dir):
                     continue
                 if step[0] == "seg":
                     run_seg(board, step, cues, notes)
+                    continue
+                if step[0] == "pseg":
+                    run_pseg(board, step, cues, notes)
                     continue
                 if step[0] == "wait":
                     _, secs, text = step
