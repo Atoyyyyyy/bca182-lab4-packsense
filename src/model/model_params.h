@@ -2,16 +2,16 @@
 #ifndef MODEL_PARAMS_H
 #define MODEL_PARAMS_H
 
-#define MODEL_AVAILABLE   0
+#define MODEL_AVAILABLE   1
 #define MODEL_N_FEATURES  42
 #define MODEL_N_CLASSES   4
-#define MODEL_VERSION     "none"
-#define MODEL_TRAINED     "none"
+#define MODEL_VERSION     "688210ce"
+#define MODEL_TRAINED     "2026-12-12"
 
-#define BASELINE_T_STILL   0.0f  /* amag_std */
-#define BASELINE_T_ROUGH   0.0f  /* amag_jerk_peak */
-#define BASELINE_T_ALS     0.0f  /* als_logrange */
-#define BASELINE_T_PS      0.0f  /* ps_near_frac */
+#define BASELINE_T_STILL   0.050580401f  /* amag_std */
+#define BASELINE_T_ROUGH   4.15181684f  /* amag_jerk_peak */
+#define BASELINE_T_ALS     -9.99999997e-07f  /* als_logrange */
+#define BASELINE_T_PS      0.665125012f  /* ps_near_frac */
 
 #ifdef MODEL_DEFINE_TABLES
 static const char *const model_class_names[MODEL_N_CLASSES] = {"STILL", "CARRIED", "ROUGH", "ACCESS"};
@@ -60,21 +60,21 @@ static const char *const model_feature_names[MODEL_N_FEATURES] = {
     "ps_near_frac"
 };
 static const float model_feat_mean[42] = {
-    0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f,
-    0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f,
-    0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f,
-    0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f,
-    0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f,
-    0.0f, 0.0f
+    10.0791512f, 1.96135139f, 6.92419338f, 17.184494f, 10.2603006f, 10.5200977f, 0.229922459f, 60.6660004f,
+    34.7407722f, 11.0370178f, 165.447144f, 154.410126f, 71.0727615f, 0.142071322f, 5.9220686f, 1.38237643f,
+    7.61784744f, 3.47225595f, 1.31052268f, 7.11004162f, 1.14321423f, 1.30347669f, 8.3475647f, 1.12310421f,
+    39.5792427f, 188.706436f, -3.909343f, 30.6679802f, 149.095673f, -0.770891666f, 29.6139793f, 129.215836f,
+    4.29019833f, 1.41449082f, -1.83146632f, -1.41660106f, 5.46374846f, 0.000871066644f, 0.00578106847f, -0.000218391971f,
+    880.477783f, 0.944086134f
 };
 
 static const float model_feat_std[42] = {
-    1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f,
-    1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f,
-    1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f,
-    1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f,
-    1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f,
-    1.0f, 1.0f
+    1.063061f, 2.69018865f, 2.69372487f, 10.8189707f, 13.1720772f, 1.76944864f, 0.186182395f, 69.3547134f,
+    36.118412f, 27.517437f, 173.837875f, 165.401855f, 77.1399002f, 0.145591691f, 4.28801537f, 2.00485992f,
+    10.3570509f, 4.46153784f, 2.05054808f, 10.3974972f, 3.38015866f, 1.44894302f, 11.4966707f, 31.092474f,
+    44.050148f, 220.156952f, 17.2765961f, 38.1781349f, 166.815002f, 12.189847f, 52.8103485f, 204.152252f,
+    7.85704327f, 2.86759591f, 2.53620839f, 1.81379676f, 8.00674057f, 0.0070522069f, 0.0385195315f, 0.0113199884f,
+    284.006256f, 0.211106926f
 };
 
 #endif /* MODEL_DEFINE_TABLES */
