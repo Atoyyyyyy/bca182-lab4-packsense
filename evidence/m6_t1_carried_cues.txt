@@ -1,0 +1,50 @@
+# operator cues shown by tools/capture_m2.py (PC time, 2026-12-13)
+00:45:13.881 sent: infer
+00:45:14.273 sent: infer log on
+00:45:38.749 cue: C01: walk normally (20 s)
+00:45:58.757 cue: stop
+00:46:19.470 answer: C01 went wrong: i didn't walk
+00:46:31.044 cue: C02: walk normally (20 s)
+00:46:51.052 cue: stop
+00:47:09.648 cue: C03: walk normally carrying it by the handle (20 s)
+00:47:29.653 cue: stop
+00:47:46.496 cue: C04: walk normally (20 s)
+00:48:06.504 cue: stop
+00:48:18.799 cue: C05: walk normally (20 s)
+00:48:38.818 cue: stop
+00:48:50.672 cue: C06: walk briskly (a bit faster than normal) (20 s)
+00:49:10.678 cue: stop
+00:49:17.704 cue: C07: walk slowly (20 s)
+00:49:37.717 cue: stop
+00:49:45.341 cue: C08: walk normally, turn around at the end and walk back (20 s)
+00:50:05.341 cue: stop
+00:50:15.261 cue: C09: walk normally (20 s)
+00:50:35.269 cue: stop
+00:50:45.996 cue: C10: walk normally (20 s)
+00:51:06.013 cue: stop
+00:51:17.198 cue: C11: walk normally carrying it by the handle (20 s)
+00:51:37.212 cue: stop
+00:51:53.386 cue: C12: walk normally (20 s)
+00:52:13.402 cue: stop
+00:52:25.330 cue: C13: walk normally around the room (20 s)
+00:52:45.338 cue: stop
+00:52:55.488 cue: C14: walk briskly (a bit faster than normal) (20 s)
+00:53:15.497 cue: stop
+00:53:23.151 cue: C15: walk normally (20 s)
+00:53:43.153 cue: stop
+00:53:51.350 cue: C16: walk slowly (20 s)
+00:54:11.355 cue: stop
+00:54:22.431 cue: C17: walk normally (20 s)
+00:54:42.440 cue: stop
+00:54:56.222 cue: C18: walk normally carrying it by the handle (20 s)
+00:55:16.225 cue: stop
+00:55:39.422 cue: C19: walk normally, turn around at the end and walk back (20 s)
+00:55:59.432 cue: stop
+00:56:08.566 cue: C20: walk normally (20 s)
+00:56:28.567 cue: stop
+00:56:30.697 sent: infer log off
+00:56:31.085 sent: infer
+00:56:31.476 sent: ui
+00:56:31.833 sent: log 40
+00:56:32.499 sent: diag mem
+00:56:32.923 sent: version

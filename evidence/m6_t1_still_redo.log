@@ -1,0 +1,152 @@
+00:42:55.740 > [event] seq=1318 t=902784 rtc-unset boot=41 STATE mode=RUN state=ACCESS conf=60 a=0 b=0
+00:42:55.740 > [event] seq=1319 t=902784 rtc-unset boot=41 ACCESS mode=RUN state=ACCESS conf=60 a=0 b=0
+00:42:59.001 > 
+00:42:59.001 > 
+00:42:59.001 > === PackSense 0.5.0-m5 (git 2b022d6) built Dec 12 2026 22:17:50 ===
+00:42:59.001 > [boot] board: RT-Spark HW1.1 | MCU dev_id=0x413 rev_id=0x101f flash=1024 KB
+00:42:59.063 > [boot] reset cause: PIN (RCC_CSR=0x04000000)
+00:42:59.063 > [boot] clock source: HSE 8 MHz crystal -> PLL
+00:42:59.063 > [boot] RCC: SWS=PLL PLLSRC=HSE M=8 N=336 P=2 Q=7 flash_latency=5 WS
+00:42:59.067 > [boot] clocks (computed, HSE_VALUE=8000000): SYSCLK=168000000 HCLK=168000000 PCLK1=42000000 PCLK2=84000000 Hz
+00:42:59.067 > [boot] HAL init OK: HAL v1.8.5, HAL tick on TIM6 (prio 4), NVIC grouping 4
+00:42:59.067 > [boot] FPU: CPACR CP10/CP11=full access
+00:42:59.068 > [boot] FreeRTOS V11.1.0: tick 1000 Hz, heap 40960 B (heap_4, 40944 B usable), max syscall prio 5
+00:42:59.068 > [boot] CCM RAM: 47848 of 65536 B used (.ccmram)
+00:42:59.068 > [boot] starting scheduler
+00:42:59.068 > [selftest] t=0 boot self-test
+00:42:59.068 > [cli] ready, type 'help'
+00:42:59.068 > > [rtos] scheduler started, first task running at tick 0
+00:42:59.248 > [log] event log: 1255 records, next slot 1255, boot 42
+00:42:59.434 > [selftest] LCD        OK
+00:42:59.558 > [selftest] IMU        OK
+00:42:59.806 > [selftest] ALS/PS     OK
+00:42:59.806 > [selftest] AHT        OK
+00:42:59.806 > [selftest] RTC        OK LSE time unset
+00:42:59.806 > [selftest] SPI flash  OK 8192 KB
+00:42:59.868 > [selftest] LED matrix OK
+00:42:59.868 > [selftest] SD card    absent
+00:42:59.868 > [selftest] Codec      OK
+00:43:00.861 > [selftest] Wi-Fi      OK 2.1.0-a7a0 off
+00:43:00.861 > [selftest] Model      OK 688210ce
+00:43:00.861 > [selftest] t=1788 boot: 10 OK, 1 absent, 0 FAIL (mask 0x000) in 1788 ms
+00:43:00.861 > [event] seq=1320 t=1789 rtc-unset boot=42 BOOT mode=BOOT state=- conf=0 a=67108864 b=0
+00:43:02.851 > [wdg] t=3789 IWDG started: timeout 4000 ms, check-in window 2000 ms, 7 tasks
+00:43:02.851 > [mode] t=3789 BOOT -> RUN
+00:43:02.911 > inf[event] seq=1321 t=3789 rtc-unset boot=42 MODE mode=RUN state=- conf=0 a=1 b=0
+00:43:02.911 > er log off
+00:43:02.972 > > [event] seq=1322 t=5792 rtc-unset boot=42 STATE mode=RUN state=ACCESS conf=100 a=0 b=0
+00:43:04.897 > [event] seq=1323 t=5792 rtc-unset boot=42 ACCESS mode=RUN state=ACCESS conf=100 a=0 b=0
+00:43:18.373 > [event] seq=1324 t=19282 rtc-unset boot=42 STATE mode=RUN state=STILL conf=47 a=0 b=0
+00:43:20.911 > [event] seq=1325 t=21782 rtc-unset boot=42 STATE mode=RUN state=ACCESS conf=65 a=0 b=0
+00:43:20.911 > [event] seq=1326 t=21782 rtc-unset boot=42 ACCESS mode=RUN state=ACCESS conf=65 a=0 b=0
+00:43:21.876 > [event] seq=1327 t=22782 rtc-unset boot=42 STATE mode=RUN state=CARRIED conf=43 a=0 b=0
+00:43:22.857 > [event] seq=1328 t=23782 rtc-unset boot=42 STATE mode=RUN state=ROUGH conf=79 a=0 b=0
+00:43:22.921 > [event] seq=1329 t=23782 rtc-unset boot=42 ROUGH mode=RUN state=ROUGH conf=79 a=0 b=0
+00:43:26.340 > infer
+00:43:26.398 > [infer] t=27298 active, model present (688210ce), windows 44: valid 44, classified 44, rejected 0 (imu 0, als 0, gap 0), results dropped 0
+00:43:26.398 > [infer] decisions: STILL 5, CARRIED 2, ROUGH 8, ACCESS 29
+00:43:26.398 > [infer] timing over the last 44 windows: features median 3128 us p95 4659 us max 12725 us; MLP median 123 us p95 125 us max 125 us
+00:43:26.398 > [infer] last window 44: valid, why: motion sd 0.011 g, jerk 0.44 m/s2, light 0.0 lux, prox 1023, tilt 2.2 deg
+00:43:26.399 > > infer log on
+00:43:26.767 > > [win] n=45 t_end=27779 valid=1 raw=STILL base=STILL p=0.713,0.000,0.249,0.037 state=STILL conf=0.529 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+00:43:26.882 > [event] seq=1330 t=27782 rtc-unset boot=42 STATE mode=RUN state=STILL conf=53 a=0 b=0
+00:43:27.362 > [win] n=46 t_end=28279 valid=1 raw=STILL base=STILL p=0.972,0.000,0.025,0.002 state=STILL conf=0.733 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+00:43:27.875 > [win] n=47 t_end=28779 valid=1 raw=STILL base=STILL p=0.974,0.000,0.024,0.002 state=STILL conf=0.887 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+00:43:28.375 > [win] n=48 t_end=29279 valid=1 raw=STILL base=STILL p=0.976,0.000,0.022,0.002 state=STILL conf=0.974 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+00:43:28.869 > [win] n=49 t_end=29779 valid=1 raw=STILL base=STILL p=0.970,0.000,0.028,0.002 state=STILL conf=0.974 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+00:43:29.366 > [win] n=50 t_end=30279 valid=1 raw=STILL base=STILL p=0.960,0.000,0.038,0.003 state=STILL conf=0.969 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+00:43:29.895 > [win] n=51 t_end=30779 valid=1 raw=STILL base=STILL p=0.965,0.000,0.032,0.002 state=STILL conf=0.965 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+00:43:30.362 > [win] n=52 t_end=31279 valid=1 raw=STILL base=STILL p=0.973,0.000,0.025,0.002 state=STILL conf=0.966 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+00:43:30.862 > [win] n=53 t_end=31779 valid=1 raw=STILL base=STILL p=0.978,0.000,0.020,0.002 state=STILL conf=0.972 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+00:43:31.361 > [win] n=54 t_end=32279 valid=1 raw=STILL base=STILL p=0.988,0.000,0.010,0.001 state=STILL conf=0.980 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+00:43:31.860 > [win] n=55 t_end=32779 valid=1 raw=STILL base=STILL p=0.989,0.000,0.009,0.001 state=STILL conf=0.985 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+00:43:32.357 > [win] n=56 t_end=33279 valid=1 raw=STILL base=STILL p=0.985,0.000,0.013,0.001 state=STILL conf=0.988 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+00:43:32.854 > [win] n=57 t_end=33779 valid=1 raw=STILL base=STILL p=0.979,0.000,0.019,0.002 state=STILL conf=0.985 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+00:43:33.355 > [win] n=58 t_end=34279 valid=1 raw=STILL base=STILL p=0.970,0.000,0.028,0.002 state=STILL conf=0.978 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+00:43:33.857 > [win] n=59 t_end=34779 valid=1 raw=STILL base=STILL p=0.955,0.000,0.042,0.003 state=STILL conf=0.968 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+00:43:34.352 > [win] n=60 t_end=35279 valid=1 raw=STILL base=STILL p=0.948,0.000,0.049,0.004 state=STILL conf=0.958 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=19
+00:43:34.910 > [win] n=61 t_end=35779 valid=1 raw=STILL base=STILL p=0.944,0.000,0.052,0.004 state=STILL conf=0.949 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+00:43:35.407 > [win] n=62 t_end=36279 valid=1 raw=STILL base=STILL p=0.948,0.000,0.048,0.004 state=STILL conf=0.946 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+00:43:35.900 > [win] n=63 t_end=36779 valid=1 raw=STILL base=STILL p=0.958,0.000,0.039,0.003 state=STILL conf=0.950 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+00:43:36.382 > [win] n=64 t_end=37279 valid=1 raw=STILL base=STILL p=0.958,0.000,0.038,0.003 state=STILL conf=0.955 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+00:43:36.882 > [win] n=65 t_end=37779 valid=1 raw=STILL base=STILL p=0.963,0.000,0.034,0.003 state=STILL conf=0.960 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+00:43:37.382 > [win] n=66 t_end=38279 valid=1 raw=STILL base=STILL p=0.975,0.000,0.023,0.002 state=STILL conf=0.966 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+00:43:37.878 > [win] n=67 t_end=38779 valid=1 raw=STILL base=STILL p=0.981,0.000,0.017,0.002 state=STILL conf=0.973 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+00:43:38.372 > [win] n=68 t_end=39279 valid=1 raw=STILL base=STILL p=0.987,0.000,0.011,0.001 state=STILL conf=0.981 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=19
+00:43:38.874 > [win] n=69 t_end=39779 valid=1 raw=STILL base=STILL p=0.991,0.000,0.008,0.001 state=STILL conf=0.986 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+00:43:39.373 > [win] n=70 t_end=40279 valid=1 raw=STILL base=STILL p=0.988,0.000,0.011,0.001 state=STILL conf=0.989 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+00:43:39.873 > [win] n=71 t_end=40779 valid=1 raw=STILL base=STILL p=0.986,0.000,0.013,0.001 state=STILL conf=0.988 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+00:43:40.370 > [win] n=72 t_end=41279 valid=1 raw=STILL base=STILL p=0.984,0.000,0.014,0.001 state=STILL conf=0.986 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+00:43:40.872 > [win] n=73 t_end=41779 valid=1 raw=STILL base=STILL p=0.979,0.000,0.019,0.002 state=STILL conf=0.983 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+00:43:41.368 > [win] n=74 t_end=42279 valid=1 raw=STILL base=STILL p=0.972,0.000,0.026,0.002 state=STILL conf=0.979 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+00:43:41.867 > [win] n=75 t_end=42779 valid=1 raw=STILL base=STILL p=0.965,0.000,0.032,0.003 state=STILL conf=0.972 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+00:43:42.364 > [win] n=76 t_end=43279 valid=1 raw=STILL base=STILL p=0.962,0.000,0.035,0.003 state=STILL conf=0.966 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+00:43:42.863 > [win] n=77 t_end=43779 valid=1 raw=STILL base=STILL p=0.965,0.000,0.033,0.003 state=STILL conf=0.964 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+00:43:43.363 > [win] n=78 t_end=44279 valid=1 raw=STILL base=STILL p=0.974,0.000,0.024,0.002 state=STILL conf=0.967 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+00:43:43.897 > [win] n=79 t_end=44779 valid=1 raw=STILL base=STILL p=0.982,0.000,0.017,0.002 state=STILL conf=0.974 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+00:43:44.383 > [win] n=80 t_end=45279 valid=1 raw=STILL base=STILL p=0.988,0.000,0.010,0.001 state=STILL conf=0.981 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+00:43:44.787 > infer log off
+00:43:44.847 > > infer
+00:43:45.229 > [infer] t=46138 active, model present (688210ce), windows 81: valid 81, classified 81, rejected 0 (imu 0, als 0, gap 0), results dropped 0
+00:43:45.230 > [infer] decisions: STILL 42, CARRIED 2, ROUGH 8, ACCESS 29
+00:43:45.230 > [infer] timing over the last 80 windows: features median 3127 us p95 4653 us max 12725 us; MLP median 123 us p95 124 us max 125 us
+00:43:45.230 > [infer] last window 81: valid, why: motion sd 0.004 g, jerk 0.15 m/s2, light 0.0 lux, prox 1023, tilt 0.0 deg
+00:43:45.289 > > ui
+00:43:45.614 > [ui] mode RUN, alarm off, muted no, climate ok, lcd ok; window-close -> feedback over 82 windows: median 19 ms p95 20 ms max 28 ms
+00:43:45.667 > > log 40
+00:43:46.019 > [log] flash OK, 1266 records (capacity 2048), boot 42, written 11, write errors 0, dropped 0
+00:43:46.019 > [log] seq=1291 t=630782 rtc-unset boot=41 STATE mode=RUN state=CARRIED conf=48 a=0 b=0
+00:43:46.019 > [log] seq=1292 t=636782 rtc-unset boot=41 STATE mode=RUN state=ACCESS conf=33 a=0 b=0
+00:43:46.080 > [log] seq=1293 t=644282 rtc-unset boot=41 STATE mode=RUN state=STILL conf=58 a=0 b=0
+00:43:46.080 > [log] seq=1294 t=664782 rtc-unset boot=41 STATE mode=RUN state=ACCESS conf=55 a=0 b=0
+00:43:46.080 > [log] seq=1295 t=664782 rtc-unset boot=41 ACCESS mode=RUN state=ACCESS conf=55 a=0 b=0
+00:43:46.080 > [log] seq=1296 t=666782 rtc-unset boot=41 STATE mode=RUN state=STILL conf=66 a=0 b=0
+00:43:46.080 > [log] seq=1297 t=688782 rtc-unset boot=41 STATE mode=RUN state=ACCESS conf=45 a=0 b=0
+00:43:46.080 > [log] seq=1298 t=694782 rtc-unset boot=41 STATE mode=RUN state=STILL conf=69 a=0 b=0
+00:43:46.080 > [log] seq=1299 t=697283 rtc-unset boot=41 STATE mode=RUN state=ACCESS conf=71 a=0 b=0
+00:43:46.080 > [log] seq=1300 t=697283 rtc-unset boot=41 ACCESS mode=RUN state=ACCESS conf=71 a=0 b=0
+00:43:46.143 > [log] seq=1301 t=702282 rtc-unset boot=41 STATE mode=RUN state=CARRIED conf=49 a=0 b=0
+00:43:46.143 > [log] seq=1302 t=711283 rtc-unset boot=41 STATE mode=RUN state=ACCESS conf=54 a=0 b=0
+00:43:46.143 > [log] seq=1303 t=711283 rtc-unset boot=41 ACCESS mode=RUN state=ACCESS conf=54 a=0 b=0
+00:43:46.144 > [log] seq=1304 t=712782 rtc-unset boot=41 STATE mode=RUN state=STILL conf=67 a=0 b=0
+00:43:46.144 > [log] seq=1305 t=736782 rtc-unset boot=41 STATE mode=RUN state=CARRIED conf=23 a=0 b=0
+00:43:46.144 > [log] seq=1306 t=741283 rtc-unset boot=41 STATE mode=RUN state=ACCESS conf=42 a=0 b=0
+00:43:46.144 > [log] seq=1307 t=747283 rtc-unset boot=41 STATE mode=RUN state=STILL conf=62 a=0 b=0
+00:43:46.144 > [log] seq=1308 t=772282 rtc-unset boot=41 STATE mode=RUN state=ACCESS conf=37 a=0 b=0
+00:43:46.204 > [log] seq=1309 t=774282 rtc-unset boot=41 STATE mode=RUN state=CARRIED conf=67 a=0 b=0
+00:43:46.204 > [log] seq=1310 t=775283 rtc-unset boot=41 STATE mode=RUN state=ROUGH conf=34 a=0 b=0
+00:43:46.204 > [log] seq=1311 t=776282 rtc-unset boot=41 STATE mode=RUN state=CARRIED conf=65 a=0 b=0
+00:43:46.204 > [log] seq=1312 t=779782 rtc-unset boot=41 STATE mode=RUN state=ACCESS conf=57 a=0 b=0
+00:43:46.206 > [log] seq=1313 t=779782 rtc-unset boot=41 ACCESS mode=RUN state=ACCESS conf=57 a=0 b=0
+00:43:46.206 > [log] seq=1314 t=789283 rtc-unset boot=41 STATE mode=RUN state=STILL conf=40 a=0 b=0
+00:43:46.206 > [log] seq=1315 t=790784 rtc-unset boot=41 STATE mode=RUN state=ACCESS conf=79 a=0 b=0
+00:43:46.206 > [log] seq=1316 t=790784 rtc-unset boot=41 ACCESS mode=RUN state=ACCESS conf=79 a=0 b=0
+00:43:46.267 > [log] seq=1317 t=792784 rtc-unset boot=41 STATE mode=RUN state=STILL conf=64 a=0 b=0
+00:43:46.267 > [log] seq=1318 t=902784 rtc-unset boot=41 STATE mode=RUN state=ACCESS conf=60 a=0 b=0
+00:43:46.267 > [log] seq=1319 t=902784 rtc-unset boot=41 ACCESS mode=RUN state=ACCESS conf=60 a=0 b=0
+00:43:46.267 > [log] seq=1320 t=1789 rtc-unset boot=42 BOOT mode=BOOT state=- conf=0 a=67108864 b=0
+00:43:46.267 > [log] seq=1321 t=3789 rtc-unset boot=42 MODE mode=RUN state=- conf=0 a=1 b=0
+00:43:46.267 > [log] seq=1322 t=5792 rtc-unset boot=42 STATE mode=RUN state=ACCESS conf=100 a=0 b=0
+00:43:46.267 > [log] seq=1323 t=5792 rtc-unset boot=42 ACCESS mode=RUN state=ACCESS conf=100 a=0 b=0
+00:43:46.267 > [log] seq=1324 t=19282 rtc-unset boot=42 STATE mode=RUN state=STILL conf=47 a=0 b=0
+00:43:46.328 > [log] seq=1325 t=21782 rtc-unset boot=42 STATE mode=RUN state=ACCESS conf=65 a=0 b=0
+00:43:46.328 > [log] seq=1326 t=21782 rtc-unset boot=42 ACCESS mode=RUN state=ACCESS conf=65 a=0 b=0
+00:43:46.328 > [log] seq=1327 t=22782 rtc-unset boot=42 STATE mode=RUN state=CARRIED conf=43 a=0 b=0
+00:43:46.328 > [log] seq=1328 t=23782 rtc-unset boot=42 STATE mode=RUN state=ROUGH conf=79 a=0 b=0
+00:43:46.328 > [log] seq=1329 t=23782 rtc-unset boot=42 ROUGH mode=RUN state=ROUGH conf=79 a=0 b=0
+00:43:46.328 > [log] seq=1330 t=27782 rtc-unset boot=42 STATE mode=RUN state=STILL conf=53 a=0 b=0
+00:43:46.329 > > diag mem
+00:43:46.699 > [diag mem] t=47639 heap_free=40944 heap_min=40928 console_rx_dropped=0
+00:43:46.699 > [diag mem] task            prio state    hwm_words cpu_permille
+00:43:46.762 > [diag mem] CLI                2 run            772            0
+00:43:46.762 > [diag mem] IDLE               0 ready          101          940
+00:43:46.762 > [diag mem] Sensor             5 blocked        369            4
+00:43:46.762 > [diag mem] Ui                 3 blocked        488           42
+00:43:46.762 > [diag mem] Log                1 blocked        866            2
+00:43:46.762 > [diag mem] Env                2 blocked        306            1
+00:43:46.762 > [diag mem] Infer              4 blocked        880            8
+00:43:46.762 > [diag mem] Capture            3 blocked        693            0
+00:43:46.762 > [diag mem] Heartbeat          1 blocked        124            0
+00:43:46.762 > [diag mem] Tmr Svc            2 blocked        206            0
+00:43:46.762 > > version
+00:43:47.132 > PackSense 0.5.0-m5 (git 2b022d6) built Dec 12 2026 22:17:48
