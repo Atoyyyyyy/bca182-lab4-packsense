@@ -103,7 +103,7 @@ def main():
         sys.exit("no T1 trials found in the notes files")
     used = [r for r in results if r["ok"]]
     dropped = [r for r in results if not r["ok"]]
-    seen = collections.Counter(r["trial"] for r in results)
+    seen = collections.Counter(r["trial"] for r in used)  # a repeated trial replaces its ok=0 run
     dup = sorted(k for k, v in seen.items() if v > 1)
 
     def table(head, rows):

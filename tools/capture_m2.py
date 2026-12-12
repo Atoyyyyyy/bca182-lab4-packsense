@@ -346,11 +346,17 @@ T1_INTRO = {
 }
 
 
-def t1_plan(cls):
-    """One T1 run (20 trials of one class) from docs/test_sheets/T1.csv."""
+def t1_plan(cls, only=None):
+    """One T1 run (20 trials of one class) from docs/test_sheets/T1.csv; `only` = a set of
+    trial ids to repeat (test plan: a trial marked as gone wrong is repeated)."""
     import csv
     with open(T1_SHEET, encoding="utf-8", newline="") as f:
         rows = [r for r in csv.DictReader(f) if r["class"].strip().lower() == cls]
+    if only:
+        missing = sorted(set(only) - {r["trial"] for r in rows})
+        if missing:
+            sys.exit("not %s trials in %s: %s" % (cls.upper(), T1_SHEET, ", ".join(missing)))
+        rows = [r for r in rows if r["trial"] in only]
     steps = [
         ("say", T1_INTRO[cls] + "\n   Bag set-up: board flat against the back panel, LCD facing into the compartment, as in\n"
                 "   the recordings (docs/test_sheets/m3_capture.md). The USB cable leaves through the corner of\n"
@@ -1021,7 +1027,21 @@ def main():
     ap.add_argument("--force", action="store_true", help="overwrite existing evidence logs")
     ap.add_argument("--out-dir", default=os.path.join(ROOT, "evidence"),
                     help="where to write the logs (default: evidence/; use another folder for a practice run)")
+    ap.add_argument("--trials", help="m6_t1_<class> only: repeat just these trials, e.g. S06 or S06,S11; "
+                                     "writes m6_t1_<class>_redo.log (then _redo2, ...)")
     args = ap.parse_args()
+
+    if args.trials:
+        if not args.sensor.startswith("m6_t1_"):
+            sys.exit("--trials works with m6_t1_still / _carried / _rough / _access only")
+        cls = args.sensor[len("m6_t1_"):]
+        only = {t.strip().upper() for t in args.trials.split(",") if t.strip()}
+        k, name = 1, args.sensor + "_redo"
+        while os.path.exists(os.path.join(args.out_dir, name + ".log")):
+            k += 1
+            name = "%s_redo%d" % (args.sensor, k)
+        PLANS[name] = t1_plan(cls, only)
+        args.sensor = name
 
     if args.flash:
         pio = os.path.join(os.path.expanduser("~"), ".platformio", "penv", "Scripts", "pio.exe")
