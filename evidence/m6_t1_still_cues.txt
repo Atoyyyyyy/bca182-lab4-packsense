@@ -1,0 +1,50 @@
+# operator cues shown by tools/capture_m2.py (PC time, 2026-12-13)
+00:28:22.228 sent: infer
+00:28:22.658 sent: infer log on
+00:28:31.641 cue: S01: hands off (12 s)
+00:28:43.661 cue: stop
+00:29:12.126 cue: S02: hands off (12 s)
+00:29:24.136 cue: stop
+00:29:51.376 cue: S03: hands off (12 s)
+00:30:03.396 cue: stop
+00:30:33.978 cue: S04: hands off (12 s)
+00:30:45.994 cue: stop
+00:31:17.274 cue: S05: hands off (12 s)
+00:31:29.285 cue: stop
+00:31:51.396 cue: S06: hands off (12 s)
+00:32:03.416 cue: stop
+00:32:22.712 answer: S06 went wrong: the table is shaky
+00:32:34.635 cue: S07: hands off (12 s)
+00:32:46.654 cue: stop
+00:33:03.026 cue: S08: hands off (12 s)
+00:33:15.029 cue: stop
+00:33:41.883 cue: S09: hands off (12 s)
+00:33:53.903 cue: stop
+00:34:12.668 cue: S10: hands off (12 s)
+00:34:24.678 cue: stop
+00:34:49.114 cue: S11: hands off (12 s)
+00:35:01.123 cue: stop
+00:35:17.534 cue: S12: hands off (12 s)
+00:35:29.541 cue: stop
+00:35:51.747 cue: S13: hands off (12 s)
+00:36:03.763 cue: stop
+00:36:40.618 cue: S14: hands off (12 s)
+00:36:52.626 cue: stop
+00:37:16.173 cue: S15: hands off (12 s)
+00:37:28.184 cue: stop
+00:38:01.211 cue: S16: hands off (12 s)
+00:38:13.217 cue: stop
+00:38:35.616 cue: S17: hands off (12 s)
+00:38:47.631 cue: stop
+00:38:58.586 cue: S18: hands off (12 s)
+00:39:10.595 cue: stop
+00:39:46.088 cue: S19: hands off (12 s)
+00:39:58.092 cue: stop
+00:40:19.088 cue: S20: hands off (12 s)
+00:40:31.091 cue: stop
+00:40:33.881 sent: infer log off
+00:40:34.308 sent: infer
+00:40:34.739 sent: ui
+00:40:35.115 sent: log 40
+00:40:35.795 sent: diag mem
+00:40:36.238 sent: version
