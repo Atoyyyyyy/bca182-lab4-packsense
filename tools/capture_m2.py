@@ -806,7 +806,8 @@ def run_plan(name, port, force, out_dir):
                             if not given or any(w not in words for w in given):
                                 print("   Please answer with those words only (not y/n).")
                                 ans = ""
-                            elif ans == "done":
+                            elif ans == "done" and "video" not in step[1].lower():
+                                # photo questions only; videos are linked in evidence/video_links.md
                                 photo = os.path.join(out_dir, "m2_%s_test.jpg" % name)
                                 if not os.path.exists(photo):
                                     print("   %s is not there yet. Save it, then type done (or skip)." % photo)
