@@ -1,0 +1,54 @@
+# operator cues shown by tools/capture_m2.py (PC time, 2026-12-13)
+00:01:16.512 sent: infer log on
+00:01:16.911 cue: reference: hands off (10 s)
+00:01:26.929 cue: stop
+00:01:26.929 sent: fault inject imu
+00:01:27.389 cue: IMU reads now fail: watch the LCD bottom line (12 s)
+00:01:39.402 cue: stop
+00:02:26.748 answer: Does the LCD show 'Sensor fault - IMU' (and is the red LED on)? (y/n) -> y
+00:02:26.748 sent: fault
+00:02:27.159 sent: fault clear imu
+00:02:27.594 cue: IMU fault cleared: watch the LCD (10 s)
+00:02:37.606 cue: stop
+00:02:41.173 answer: Did the fault line go away and the state come back? (y/n) -> y
+00:02:41.177 sent: fault inject als
+00:02:46.262 cue: light/proximity reads now fail: watch the LCD bottom line (12 s)
+00:02:58.280 cue: stop
+00:03:18.634 answer: Does the LCD show 'Sensor fault - ALS/PS'? (y/n) -> y
+00:03:18.634 sent: fault clear als
+00:03:19.069 cue: ALS fault cleared: watch the LCD (10 s)
+00:03:29.081 cue: stop
+00:03:29.081 sent: fault inject aht
+00:03:29.499 cue: temperature/humidity reads now fail: the state should keep updating (12 s)
+00:03:41.512 cue: stop
+00:03:57.380 answer: Does the LCD show 'Sensor fault - AHT' while the state keeps updating? (y/n, or what you saw) -> y
+00:03:57.381 sent: fault clear aht
+00:03:57.835 cue: AHT fault cleared (10 s)
+00:04:07.851 cue: stop
+00:04:07.851 sent: fault
+00:04:08.262 sent: sd
+00:04:20.305 answer: Is the microSD slot empty (no card in the kit)? (y/n) -> y
+00:04:20.305 sent: wifi on
+00:04:21.703 cue: Wi-Fi module on (10 s)
+00:04:31.704 cue: stop
+00:04:31.704 sent: wifi off
+00:04:32.088 cue: Wi-Fi lost (module held in reset): the LCD should keep updating (15 s)
+00:04:47.108 cue: stop
+00:04:47.109 sent: wifi on
+00:04:48.548 sent: wifi stats
+00:04:48.981 cue: Wi-Fi back (10 s)
+00:04:58.998 cue: stop
+00:04:58.998 sent: infer
+00:04:59.408 cue: press RESET (RESET while classifying: the board should boot back into RUN by itself.)
+00:05:12.919 sent: infer log on
+00:05:13.322 cue: after RESET: hands off (10 s)
+00:05:23.340 cue: stop
+00:05:23.340 sent: log 20
+00:05:23.856 sent: fault hang infer
+00:05:24.254 cue: wait for the board to reboot by itself (The inference task stops checking in: the watchdog should reset the board within ~8 s.)
+00:05:29.521 cue: reboot seen
+00:05:34.469 sent: fault
+00:05:34.878 sent: log 10
+00:05:35.313 sent: infer
+00:05:35.743 sent: diag mem
+00:05:42.963 answer: After the watchdog reset, is the board back in RUN with the state updating? (y/n) -> y

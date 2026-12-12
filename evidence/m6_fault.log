@@ -1,0 +1,768 @@
+00:00:46.994 > [win] n=938 t_end=474279 valid=1 raw=ACCESS base=ACCESS p=0.020,0.000,0.000,0.980 state=ACCESS conf=0.953 unc=0 fault=0x0 bad=0/0 t_feat_us=4696 t_inf_us=124 lat_ms=20
+00:00:47.491 > [win] n=939 t_end=474779 valid=1 raw=ACCESS base=ACCESS p=0.019,0.000,0.000,0.981 state=ACCESS conf=0.978 unc=0 fault=0x0 bad=0/0 t_feat_us=4696 t_inf_us=124 lat_ms=20
+00:00:47.987 > [win] n=940 t_end=475279 valid=1 raw=ACCESS base=ACCESS p=0.024,0.000,0.000,0.976 state=ACCESS conf=0.979 unc=0 fault=0x0 bad=0/0 t_feat_us=4695 t_inf_us=124 lat_ms=21
+00:00:48.484 > [win] n=941 t_end=475779 valid=1 raw=ACCESS base=ACCESS p=0.043,0.000,0.000,0.957 state=ACCESS conf=0.971 unc=0 fault=0x0 bad=0/0 t_feat_us=4671 t_inf_us=124 lat_ms=20
+00:00:48.980 > [win] n=942 t_end=476279 valid=1 raw=ACCESS base=ACCESS p=0.048,0.000,0.000,0.952 state=ACCESS conf=0.962 unc=0 fault=0x0 bad=0/0 t_feat_us=4664 t_inf_us=124 lat_ms=20
+00:00:49.539 > [win] n=943 t_end=476779 valid=1 raw=ACCESS base=ACCESS p=0.059,0.000,0.000,0.941 state=ACCESS conf=0.950 unc=0 fault=0x0 bad=0/0 t_feat_us=4659 t_inf_us=124 lat_ms=20
+00:00:50.013 > [win] n=944 t_end=477279 valid=1 raw=ACCESS base=ACCESS p=0.067,0.000,0.000,0.933 state=ACCESS conf=0.942 unc=0 fault=0x0 bad=0/0 t_feat_us=4658 t_inf_us=124 lat_ms=21
+00:00:50.496 > [win] n=945 t_end=477779 valid=1 raw=ACCESS base=ACCESS p=0.174,0.000,0.000,0.826 state=ACCESS conf=0.900 unc=0 fault=0x0 bad=0/0 t_feat_us=4663 t_inf_us=124 lat_ms=20
+00:00:51.015 > [win] n=946 t_end=478279 valid=1 raw=ACCESS base=ACCESS p=0.159,0.000,0.000,0.841 state=ACCESS conf=0.867 unc=0 fault=0x0 bad=0/0 t_feat_us=4657 t_inf_us=123 lat_ms=20
+00:00:51.515 > [win] n=947 t_end=478779 valid=1 raw=ACCESS base=ACCESS p=0.146,0.000,0.000,0.854 state=ACCESS conf=0.840 unc=0 fault=0x0 bad=0/0 t_feat_us=4668 t_inf_us=124 lat_ms=20
+00:00:52.035 > [win] n=948 t_end=479279 valid=1 raw=ACCESS base=ACCESS p=0.113,0.000,0.000,0.887 state=ACCESS conf=0.861 unc=0 fault=0x0 bad=0/0 t_feat_us=4641 t_inf_us=123 lat_ms=21
+00:00:52.535 > [win] n=949 t_end=479779 valid=1 raw=ACCESS base=ACCESS p=0.137,0.000,0.000,0.863 state=ACCESS conf=0.868 unc=0 fault=0x0 bad=0/0 t_feat_us=4626 t_inf_us=123 lat_ms=20
+00:00:53.034 > [win] n=950 t_end=480279 valid=1 raw=ACCESS base=ACCESS p=0.162,0.000,0.000,0.838 state=ACCESS conf=0.863 unc=0 fault=0x0 bad=0/0 t_feat_us=4642 t_inf_us=123 lat_ms=20
+00:00:53.534 > [win] n=951 t_end=480779 valid=1 raw=ACCESS base=ACCESS p=0.210,0.000,0.000,0.790 state=ACCESS conf=0.830 unc=0 fault=0x0 bad=0/0 t_feat_us=4641 t_inf_us=123 lat_ms=20
+00:00:54.000 > [win] n=952 t_end=481279 valid=1 raw=ACCESS base=ACCESS p=0.216,0.000,0.000,0.784 state=ACCESS conf=0.804 unc=0 fault=0x0 bad=0/0 t_feat_us=4656 t_inf_us=123 lat_ms=21
+00:00:54.515 > [win] n=953 t_end=481779 valid=1 raw=ACCESS base=ACCESS p=0.165,0.000,0.000,0.835 state=ACCESS conf=0.803 unc=0 fault=0x0 bad=0/0 t_feat_us=4675 t_inf_us=124 lat_ms=20
+00:00:55.039 > [win] n=954 t_end=482279 valid=1 raw=ACCESS base=ACCESS p=0.144,0.000,0.000,0.856 state=ACCESS conf=0.825 unc=0 fault=0x0 bad=0/0 t_feat_us=4675 t_inf_us=124 lat_ms=20
+00:00:55.480 > [win] n=955 t_end=482779 valid=1 raw=ACCESS base=ACCESS p=0.148,0.000,0.000,0.852 state=ACCESS conf=0.848 unc=0 fault=0x0 bad=0/0 t_feat_us=4676 t_inf_us=124 lat_ms=20
+00:00:55.993 > [win] n=956 t_end=483279 valid=1 raw=ACCESS base=ACCESS p=0.142,0.000,0.000,0.858 state=ACCESS conf=0.855 unc=0 fault=0x0 bad=0/0 t_feat_us=4687 t_inf_us=124 lat_ms=21
+00:00:56.303 > 
+00:00:56.303 > 
+00:00:56.303 > === PackSense 0.5.0-m5 (git 2b022d6) built Dec 12 2026 22:17:50 ===
+00:00:56.304 > [boot] board: RT-Spark HW1.1 | MCU dev_id=0x413 rev_id=0x101f flash=1024 KB
+00:00:56.304 > [boot] reset cause: PIN (RCC_CSR=0x04000000)
+00:00:56.304 > [boot] clock source: HSE 8 MHz crystal -> PLL
+00:00:56.304 > [boot] RCC: SWS=PLL PLLSRC=HSE M=8 N=336 P=2 Q=7 flash_latency=5 WS
+00:00:56.304 > [boot] clocks (computed, HSE_VALUE=8000000): SYSCLK=168000000 HCLK=168000000 PCLK1=42000000 PCLK2=84000000 Hz
+00:00:56.304 > [boot] HAL init OK: HAL v1.8.5, HAL tick on TIM6 (prio 4), NVIC grouping 4
+00:00:56.363 > [boot] FPU: CPACR CP10/CP11=full access
+00:00:56.363 > [boot] FreeRTOS V11.1.0: tick 1000 Hz, heap 40960 B (heap_4, 40944 B usable), max syscall prio 5
+00:00:56.363 > [boot] CCM RAM: 47848 of 65536 B used (.ccmram)
+00:00:56.364 > [boot] starting scheduler
+00:00:56.364 > [selftest] t=0 boot self-test
+00:00:56.364 > [cli] ready, type 'help'
+00:00:56.364 > > [rtos] scheduler started, first task running at tick 0
+00:00:56.489 > [log] event log: 990 records, next slot 990, boot 37
+00:00:56.739 > [selftest] LCD        OK
+00:00:56.865 > [selftest] IMU        OK
+00:00:57.114 > [selftest] ALS/PS     OK
+00:00:57.114 > [selftest] AHT        OK
+00:00:57.114 > [selftest] RTC        OK LSE time unset
+00:00:57.114 > [selftest] SPI flash  OK 8192 KB
+00:00:57.115 > [selftest] LED matrix OK
+00:00:57.115 > [selftest] SD card    absent
+00:00:57.115 > [selftest] Codec      OK
+00:00:58.160 > [selftest] Wi-Fi      OK 2.1.0-a7a0 off
+00:00:58.160 > [selftest] Model      OK 688210ce
+00:00:58.160 > [selftest] t=1788 boot: 10 OK, 1 absent, 0 FAIL (mask 0x000) in 1788 ms
+00:00:58.160 > [event] seq=1055 t=1789 rtc-unset boot=37 BOOT mode=BOOT state=- conf=0 a=67108864 b=0
+00:01:00.152 > [wdg] t=3789 IWDG started: timeout 4000 ms, check-in window 2000 ms, 7 tasks
+00:01:00.152 > [mode] t=3789 BOOT -> RUN
+00:01:00.152 > [event] seq=1056 t=3789 rtc-unset boot=37 MODE mode=RUN state=- conf=0 a=1 b=0
+00:01:00.213 > infer log off
+00:01:00.275 > > [event] seq=1057 t=5792 rtc-unset boot=37 STATE mode=RUN state=ACCESS conf=62 a=0 b=0
+00:01:02.193 > [event] seq=1058 t=5792 rtc-unset boot=37 ACCESS mode=RUN state=ACCESS conf=62 a=0 b=0
+00:01:16.535 > infer log on
+00:01:16.591 > > [win] n=30 t_end=20279 valid=1 raw=ACCESS base=ACCESS p=0.140,0.000,0.000,0.860 state=ACCESS conf=0.856 unc=0 fault=0x0 bad=0/0 t_feat_us=4652 t_inf_us=123 lat_ms=20
+00:01:17.171 > [win] n=31 t_end=20779 valid=1 raw=ACCESS base=ACCESS p=0.166,0.000,0.000,0.834 state=ACCESS conf=0.846 unc=0 fault=0x0 bad=0/0 t_feat_us=4654 t_inf_us=123 lat_ms=20
+00:01:17.635 > [win] n=32 t_end=21279 valid=1 raw=ACCESS base=ACCESS p=0.162,0.000,0.000,0.838 state=ACCESS conf=0.844 unc=0 fault=0x0 bad=0/0 t_feat_us=4667 t_inf_us=124 lat_ms=20
+00:01:18.159 > [win] n=33 t_end=21779 valid=1 raw=ACCESS base=ACCESS p=0.204,0.000,0.000,0.796 state=ACCESS conf=0.823 unc=0 fault=0x0 bad=0/0 t_feat_us=4674 t_inf_us=124 lat_ms=20
+00:01:18.653 > [win] n=34 t_end=22279 valid=1 raw=ACCESS base=ACCESS p=0.228,0.000,0.000,0.772 state=ACCESS conf=0.802 unc=0 fault=0x0 bad=0/0 t_feat_us=4663 t_inf_us=124 lat_ms=20
+00:01:19.150 > [win] n=35 t_end=22779 valid=1 raw=ACCESS base=ACCESS p=0.249,0.000,0.000,0.751 state=ACCESS conf=0.773 unc=0 fault=0x0 bad=0/0 t_feat_us=4673 t_inf_us=124 lat_ms=20
+00:01:19.648 > [win] n=36 t_end=23279 valid=1 raw=ACCESS base=ACCESS p=0.234,0.000,0.000,0.766 state=ACCESS conf=0.763 unc=0 fault=0x0 bad=0/0 t_feat_us=4663 t_inf_us=124 lat_ms=20
+00:01:20.146 > [win] n=37 t_end=23779 valid=1 raw=ACCESS base=ACCESS p=0.179,0.000,0.000,0.821 state=ACCESS conf=0.779 unc=0 fault=0x0 bad=0/0 t_feat_us=4660 t_inf_us=124 lat_ms=20
+00:01:20.644 > [win] n=38 t_end=24279 valid=1 raw=ACCESS base=ACCESS p=0.177,0.000,0.000,0.823 state=ACCESS conf=0.804 unc=0 fault=0x0 bad=0/0 t_feat_us=4658 t_inf_us=124 lat_ms=20
+00:01:21.141 > [win] n=39 t_end=24779 valid=1 raw=ACCESS base=ACCESS p=0.202,0.000,0.000,0.798 state=ACCESS conf=0.814 unc=0 fault=0x0 bad=0/0 t_feat_us=4654 t_inf_us=123 lat_ms=20
+00:01:21.642 > [win] n=40 t_end=25279 valid=1 raw=ACCESS base=ACCESS p=0.224,0.000,0.000,0.776 state=ACCESS conf=0.799 unc=0 fault=0x0 bad=0/0 t_feat_us=4644 t_inf_us=123 lat_ms=20
+00:01:22.150 > [win] n=41 t_end=25779 valid=1 raw=ACCESS base=ACCESS p=0.220,0.000,0.000,0.780 state=ACCESS conf=0.785 unc=0 fault=0x0 bad=0/0 t_feat_us=4649 t_inf_us=123 lat_ms=20
+00:01:22.671 > [win] n=42 t_end=26279 valid=1 raw=ACCESS base=ACCESS p=0.189,0.000,0.000,0.811 state=ACCESS conf=0.789 unc=0 fault=0x0 bad=0/0 t_feat_us=4645 t_inf_us=123 lat_ms=20
+00:01:23.134 > [win] n=43 t_end=26779 valid=1 raw=ACCESS base=ACCESS p=0.161,0.000,0.000,0.839 state=ACCESS conf=0.810 unc=0 fault=0x0 bad=0/0 t_feat_us=4648 t_inf_us=123 lat_ms=20
+00:01:23.678 > [win] n=44 t_end=27279 valid=1 raw=ACCESS base=ACCESS p=0.124,0.000,0.000,0.876 state=ACCESS conf=0.842 unc=0 fault=0x0 bad=0/0 t_feat_us=4655 t_inf_us=123 lat_ms=20
+00:01:24.145 > [win] n=45 t_end=27779 valid=1 raw=ACCESS base=ACCESS p=0.191,0.000,0.000,0.809 state=ACCESS conf=0.841 unc=0 fault=0x0 bad=0/0 t_feat_us=4651 t_inf_us=123 lat_ms=20
+00:01:24.640 > [win] n=46 t_end=28279 valid=1 raw=ACCESS base=ACCESS p=0.219,0.000,0.000,0.781 state=ACCESS conf=0.822 unc=0 fault=0x0 bad=0/0 t_feat_us=4652 t_inf_us=123 lat_ms=20
+00:01:25.141 > [win] n=47 t_end=28779 valid=1 raw=ACCESS base=ACCESS p=0.213,0.000,0.000,0.787 state=ACCESS conf=0.793 unc=0 fault=0x0 bad=0/0 t_feat_us=4651 t_inf_us=123 lat_ms=20
+00:01:25.637 > [win] n=48 t_end=29279 valid=1 raw=ACCESS base=ACCESS p=0.224,0.000,0.000,0.776 state=ACCESS conf=0.781 unc=0 fault=0x0 bad=0/0 t_feat_us=4652 t_inf_us=123 lat_ms=20
+00:01:26.135 > [win] n=49 t_end=29779 valid=1 raw=ACCESS base=ACCESS p=0.154,0.000,0.000,0.846 state=ACCESS conf=0.803 unc=0 fault=0x0 bad=0/0 t_feat_us=4647 t_inf_us=123 lat_ms=20
+00:01:26.634 > [win] n=50 t_end=30279 valid=1 raw=ACCESS base=ACCESS p=0.147,0.000,0.000,0.853 state=ACCESS conf=0.825 unc=0 fault=0x0 bad=0/0 t_feat_us=4665 t_inf_us=124 lat_ms=20
+00:01:26.944 > fault inject imu
+00:01:27.005 > [fault] t=30672 IMU reads now fail as a NACK (fault clear imu)
+00:01:27.067 > > [sensor] t=30699 IMU DEGRADED after 3 failed reads (injected fault); re-init every 5000 ms
+00:01:27.130 > [win] n=51 t_end=30779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=11/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:27.191 > [event] seq=1059 t=30779 rtc-unset boot=37 FAULT mode=RUN state=- conf=0 a=1 b=0
+00:01:27.687 > [win] n=52 t_end=31279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=61/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:28.126 > [win] n=53 t_end=31779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=111/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:28.635 > [win] n=54 t_end=32279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=161/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:29.161 > [win] n=55 t_end=32779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:29.660 > [win] n=56 t_end=33279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:30.143 > [win] n=57 t_end=33779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:30.640 > [win] n=58 t_end=34279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:31.140 > [win] n=59 t_end=34779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:31.636 > [win] n=60 t_end=35279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:32.160 > [win] n=61 t_end=35779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:32.635 > [win] n=62 t_end=36279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:32.685 > [event] seq=1060 t=36279 rtc-unset boot=37 CLIMATE mode=RUN state=- conf=0 a=1 b=0
+00:01:33.135 > [win] n=63 t_end=36779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:33.636 > [win] n=64 t_end=37279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:34.127 > [win] n=65 t_end=37779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:34.628 > [win] n=66 t_end=38279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:35.128 > [win] n=67 t_end=38779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:35.627 > [win] n=68 t_end=39279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:36.147 > [win] n=69 t_end=39779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:36.667 > [win] n=70 t_end=40279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:37.171 > [win] n=71 t_end=40779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:37.633 > [win] n=72 t_end=41279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:38.157 > [win] n=73 t_end=41779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:38.653 > [win] n=74 t_end=42279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:39.145 > [win] n=75 t_end=42779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:39.643 > [win] n=76 t_end=43279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:40.137 > [win] n=77 t_end=43779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:40.639 > [win] n=78 t_end=44279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:41.134 > [win] n=79 t_end=44779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:41.631 > [win] n=80 t_end=45279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:42.128 > [win] n=81 t_end=45779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:42.687 > [win] n=82 t_end=46279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:43.186 > [win] n=83 t_end=46779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:43.681 > [win] n=84 t_end=47279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:44.182 > [win] n=85 t_end=47779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:44.678 > [win] n=86 t_end=48279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:45.173 > [win] n=87 t_end=48779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:45.672 > [win] n=88 t_end=49279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:46.170 > [win] n=89 t_end=49779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:46.669 > [win] n=90 t_end=50279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:47.163 > [win] n=91 t_end=50779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:47.659 > [win] n=92 t_end=51279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:48.157 > [win] n=93 t_end=51779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:48.653 > [win] n=94 t_end=52279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:49.149 > [win] n=95 t_end=52779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:49.646 > [win] n=96 t_end=53279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:50.157 > [win] n=97 t_end=53779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:50.669 > [win] n=98 t_end=54279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:51.160 > [win] n=99 t_end=54779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:51.664 > [win] n=100 t_end=55279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:52.144 > [win] n=101 t_end=55779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:52.644 > [win] n=102 t_end=56279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:53.137 > [win] n=103 t_end=56779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:53.637 > [win] n=104 t_end=57279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:54.134 > [win] n=105 t_end=57779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:54.632 > [win] n=106 t_end=58279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:55.131 > [win] n=107 t_end=58779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:55.628 > [win] n=108 t_end=59279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:56.155 > [win] n=109 t_end=59779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:56.675 > [win] n=110 t_end=60279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:57.156 > [win] n=111 t_end=60779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:57.652 > [win] n=112 t_end=61279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:58.137 > [win] n=113 t_end=61779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:58.635 > [win] n=114 t_end=62279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:59.134 > [win] n=115 t_end=62779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:01:59.633 > [win] n=116 t_end=63279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:00.131 > [win] n=117 t_end=63779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:00.631 > [win] n=118 t_end=64279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:01.128 > [win] n=119 t_end=64779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:01.687 > [win] n=120 t_end=65279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:02.185 > [win] n=121 t_end=65779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:02.684 > [win] n=122 t_end=66279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:03.183 > [win] n=123 t_end=66779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:03.681 > [win] n=124 t_end=67279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:04.178 > [win] n=125 t_end=67779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:04.677 > [win] n=126 t_end=68279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:05.174 > [win] n=127 t_end=68779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:05.671 > [win] n=128 t_end=69279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:06.165 > [win] n=129 t_end=69779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:06.662 > [win] n=130 t_end=70279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:07.158 > [win] n=131 t_end=70779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:07.657 > [win] n=132 t_end=71279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:08.158 > [win] n=133 t_end=71779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:08.658 > [win] n=134 t_end=72279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:09.158 > [win] n=135 t_end=72779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:09.673 > [win] n=136 t_end=73279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:10.148 > [win] n=137 t_end=73779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:10.647 > [win] n=138 t_end=74279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:11.140 > [win] n=139 t_end=74779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:11.637 > [win] n=140 t_end=75279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:12.135 > [win] n=141 t_end=75779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:12.627 > [win] n=142 t_end=76279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:13.187 > [win] n=143 t_end=76779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:13.686 > [win] n=144 t_end=77279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:14.151 > [win] n=145 t_end=77779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:14.654 > [win] n=146 t_end=78279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:15.169 > [win] n=147 t_end=78779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:15.669 > [win] n=148 t_end=79279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:16.143 > [win] n=149 t_end=79779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:16.643 > [win] n=150 t_end=80279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:17.141 > [win] n=151 t_end=80779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:17.636 > [win] n=152 t_end=81279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:18.134 > [win] n=153 t_end=81779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:18.628 > [win] n=154 t_end=82279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:19.134 > [win] n=155 t_end=82779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:19.633 > [win] n=156 t_end=83279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:20.182 > [win] n=157 t_end=83779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:20.682 > [win] n=158 t_end=84279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:21.175 > [win] n=159 t_end=84779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:21.671 > [win] n=160 t_end=85279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:22.170 > [win] n=161 t_end=85779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:22.668 > [win] n=162 t_end=86279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:23.165 > [win] n=163 t_end=86779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:23.664 > [win] n=164 t_end=87279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:24.129 > [win] n=165 t_end=87779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:24.675 > [win] n=166 t_end=88279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:25.151 > [win] n=167 t_end=88779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:25.675 > [win] n=168 t_end=89279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:26.152 > [win] n=169 t_end=89779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:26.651 > [win] n=170 t_end=90279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:26.777 > fault
+00:02:26.781 > [fault] IMU    DEGRADED (injected) consecutive=3 failures=3 degraded=1 reinit=11 recovered=0
+00:02:26.840 > [fault] ALS/PS ok consecutive=0 failures=0 degraded=0 reinit=0 recovered=0
+00:02:26.840 > [fault] AHT    ok consecutive=0 failures=0 degraded=0 reinit=0 recovered=0
+00:02:26.840 > [fault] watchdog running: windows ok 43 missed 0
+00:02:26.840 > [fault]   Sensor    last check-in 0 ms ago
+00:02:26.840 > [fault]   Env       last check-in 542 ms ago
+00:02:26.840 > [fault]   Infer     last check-in 0 ms ago
+00:02:26.840 > [fault]   Ui        last check-in 45 ms ago
+00:02:26.840 > [fault]   Log       last check-in 130 ms ago
+00:02:26.840 > [fault]   Capture   last check-in 439 ms ago
+00:02:26.840 > [fault]   Heartbeat last check-in 431 ms ago
+00:02:26.840 > > [win] n=171 t_end=90779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:27.212 > fault clear imu
+00:02:27.273 > [fault] t=90895 injection cleared; recovery at the next re-init (<= 5000 ms)
+00:02:27.273 > > [win] n=172 t_end=91279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:28.135 > [win] n=173 t_end=91779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:28.636 > [win] n=174 t_end=92279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:29.176 > [win] n=175 t_end=92779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:29.677 > [win] n=176 t_end=93279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:30.168 > [win] n=177 t_end=93779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:30.664 > [win] n=178 t_end=94279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:31.161 > [win] n=179 t_end=94779 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:31.662 > [win] n=180 t_end=95279 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x1 bad=200/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:32.224 > [sensor] t=95830 IMU recovered (re-init 13)
+00:02:32.286 > [win] n=181 t_end=95910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x9 bad=192/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:32.286 > [event] seq=1061 t=95910 rtc-unset boot=37 FAULT mode=RUN state=- conf=0 a=9 b=1
+00:02:32.787 > [win] n=182 t_end=96410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x9 bad=142/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:33.286 > [win] n=183 t_end=96910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x9 bad=92/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:33.784 > [win] n=184 t_end=97410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x9 bad=42/0 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:34.295 > [win] n=185 t_end=97910 valid=1 raw=ACCESS base=ACCESS p=0.217,0.000,0.000,0.783 state=ACCESS conf=0.783 unc=0 fault=0x0 bad=0/0 t_feat_us=4602 t_inf_us=123 lat_ms=20
+00:02:34.295 > [event] seq=1062 t=97915 rtc-unset boot=37 FAULT mode=RUN state=- conf=0 a=0 b=9
+00:02:34.771 > [win] n=186 t_end=98410 valid=1 raw=ACCESS base=ACCESS p=0.310,0.000,0.000,0.690 state=ACCESS conf=0.736 unc=0 fault=0x0 bad=0/0 t_feat_us=4609 t_inf_us=123 lat_ms=20
+00:02:35.270 > [win] n=187 t_end=98910 valid=1 raw=ACCESS base=ACCESS p=0.372,0.000,0.000,0.628 state=ACCESS conf=0.700 unc=0 fault=0x0 bad=0/0 t_feat_us=4606 t_inf_us=124 lat_ms=20
+00:02:35.767 > [win] n=188 t_end=99410 valid=1 raw=ACCESS base=ACCESS p=0.431,0.000,0.000,0.569 state=ACCESS conf=0.629 unc=0 fault=0x0 bad=0/0 t_feat_us=4604 t_inf_us=123 lat_ms=20
+00:02:36.322 > [win] n=189 t_end=99910 valid=1 raw=ACCESS base=ACCESS p=0.326,0.000,0.000,0.674 state=ACCESS conf=0.624 unc=0 fault=0x0 bad=0/0 t_feat_us=4619 t_inf_us=123 lat_ms=20
+00:02:36.819 > [win] n=190 t_end=100410 valid=1 raw=ACCESS base=ACCESS p=0.306,0.000,0.000,0.694 state=ACCESS conf=0.646 unc=0 fault=0x0 bad=0/0 t_feat_us=4613 t_inf_us=123 lat_ms=20
+00:02:37.317 > [win] n=191 t_end=100910 valid=1 raw=ACCESS base=ACCESS p=0.224,0.000,0.000,0.776 state=ACCESS conf=0.715 unc=0 fault=0x0 bad=0/0 t_feat_us=4613 t_inf_us=123 lat_ms=20
+00:02:37.814 > [win] n=192 t_end=101410 valid=1 raw=ACCESS base=ACCESS p=0.162,0.000,0.000,0.838 state=ACCESS conf=0.770 unc=0 fault=0x0 bad=0/0 t_feat_us=4610 t_inf_us=123 lat_ms=20
+00:02:38.313 > [win] n=193 t_end=101910 valid=1 raw=ACCESS base=ACCESS p=0.173,0.000,0.000,0.827 state=ACCESS conf=0.814 unc=0 fault=0x0 bad=0/0 t_feat_us=4589 t_inf_us=123 lat_ms=20
+00:02:38.812 > [win] n=194 t_end=102410 valid=1 raw=ACCESS base=ACCESS p=0.259,0.000,0.000,0.741 state=ACCESS conf=0.802 unc=0 fault=0x0 bad=0/0 t_feat_us=4599 t_inf_us=123 lat_ms=20
+00:02:39.308 > [win] n=195 t_end=102910 valid=1 raw=ACCESS base=ACCESS p=0.350,0.000,0.000,0.650 state=ACCESS conf=0.739 unc=0 fault=0x0 bad=0/0 t_feat_us=4594 t_inf_us=123 lat_ms=20
+00:02:39.803 > [win] n=196 t_end=103410 valid=1 raw=ACCESS base=ACCESS p=0.420,0.000,0.000,0.580 state=ACCESS conf=0.657 unc=0 fault=0x0 bad=0/0 t_feat_us=4602 t_inf_us=123 lat_ms=20
+00:02:40.301 > [win] n=197 t_end=103910 valid=1 raw=ACCESS base=ACCESS p=0.361,0.000,0.000,0.639 state=ACCESS conf=0.623 unc=0 fault=0x0 bad=0/0 t_feat_us=4615 t_inf_us=123 lat_ms=20
+00:02:40.800 > [win] n=198 t_end=104410 valid=1 raw=ACCESS base=ACCESS p=0.257,0.000,0.000,0.743 state=ACCESS conf=0.654 unc=0 fault=0x0 bad=0/0 t_feat_us=4607 t_inf_us=123 lat_ms=20
+00:02:41.238 > fault inject al[win] n=199 t_end=104910 valid=1 raw=ACCESS base=ACCESS p=0.158,0.000,0.000,0.842 state=ACCESS conf=0.741 unc=0 fault=0x0 bad=0/0 t_feat_us=4616 t_inf_us=123 lat_ms=20
+00:02:41.301 > s
+00:02:41.301 > [fault] t=104930 ALS/PS reads now fail as a NACK (fault clear als)
+00:02:41.301 > > [sensor] t=105070 ALS/PS DEGRADED after 3 failed reads (injected fault); re-init every 5000 ms
+00:02:41.790 > [win] n=200 t_end=105410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/45 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:41.790 > [event] seq=1063 t=105410 rtc-unset boot=37 FAULT mode=RUN state=- conf=0 a=2 b=0
+00:02:42.280 > [win] n=201 t_end=105910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/95 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:42.802 > [win] n=202 t_end=106410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/145 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:43.301 > [win] n=203 t_end=106910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/195 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:43.760 > [win] n=204 t_end=107410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:44.278 > [win] n=205 t_end=107910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:44.766 > [win] n=206 t_end=108410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:45.267 > [win] n=207 t_end=108910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:45.760 > [win] n=208 t_end=109410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:46.319 > [win] n=209 t_end=109910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:46.816 > [win] n=210 t_end=110410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:47.313 > [win] n=211 t_end=110910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:47.800 > [win] n=212 t_end=111410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:48.305 > [win] n=213 t_end=111910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:48.760 > [win] n=214 t_end=112410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:49.277 > [win] n=215 t_end=112910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:49.760 > [win] n=216 t_end=113410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:50.318 > [win] n=217 t_end=113910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:50.814 > [win] n=218 t_end=114410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:51.317 > [win] n=219 t_end=114910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:51.813 > [win] n=220 t_end=115410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:52.308 > [win] n=221 t_end=115910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:52.806 > [win] n=222 t_end=116410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:53.303 > [win] n=223 t_end=116910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:53.791 > [win] n=224 t_end=117410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:54.290 > [win] n=225 t_end=117910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:54.760 > [win] n=226 t_end=118410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:55.276 > [win] n=227 t_end=118910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:55.782 > [win] n=228 t_end=119410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:56.283 > [win] n=229 t_end=119910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:56.782 > [win] n=230 t_end=120410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:57.280 > [win] n=231 t_end=120910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:57.778 > [win] n=232 t_end=121410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:58.280 > [win] n=233 t_end=121910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:58.780 > [win] n=234 t_end=122410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:59.294 > [win] n=235 t_end=122910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:02:59.800 > [win] n=236 t_end=123410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:00.296 > [win] n=237 t_end=123910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:00.794 > [win] n=238 t_end=124410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:01.293 > [win] n=239 t_end=124910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:01.791 > [win] n=240 t_end=125410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:02.289 > [win] n=241 t_end=125910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:02.785 > [win] n=242 t_end=126410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:03.284 > [win] n=243 t_end=126910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:03.783 > [win] n=244 t_end=127410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:04.282 > [win] n=245 t_end=127910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:04.783 > [win] n=246 t_end=128410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:05.279 > [win] n=247 t_end=128910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:05.774 > [win] n=248 t_end=129410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:06.273 > [win] n=249 t_end=129910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:06.772 > [win] n=250 t_end=130410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:07.270 > [win] n=251 t_end=130910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:07.766 > [win] n=252 t_end=131410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:08.280 > [win] n=253 t_end=131910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:08.807 > [win] n=254 t_end=132410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:09.291 > [win] n=255 t_end=132910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:09.783 > [win] n=256 t_end=133410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:10.274 > [win] n=257 t_end=133910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:10.770 > [win] n=258 t_end=134410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:11.269 > [win] n=259 t_end=134910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:11.769 > [win] n=260 t_end=135410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:12.267 > [win] n=261 t_end=135910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:12.765 > [win] n=262 t_end=136410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:13.323 > [win] n=263 t_end=136910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:13.821 > [win] n=264 t_end=137410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:14.316 > [win] n=265 t_end=137910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:14.814 > [win] n=266 t_end=138410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:15.312 > [win] n=267 t_end=138910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:15.805 > [win] n=268 t_end=139410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:16.312 > [win] n=269 t_end=139910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:16.796 > [win] n=270 t_end=140410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:17.300 > [win] n=271 t_end=140910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:17.822 > [win] n=272 t_end=141410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:18.261 > [win] n=273 t_end=141910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:18.695 > fault clear als
+00:03:18.757 > [fault] t=142369 injection cleared; recovery at the next re-init (<= 5000 ms)
+00:03:18.757 > > [win] n=274 t_end=142410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:19.312 > [win] n=275 t_end=142910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:19.803 > [win] n=276 t_end=143410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:20.278 > [win] n=277 t_end=143910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:20.767 > [win] n=278 t_end=144410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:21.321 > [win] n=279 t_end=144910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:21.799 > [win] n=280 t_end=145410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:22.297 > [win] n=281 t_end=145910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/200 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:22.481 > [sensor] t=146089 ALS/PS recovered (re-init 8)
+00:03:22.791 > [win] n=282 t_end=146410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/167 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:23.289 > [win] n=283 t_end=146910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/117 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:23.788 > [win] n=284 t_end=147410 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/67 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:24.303 > [win] n=285 t_end=147910 valid=0 raw=- base=- p=0.000,0.000,0.000,0.000 state=ACCESS conf=0.000 unc=1 fault=0x2 bad=0/17 t_feat_us=0 t_inf_us=0 lat_ms=15
+00:03:24.807 > [win] n=286 t_end=148410 valid=1 raw=ACCESS base=ACCESS p=0.239,0.000,0.000,0.761 state=ACCESS conf=0.761 unc=0 fault=0x0 bad=0/0 t_feat_us=4601 t_inf_us=124 lat_ms=20
+00:03:24.807 > [event] seq=1064 t=148415 rtc-unset boot=37 FAULT mode=RUN state=- conf=0 a=0 b=2
+00:03:25.276 > [win] n=287 t_end=148910 valid=1 raw=ACCESS base=ACCESS p=0.225,0.000,0.000,0.775 state=ACCESS conf=0.768 unc=0 fault=0x0 bad=0/0 t_feat_us=4600 t_inf_us=123 lat_ms=20
+00:03:25.820 > [win] n=288 t_end=149410 valid=1 raw=ACCESS base=ACCESS p=0.305,0.000,0.000,0.695 state=ACCESS conf=0.744 unc=0 fault=0x0 bad=0/0 t_feat_us=4605 t_inf_us=123 lat_ms=20
+00:03:26.317 > [win] n=289 t_end=149910 valid=1 raw=ACCESS base=ACCESS p=0.375,0.000,0.000,0.625 state=ACCESS conf=0.698 unc=0 fault=0x0 bad=0/0 t_feat_us=4610 t_inf_us=124 lat_ms=20
+00:03:26.813 > [win] n=290 t_end=150410 valid=1 raw=ACCESS base=ACCESS p=0.379,0.000,0.000,0.621 state=ACCESS conf=0.647 unc=0 fault=0x0 bad=0/0 t_feat_us=4631 t_inf_us=123 lat_ms=20
+00:03:27.317 > [win] n=291 t_end=150910 valid=1 raw=ACCESS base=ACCESS p=0.348,0.000,0.000,0.652 state=ACCESS conf=0.632 unc=0 fault=0x0 bad=0/0 t_feat_us=4633 t_inf_us=124 lat_ms=20
+00:03:27.811 > [win] n=292 t_end=151410 valid=1 raw=ACCESS base=ACCESS p=0.232,0.000,0.000,0.768 state=ACCESS conf=0.680 unc=0 fault=0x0 bad=0/0 t_feat_us=4617 t_inf_us=123 lat_ms=20
+00:03:28.306 > [win] n=293 t_end=151910 valid=1 raw=ACCESS base=ACCESS p=0.185,0.000,0.000,0.815 state=ACCESS conf=0.745 unc=0 fault=0x0 bad=0/0 t_feat_us=4617 t_inf_us=123 lat_ms=20
+00:03:28.809 > [win] n=294 t_end=152410 valid=1 raw=ACCESS base=ACCESS p=0.166,0.000,0.000,0.834 state=ACCESS conf=0.806 unc=0 fault=0x0 bad=0/0 t_feat_us=4600 t_inf_us=123 lat_ms=20
+00:03:29.123 > fault inject aht
+00:03:29.186 > [fault] t=152819 AHT reads now fail as a NACK (fault clear aht)
+00:03:29.186 > > [win] n=295 t_end=152910 valid=1 raw=ACCESS base=ACCESS p=0.143,0.000,0.000,0.857 state=ACCESS conf=0.836 unc=0 fault=0x0 bad=0/0 t_feat_us=4596 t_inf_us=123 lat_ms=20
+00:03:29.806 > [win] n=296 t_end=153410 valid=1 raw=ACCESS base=ACCESS p=0.151,0.000,0.000,0.849 state=ACCESS conf=0.847 unc=0 fault=0x0 bad=0/0 t_feat_us=4597 t_inf_us=123 lat_ms=20
+00:03:30.314 > [win] n=297 t_end=153910 valid=1 raw=ACCESS base=ACCESS p=0.138,0.000,0.000,0.862 state=ACCESS conf=0.856 unc=0 fault=0x0 bad=0/0 t_feat_us=4609 t_inf_us=124 lat_ms=20
+00:03:30.780 > [win] n=298 t_end=154410 valid=1 raw=ACCESS base=ACCESS p=0.140,0.000,0.000,0.860 state=ACCESS conf=0.857 unc=0 fault=0x0 bad=0/0 t_feat_us=4611 t_inf_us=123 lat_ms=20
+00:03:31.277 > [win] n=299 t_end=154910 valid=1 raw=ACCESS base=ACCESS p=0.153,0.000,0.000,0.847 state=ACCESS conf=0.856 unc=0 fault=0x0 bad=0/0 t_feat_us=4611 t_inf_us=123 lat_ms=20
+00:03:31.769 > [win] n=300 t_end=155410 valid=1 raw=ACCESS base=ACCESS p=0.157,0.000,0.000,0.843 state=ACCESS conf=0.850 unc=0 fault=0x0 bad=0/0 t_feat_us=4619 t_inf_us=123 lat_ms=20
+00:03:32.196 > [sensor] t=155817 AHT DEGRADED after 3 failed reads (injected fault); re-init every 5000 ms
+00:03:32.321 > [win] n=301 t_end=155910 valid=1 raw=ACCESS base=ACCESS p=0.197,0.000,0.000,0.803 state=ACCESS conf=0.831 unc=0 fault=0x4 bad=0/0 t_feat_us=4606 t_inf_us=123 lat_ms=20
+00:03:32.321 > [event] seq=1065 t=155915 rtc-unset boot=37 FAULT mode=RUN state=- conf=0 a=4 b=0
+00:03:32.814 > [win] n=302 t_end=156410 valid=1 raw=ACCESS base=ACCESS p=0.138,0.000,0.000,0.862 state=ACCESS conf=0.836 unc=0 fault=0x4 bad=0/0 t_feat_us=4603 t_inf_us=123 lat_ms=20
+00:03:33.310 > [win] n=303 t_end=156910 valid=1 raw=ACCESS base=ACCESS p=0.120,0.000,0.000,0.880 state=ACCESS conf=0.848 unc=0 fault=0x4 bad=0/0 t_feat_us=4599 t_inf_us=123 lat_ms=20
+00:03:33.794 > [win] n=304 t_end=157410 valid=1 raw=ACCESS base=ACCESS p=0.154,0.000,0.000,0.846 state=ACCESS conf=0.863 unc=0 fault=0x4 bad=0/0 t_feat_us=4604 t_inf_us=123 lat_ms=21
+00:03:34.274 > [win] n=305 t_end=157910 valid=1 raw=ACCESS base=ACCESS p=0.139,0.000,0.000,0.861 state=ACCESS conf=0.862 unc=0 fault=0x4 bad=0/0 t_feat_us=4606 t_inf_us=123 lat_ms=20
+00:03:34.811 > [win] n=306 t_end=158410 valid=1 raw=ACCESS base=ACCESS p=0.286,0.000,0.000,0.714 state=ACCESS conf=0.807 unc=0 fault=0x4 bad=0/0 t_feat_us=4603 t_inf_us=123 lat_ms=20
+00:03:35.267 > [win] n=307 t_end=158910 valid=1 raw=ACCESS base=ACCESS p=0.351,0.000,0.000,0.649 state=ACCESS conf=0.741 unc=0 fault=0x4 bad=0/0 t_feat_us=4612 t_inf_us=124 lat_ms=20
+00:03:35.774 > [win] n=308 t_end=159410 valid=1 raw=ACCESS base=ACCESS p=0.313,0.000,0.000,0.687 state=ACCESS conf=0.683 unc=0 fault=0x4 bad=0/0 t_feat_us=4596 t_inf_us=123 lat_ms=21
+00:03:36.274 > [win] n=309 t_end=159910 valid=1 raw=ACCESS base=ACCESS p=0.279,0.000,0.000,0.721 state=ACCESS conf=0.686 unc=0 fault=0x4 bad=0/0 t_feat_us=4590 t_inf_us=123 lat_ms=20
+00:03:36.769 > [win] n=310 t_end=160410 valid=1 raw=ACCESS base=ACCESS p=0.234,0.000,0.000,0.766 state=ACCESS conf=0.725 unc=0 fault=0x4 bad=0/0 t_feat_us=4594 t_inf_us=123 lat_ms=20
+00:03:37.325 > [win] n=311 t_end=160910 valid=1 raw=ACCESS base=ACCESS p=0.178,0.000,0.000,0.822 state=ACCESS conf=0.770 unc=0 fault=0x4 bad=0/0 t_feat_us=4585 t_inf_us=123 lat_ms=20
+00:03:37.824 > [win] n=312 t_end=161410 valid=1 raw=ACCESS base=ACCESS p=0.165,0.000,0.000,0.835 state=ACCESS conf=0.808 unc=0 fault=0x4 bad=0/0 t_feat_us=4587 t_inf_us=123 lat_ms=21
+00:03:38.317 > [win] n=313 t_end=161910 valid=1 raw=ACCESS base=ACCESS p=0.221,0.000,0.000,0.779 state=ACCESS conf=0.812 unc=0 fault=0x4 bad=0/0 t_feat_us=4588 t_inf_us=123 lat_ms=20
+00:03:38.814 > [win] n=314 t_end=162410 valid=1 raw=ACCESS base=ACCESS p=0.234,0.000,0.000,0.766 state=ACCESS conf=0.793 unc=0 fault=0x4 bad=0/0 t_feat_us=4591 t_inf_us=123 lat_ms=20
+00:03:39.309 > [win] n=315 t_end=162910 valid=1 raw=ACCESS base=ACCESS p=0.269,0.000,0.000,0.731 state=ACCESS conf=0.759 unc=0 fault=0x4 bad=0/0 t_feat_us=4604 t_inf_us=123 lat_ms=20
+00:03:39.811 > [win] n=316 t_end=163410 valid=1 raw=ACCESS base=ACCESS p=0.285,0.000,0.000,0.715 state=ACCESS conf=0.737 unc=0 fault=0x4 bad=0/0 t_feat_us=4605 t_inf_us=123 lat_ms=21
+00:03:40.296 > [win] n=317 t_end=163910 valid=1 raw=ACCESS base=ACCESS p=0.267,0.000,0.000,0.733 state=ACCESS conf=0.726 unc=0 fault=0x4 bad=0/0 t_feat_us=4605 t_inf_us=123 lat_ms=20
+00:03:40.787 > [win] n=318 t_end=164410 valid=1 raw=ACCESS base=ACCESS p=0.317,0.000,0.000,0.683 state=ACCESS conf=0.710 unc=0 fault=0x4 bad=0/0 t_feat_us=4605 t_inf_us=123 lat_ms=20
+00:03:41.275 > [win] n=319 t_end=164910 valid=1 raw=ACCESS base=ACCESS p=0.377,0.000,0.000,0.623 state=ACCESS conf=0.680 unc=0 fault=0x4 bad=0/0 t_feat_us=4597 t_inf_us=123 lat_ms=20
+00:03:41.797 > [win] n=320 t_end=165410 valid=1 raw=ACCESS base=ACCESS p=0.471,0.000,0.000,0.529 state=ACCESS conf=0.612 unc=0 fault=0x4 bad=0/0 t_feat_us=4609 t_inf_us=124 lat_ms=21
+00:03:42.293 > [win] n=321 t_end=165910 valid=1 raw=ACCESS base=ACCESS p=0.438,0.000,0.000,0.562 state=ACCESS conf=0.572 unc=0 fault=0x4 bad=0/0 t_feat_us=4610 t_inf_us=123 lat_ms=20
+00:03:42.789 > [win] n=322 t_end=166410 valid=1 raw=ACCESS base=ACCESS p=0.313,0.000,0.000,0.687 state=ACCESS conf=0.593 unc=0 fault=0x4 bad=0/0 t_feat_us=4606 t_inf_us=124 lat_ms=20
+00:03:43.285 > [win] n=323 t_end=166910 valid=1 raw=ACCESS base=ACCESS p=0.344,0.000,0.000,0.656 state=ACCESS conf=0.635 unc=0 fault=0x4 bad=0/0 t_feat_us=4606 t_inf_us=124 lat_ms=20
+00:03:43.779 > [win] n=324 t_end=167410 valid=1 raw=ACCESS base=ACCESS p=0.260,0.000,0.000,0.740 state=ACCESS conf=0.694 unc=0 fault=0x4 bad=0/0 t_feat_us=4595 t_inf_us=123 lat_ms=21
+00:03:44.279 > [win] n=325 t_end=167910 valid=1 raw=ACCESS base=ACCESS p=0.247,0.000,0.000,0.753 state=ACCESS conf=0.716 unc=0 fault=0x4 bad=0/0 t_feat_us=4599 t_inf_us=123 lat_ms=20
+00:03:44.776 > [win] n=326 t_end=168410 valid=1 raw=ACCESS base=ACCESS p=0.237,0.000,0.000,0.763 state=ACCESS conf=0.752 unc=0 fault=0x4 bad=0/0 t_feat_us=4601 t_inf_us=123 lat_ms=20
+00:03:45.269 > [win] n=327 t_end=168910 valid=1 raw=ACCESS base=ACCESS p=0.184,0.000,0.000,0.816 state=ACCESS conf=0.777 unc=0 fault=0x4 bad=0/0 t_feat_us=4605 t_inf_us=123 lat_ms=20
+00:03:45.769 > [win] n=328 t_end=169410 valid=1 raw=ACCESS base=ACCESS p=0.206,0.000,0.000,0.794 state=ACCESS conf=0.791 unc=0 fault=0x4 bad=0/0 t_feat_us=4599 t_inf_us=123 lat_ms=21
+00:03:46.327 > [win] n=329 t_end=169910 valid=1 raw=ACCESS base=ACCESS p=0.165,0.000,0.000,0.835 state=ACCESS conf=0.815 unc=0 fault=0x4 bad=0/0 t_feat_us=4594 t_inf_us=123 lat_ms=20
+00:03:46.822 > [win] n=330 t_end=170410 valid=1 raw=ACCESS base=ACCESS p=0.182,0.000,0.000,0.818 state=ACCESS conf=0.816 unc=0 fault=0x4 bad=0/0 t_feat_us=4596 t_inf_us=123 lat_ms=20
+00:03:47.322 > [win] n=331 t_end=170910 valid=1 raw=ACCESS base=ACCESS p=0.174,0.000,0.000,0.826 state=ACCESS conf=0.826 unc=0 fault=0x4 bad=0/0 t_feat_us=4593 t_inf_us=123 lat_ms=20
+00:03:47.811 > [win] n=332 t_end=171410 valid=1 raw=ACCESS base=ACCESS p=0.170,0.000,0.000,0.830 state=ACCESS conf=0.825 unc=0 fault=0x4 bad=0/0 t_feat_us=4601 t_inf_us=123 lat_ms=21
+00:03:48.290 > [win] n=333 t_end=171910 valid=1 raw=ACCESS base=ACCESS p=0.191,0.000,0.000,0.809 state=ACCESS conf=0.821 unc=0 fault=0x4 bad=0/0 t_feat_us=4601 t_inf_us=123 lat_ms=20
+00:03:48.800 > [win] n=334 t_end=172410 valid=1 raw=ACCESS base=ACCESS p=0.150,0.000,0.000,0.850 state=ACCESS conf=0.830 unc=0 fault=0x4 bad=0/0 t_feat_us=4601 t_inf_us=123 lat_ms=20
+00:03:49.301 > [win] n=335 t_end=172910 valid=1 raw=ACCESS base=ACCESS p=0.205,0.000,0.000,0.795 state=ACCESS conf=0.818 unc=0 fault=0x4 bad=0/0 t_feat_us=4596 t_inf_us=123 lat_ms=20
+00:03:49.795 > [win] n=336 t_end=173410 valid=1 raw=ACCESS base=ACCESS p=0.194,0.000,0.000,0.806 state=ACCESS conf=0.817 unc=0 fault=0x4 bad=0/0 t_feat_us=4598 t_inf_us=123 lat_ms=21
+00:03:50.298 > [win] n=337 t_end=173910 valid=1 raw=ACCESS base=ACCESS p=0.194,0.000,0.000,0.806 state=ACCESS conf=0.802 unc=0 fault=0x4 bad=0/0 t_feat_us=4597 t_inf_us=123 lat_ms=20
+00:03:50.796 > [win] n=338 t_end=174410 valid=1 raw=ACCESS base=ACCESS p=0.171,0.000,0.000,0.829 state=ACCESS conf=0.814 unc=0 fault=0x4 bad=0/0 t_feat_us=4597 t_inf_us=123 lat_ms=20
+00:03:51.295 > [win] n=339 t_end=174910 valid=1 raw=ACCESS base=ACCESS p=0.154,0.000,0.000,0.846 state=ACCESS conf=0.827 unc=0 fault=0x4 bad=0/0 t_feat_us=4603 t_inf_us=123 lat_ms=20
+00:03:51.792 > [win] n=340 t_end=175410 valid=1 raw=ACCESS base=ACCESS p=0.117,0.000,0.000,0.883 state=ACCESS conf=0.853 unc=0 fault=0x4 bad=0/0 t_feat_us=4598 t_inf_us=123 lat_ms=21
+00:03:52.288 > [win] n=341 t_end=175910 valid=1 raw=ACCESS base=ACCESS p=0.128,0.000,0.000,0.872 state=ACCESS conf=0.867 unc=0 fault=0x4 bad=0/0 t_feat_us=4603 t_inf_us=123 lat_ms=20
+00:03:52.785 > [win] n=342 t_end=176410 valid=1 raw=ACCESS base=ACCESS p=0.134,0.000,0.000,0.866 state=ACCESS conf=0.874 unc=0 fault=0x4 bad=0/0 t_feat_us=4602 t_inf_us=123 lat_ms=20
+00:03:53.283 > [win] n=343 t_end=176910 valid=1 raw=ACCESS base=ACCESS p=0.121,0.000,0.000,0.879 state=ACCESS conf=0.872 unc=0 fault=0x4 bad=0/0 t_feat_us=4599 t_inf_us=123 lat_ms=20
+00:03:53.780 > [win] n=344 t_end=177410 valid=1 raw=ACCESS base=ACCESS p=0.115,0.000,0.000,0.885 state=ACCESS conf=0.877 unc=0 fault=0x4 bad=0/0 t_feat_us=4596 t_inf_us=123 lat_ms=21
+00:03:54.277 > [win] n=345 t_end=177910 valid=1 raw=ACCESS base=ACCESS p=0.111,0.000,0.000,0.889 state=ACCESS conf=0.884 unc=0 fault=0x4 bad=0/0 t_feat_us=4598 t_inf_us=123 lat_ms=20
+00:03:54.771 > [win] n=346 t_end=178410 valid=1 raw=ACCESS base=ACCESS p=0.119,0.000,0.000,0.881 state=ACCESS conf=0.885 unc=0 fault=0x4 bad=0/0 t_feat_us=4596 t_inf_us=123 lat_ms=20
+00:03:55.270 > [win] n=347 t_end=178910 valid=1 raw=ACCESS base=ACCESS p=0.128,0.000,0.000,0.872 state=ACCESS conf=0.881 unc=0 fault=0x4 bad=0/0 t_feat_us=4605 t_inf_us=123 lat_ms=20
+00:03:55.827 > [win] n=348 t_end=179410 valid=1 raw=ACCESS base=ACCESS p=0.114,0.000,0.000,0.886 state=ACCESS conf=0.880 unc=0 fault=0x4 bad=0/0 t_feat_us=4615 t_inf_us=123 lat_ms=21
+00:03:56.327 > [win] n=349 t_end=179910 valid=1 raw=ACCESS base=ACCESS p=0.109,0.000,0.000,0.891 state=ACCESS conf=0.883 unc=0 fault=0x4 bad=0/0 t_feat_us=4609 t_inf_us=123 lat_ms=20
+00:03:56.767 > [win] n=350 t_end=180410 valid=1 raw=ACCESS base=ACCESS p=0.095,0.000,0.000,0.905 state=ACCESS conf=0.894 unc=0 fault=0x4 bad=0/0 t_feat_us=4620 t_inf_us=123 lat_ms=20
+00:03:57.328 > [win] n=351 t_end=180910 valid=1 raw=ACCESS base=ACCESS p=0.120,0.000,0.000,0.880 state=ACCESS conf=0.892 unc=0 fault=0x4 bad=0/0 t_feat_us=4606 t_inf_us=123 lat_ms=20
+00:03:57.391 > fault clear aht
+00:03:57.454 > [fault] t=181113 injection cleared; recovery at the next re-init (<= 5000 ms)
+00:03:57.517 > > [win] n=352 t_end=181410 valid=1 raw=ACCESS base=ACCESS p=0.111,0.000,0.000,0.889 state=ACCESS conf=0.891 unc=0 fault=0x4 bad=0/0 t_feat_us=4596 t_inf_us=123 lat_ms=21
+00:03:58.323 > [win] n=353 t_end=181910 valid=1 raw=ACCESS base=ACCESS p=0.116,0.000,0.000,0.884 state=ACCESS conf=0.884 unc=0 fault=0x4 bad=0/0 t_feat_us=4602 t_inf_us=123 lat_ms=20
+00:03:58.819 > [win] n=354 t_end=182410 valid=1 raw=ACCESS base=ACCESS p=0.164,0.000,0.000,0.836 state=ACCESS conf=0.870 unc=0 fault=0x4 bad=0/0 t_feat_us=4614 t_inf_us=123 lat_ms=20
+00:03:59.317 > [win] n=355 t_end=182910 valid=1 raw=ACCESS base=ACCESS p=0.160,0.000,0.000,0.840 state=ACCESS conf=0.853 unc=0 fault=0x4 bad=0/0 t_feat_us=4612 t_inf_us=123 lat_ms=20
+00:03:59.806 > [win] n=356 t_end=183410 valid=1 raw=ACCESS base=ACCESS p=0.186,0.000,0.000,0.814 state=ACCESS conf=0.830 unc=0 fault=0x4 bad=0/0 t_feat_us=4613 t_inf_us=123 lat_ms=21
+00:04:00.296 > [win] n=357 t_end=183910 valid=1 raw=ACCESS base=ACCESS p=0.142,0.000,0.000,0.858 state=ACCESS conf=0.837 unc=0 fault=0x4 bad=0/0 t_feat_us=4611 t_inf_us=123 lat_ms=20
+00:04:00.767 > [win] n=358 t_end=184410 valid=1 raw=ACCESS base=ACCESS p=0.110,0.000,0.000,0.890 state=ACCESS conf=0.854 unc=0 fault=0x4 bad=0/0 t_feat_us=4599 t_inf_us=123 lat_ms=20
+00:04:01.268 > [win] n=359 t_end=184910 valid=1 raw=ACCESS base=ACCESS p=0.104,0.000,0.000,0.896 state=ACCESS conf=0.881 unc=0 fault=0x4 bad=0/0 t_feat_us=4604 t_inf_us=123 lat_ms=20
+00:04:01.806 > [win] n=360 t_end=185410 valid=1 raw=ACCESS base=ACCESS p=0.124,0.000,0.000,0.876 state=ACCESS conf=0.888 unc=0 fault=0x4 bad=0/0 t_feat_us=4616 t_inf_us=123 lat_ms=21
+00:04:02.178 > [sensor] t=185817 AHT recovered (re-init 6)
+00:04:02.302 > [win] n=361 t_end=185910 valid=1 raw=ACCESS base=ACCESS p=0.100,0.000,0.000,0.900 state=ACCESS conf=0.891 unc=0 fault=0x0 bad=0/0 t_feat_us=4631 t_inf_us=123 lat_ms=20
+00:04:02.302 > [event] seq=1066 t=185915 rtc-unset boot=37 FAULT mode=RUN state=- conf=0 a=0 b=4
+00:04:02.799 > [win] n=362 t_end=186410 valid=1 raw=ACCESS base=ACCESS p=0.141,0.000,0.000,0.859 state=ACCESS conf=0.878 unc=0 fault=0x0 bad=0/0 t_feat_us=4640 t_inf_us=124 lat_ms=20
+00:04:03.300 > [win] n=363 t_end=186910 valid=1 raw=ACCESS base=ACCESS p=0.126,0.000,0.000,0.874 state=ACCESS conf=0.877 unc=0 fault=0x0 bad=0/0 t_feat_us=4654 t_inf_us=123 lat_ms=20
+00:04:03.793 > [win] n=364 t_end=187410 valid=1 raw=ACCESS base=ACCESS p=0.165,0.000,0.000,0.835 state=ACCESS conf=0.856 unc=0 fault=0x0 bad=0/0 t_feat_us=4646 t_inf_us=123 lat_ms=21
+00:04:04.289 > [win] n=365 t_end=187910 valid=1 raw=ACCESS base=ACCESS p=0.178,0.000,0.000,0.822 state=ACCESS conf=0.844 unc=0 fault=0x0 bad=0/0 t_feat_us=4635 t_inf_us=123 lat_ms=20
+00:04:04.786 > [win] n=366 t_end=188410 valid=1 raw=ACCESS base=ACCESS p=0.183,0.000,0.000,0.817 state=ACCESS conf=0.825 unc=0 fault=0x0 bad=0/0 t_feat_us=4626 t_inf_us=123 lat_ms=20
+00:04:05.282 > [win] n=367 t_end=188910 valid=1 raw=ACCESS base=ACCESS p=0.197,0.000,0.000,0.803 state=ACCESS conf=0.814 unc=0 fault=0x0 bad=0/0 t_feat_us=4610 t_inf_us=123 lat_ms=20
+00:04:05.777 > [win] n=368 t_end=189410 valid=1 raw=ACCESS base=ACCESS p=0.162,0.000,0.000,0.838 state=ACCESS conf=0.819 unc=0 fault=0x0 bad=0/0 t_feat_us=4605 t_inf_us=123 lat_ms=21
+00:04:06.273 > [win] n=369 t_end=189910 valid=1 raw=ACCESS base=ACCESS p=0.181,0.000,0.000,0.819 state=ACCESS conf=0.820 unc=0 fault=0x0 bad=0/0 t_feat_us=4602 t_inf_us=123 lat_ms=20
+00:04:06.771 > [win] n=370 t_end=190410 valid=1 raw=ACCESS base=ACCESS p=0.150,0.000,0.000,0.850 state=ACCESS conf=0.836 unc=0 fault=0x0 bad=0/0 t_feat_us=4603 t_inf_us=123 lat_ms=20
+00:04:07.268 > [win] n=371 t_end=190910 valid=1 raw=ACCESS base=ACCESS p=0.132,0.000,0.000,0.868 state=ACCESS conf=0.846 unc=0 fault=0x0 bad=0/0 t_feat_us=4604 t_inf_us=123 lat_ms=20
+00:04:07.821 > [win] n=372 t_end=191410 valid=1 raw=ACCESS base=ACCESS p=0.121,0.000,0.000,0.879 state=ACCESS conf=0.866 unc=0 fault=0x0 bad=0/0 t_feat_us=4610 t_inf_us=123 lat_ms=21
+00:04:07.880 > fault
+00:04:07.880 > [fault] IMU    ok consecutive=0 failures=3 degraded=1 reinit=13 recovered=1
+00:04:07.935 > [fault] ALS/PS ok consecutive=0 failures=3 degraded=1 reinit=8 recovered=1
+00:04:07.935 > [fault] AHT    ok consecutive=0 failures=3 degraded=1 reinit=6 recovered=1
+00:04:07.935 > [fault] watchdog running: windows ok 93 missed 0
+00:04:07.935 > [fault]   Sensor    last check-in 9 ms ago
+00:04:07.935 > [fault]   Env       last check-in 642 ms ago
+00:04:07.935 > [fault]   Infer     last check-in 9 ms ago
+00:04:07.935 > [fault]   Ui        last check-in 8 ms ago
+00:04:07.935 > [fault]   Log       last check-in 608 ms ago
+00:04:07.935 > [fault]   Capture   last check-in 539 ms ago
+00:04:07.937 > [fault]   Heartbeat last check-in 39 ms ago
+00:04:07.937 > > [win] n=373 t_end=191910 valid=1 raw=ACCESS base=ACCESS p=0.106,0.000,0.000,0.894 state=ACCESS conf=0.880 unc=0 fault=0x0 bad=0/0 t_feat_us=4613 t_inf_us=123 lat_ms=20
+00:04:08.336 > sd
+00:04:08.336 > [sd] t=191935 card-detect pin PF3 = high (polarity not confirmed yet)
+00:04:08.336 > [sd] t=191939 init NOT_PRESENT in 4 ms hal_error=0x00000004
+00:04:08.336 > [sd] no card answered on SDIO (none inserted, or not seated)
+00:04:08.336 > > [win] n=374 t_end=192410 valid=1 raw=ACCESS base=ACCESS p=0.150,0.000,0.000,0.850 state=ACCESS conf=0.874 unc=0 fault=0x0 bad=0/0 t_feat_us=4611 t_inf_us=123 lat_ms=20
+00:04:09.289 > [win] n=375 t_end=192910 valid=1 raw=ACCESS base=ACCESS p=0.207,0.000,0.000,0.793 state=ACCESS conf=0.846 unc=0 fault=0x0 bad=0/0 t_feat_us=4619 t_inf_us=123 lat_ms=20
+00:04:09.781 > [win] n=376 t_end=193410 valid=1 raw=ACCESS base=ACCESS p=0.210,0.000,0.000,0.790 state=ACCESS conf=0.811 unc=0 fault=0x0 bad=0/0 t_feat_us=4618 t_inf_us=123 lat_ms=21
+00:04:10.274 > [win] n=377 t_end=193910 valid=1 raw=ACCESS base=ACCESS p=0.180,0.000,0.000,0.820 state=ACCESS conf=0.801 unc=0 fault=0x0 bad=0/0 t_feat_us=4617 t_inf_us=123 lat_ms=20
+00:04:10.771 > [win] n=378 t_end=194410 valid=1 raw=ACCESS base=ACCESS p=0.190,0.000,0.000,0.810 state=ACCESS conf=0.807 unc=0 fault=0x0 bad=0/0 t_feat_us=4615 t_inf_us=123 lat_ms=20
+00:04:11.269 > [win] n=379 t_end=194910 valid=1 raw=ACCESS base=ACCESS p=0.199,0.000,0.000,0.801 state=ACCESS conf=0.810 unc=0 fault=0x0 bad=0/0 t_feat_us=4608 t_inf_us=123 lat_ms=20
+00:04:11.830 > [win] n=380 t_end=195410 valid=1 raw=ACCESS base=ACCESS p=0.230,0.000,0.000,0.770 state=ACCESS conf=0.794 unc=0 fault=0x0 bad=0/0 t_feat_us=4605 t_inf_us=123 lat_ms=21
+00:04:12.324 > [win] n=381 t_end=195910 valid=1 raw=ACCESS base=ACCESS p=0.264,0.000,0.000,0.736 state=ACCESS conf=0.769 unc=0 fault=0x0 bad=0/0 t_feat_us=4597 t_inf_us=123 lat_ms=20
+00:04:12.817 > [win] n=382 t_end=196410 valid=1 raw=ACCESS base=ACCESS p=0.265,0.000,0.000,0.735 state=ACCESS conf=0.747 unc=0 fault=0x0 bad=0/0 t_feat_us=4600 t_inf_us=123 lat_ms=20
+00:04:13.319 > [win] n=383 t_end=196910 valid=1 raw=ACCESS base=ACCESS p=0.300,0.000,0.000,0.700 state=ACCESS conf=0.724 unc=0 fault=0x0 bad=0/0 t_feat_us=4610 t_inf_us=123 lat_ms=20
+00:04:13.806 > [win] n=384 t_end=197410 valid=1 raw=ACCESS base=ACCESS p=0.238,0.000,0.000,0.762 state=ACCESS conf=0.732 unc=0 fault=0x0 bad=0/0 t_feat_us=4607 t_inf_us=123 lat_ms=21
+00:04:14.300 > [win] n=385 t_end=197910 valid=1 raw=ACCESS base=ACCESS p=0.211,0.000,0.000,0.789 state=ACCESS conf=0.751 unc=0 fault=0x0 bad=0/0 t_feat_us=4617 t_inf_us=123 lat_ms=20
+00:04:14.798 > [win] n=386 t_end=198410 valid=1 raw=ACCESS base=ACCESS p=0.240,0.000,0.000,0.760 state=ACCESS conf=0.771 unc=0 fault=0x0 bad=0/0 t_feat_us=4614 t_inf_us=123 lat_ms=20
+00:04:15.301 > [win] n=387 t_end=198910 valid=1 raw=ACCESS base=ACCESS p=0.236,0.000,0.000,0.764 state=ACCESS conf=0.771 unc=0 fault=0x0 bad=0/0 t_feat_us=4604 t_inf_us=123 lat_ms=20
+00:04:15.806 > [win] n=388 t_end=199410 valid=1 raw=ACCESS base=ACCESS p=0.232,0.000,0.000,0.768 state=ACCESS conf=0.764 unc=0 fault=0x0 bad=0/0 t_feat_us=4608 t_inf_us=123 lat_ms=21
+00:04:16.300 > [win] n=389 t_end=199910 valid=1 raw=ACCESS base=ACCESS p=0.219,0.000,0.000,0.781 state=ACCESS conf=0.771 unc=0 fault=0x0 bad=0/0 t_feat_us=4606 t_inf_us=123 lat_ms=20
+00:04:16.798 > [win] n=390 t_end=200410 valid=1 raw=ACCESS base=ACCESS p=0.159,0.000,0.000,0.841 state=ACCESS conf=0.797 unc=0 fault=0x0 bad=0/0 t_feat_us=4604 t_inf_us=123 lat_ms=20
+00:04:17.297 > [win] n=391 t_end=200910 valid=1 raw=ACCESS base=ACCESS p=0.171,0.000,0.000,0.829 state=ACCESS conf=0.817 unc=0 fault=0x0 bad=0/0 t_feat_us=4601 t_inf_us=123 lat_ms=20
+00:04:17.791 > [win] n=392 t_end=201410 valid=1 raw=ACCESS base=ACCESS p=0.165,0.000,0.000,0.835 state=ACCESS conf=0.835 unc=0 fault=0x0 bad=0/0 t_feat_us=4600 t_inf_us=123 lat_ms=21
+00:04:18.285 > [win] n=393 t_end=201910 valid=1 raw=ACCESS base=ACCESS p=0.176,0.000,0.000,0.824 state=ACCESS conf=0.829 unc=0 fault=0x0 bad=0/0 t_feat_us=4600 t_inf_us=123 lat_ms=20
+00:04:18.782 > [win] n=394 t_end=202410 valid=1 raw=ACCESS base=ACCESS p=0.175,0.000,0.000,0.825 state=ACCESS conf=0.828 unc=0 fault=0x0 bad=0/0 t_feat_us=4598 t_inf_us=123 lat_ms=20
+00:04:19.274 > [win] n=395 t_end=202910 valid=1 raw=ACCESS base=ACCESS p=0.181,0.000,0.000,0.819 state=ACCESS conf=0.823 unc=0 fault=0x0 bad=0/0 t_feat_us=4611 t_inf_us=123 lat_ms=20
+00:04:19.770 > [win] n=396 t_end=203410 valid=1 raw=ACCESS base=ACCESS p=0.152,0.000,0.000,0.848 state=ACCESS conf=0.831 unc=0 fault=0x0 bad=0/0 t_feat_us=4621 t_inf_us=123 lat_ms=21
+00:04:20.331 > [win] n=397 t_end=203910 valid=1 raw=ACCESS base=ACCESS p=0.140,0.000,0.000,0.860 state=ACCESS conf=0.842 unc=0 fault=0x0 bad=0/0 t_feat_us=4619 t_inf_us=123 lat_ms=20
+00:04:20.331 > wifi on
+00:04:20.393 > [wifi] t=204001 reset RW007 (RST PG15), waiting for INT PG11
+00:04:20.768 > [win] n=398 t_end=204410 valid=1 raw=ACCESS base=ACCESS p=0.193,0.000,0.000,0.807 state=ACCESS conf=0.838 unc=0 fault=0x0 bad=0/0 t_feat_us=4626 t_inf_us=123 lat_ms=20
+00:04:21.328 > [win] n=399 t_end=204910 valid=1 raw=ACCESS base=ACCESS p=0.206,0.000,0.000,0.794 state=ACCESS conf=0.820 unc=0 fault=0x0 bad=0/0 t_feat_us=4632 t_inf_us=123 lat_ms=20
+00:04:21.390 > [wifi] t=205021 boot: INT high 668 ms after reset; wake window: no answer (expected)
+00:04:21.390 > [wifi] t=205021 init OK in 50 ms: station mode, sn=[rw007c745bb22fc584aa6e44] fw=[RW007_2.1.0-a7a0]
+00:04:21.390 > [wifi] mac FC:58:4A:A6:E4:4A
+00:04:21.391 > [wifi] stats: transfers=10 retries=0 stage1_err=0 stage2_err=0 int_timeouts=0 int_edges=27 rx=5 unsolicited=0
+00:04:21.391 > > [win] n=400 t_end=205410 valid=1 raw=ACCESS base=ACCESS p=0.265,0.000,0.000,0.735 state=ACCESS conf=0.779 unc=0 fault=0x0 bad=0/0 t_feat_us=4617 t_inf_us=123 lat_ms=21
+00:04:22.277 > [win] n=401 t_end=205910 valid=1 raw=ACCESS base=ACCESS p=0.265,0.000,0.000,0.735 state=ACCESS conf=0.755 unc=0 fault=0x0 bad=0/0 t_feat_us=4619 t_inf_us=123 lat_ms=20
+00:04:22.790 > [win] n=402 t_end=206410 valid=1 raw=ACCESS base=ACCESS p=0.254,0.000,0.000,0.746 state=ACCESS conf=0.739 unc=0 fault=0x0 bad=0/0 t_feat_us=4630 t_inf_us=123 lat_ms=20
+00:04:23.279 > [win] n=403 t_end=206910 valid=1 raw=ACCESS base=ACCESS p=0.286,0.000,0.000,0.714 state=ACCESS conf=0.732 unc=0 fault=0x0 bad=0/0 t_feat_us=4621 t_inf_us=123 lat_ms=20
+00:04:23.791 > [win] n=404 t_end=207410 valid=1 raw=ACCESS base=ACCESS p=0.307,0.000,0.000,0.693 state=ACCESS conf=0.718 unc=0 fault=0x0 bad=0/0 t_feat_us=4628 t_inf_us=123 lat_ms=21
+00:04:24.287 > [win] n=405 t_end=207910 valid=1 raw=ACCESS base=ACCESS p=0.267,0.000,0.000,0.733 state=ACCESS conf=0.713 unc=0 fault=0x0 bad=0/0 t_feat_us=4623 t_inf_us=123 lat_ms=20
+00:04:24.786 > [win] n=406 t_end=208410 valid=1 raw=ACCESS base=ACCESS p=0.258,0.000,0.000,0.742 state=ACCESS conf=0.723 unc=0 fault=0x0 bad=0/0 t_feat_us=4603 t_inf_us=123 lat_ms=20
+00:04:25.286 > [win] n=407 t_end=208910 valid=1 raw=ACCESS base=ACCESS p=0.160,0.000,0.000,0.840 state=ACCESS conf=0.772 unc=0 fault=0x0 bad=0/0 t_feat_us=4606 t_inf_us=123 lat_ms=20
+00:04:25.781 > [win] n=408 t_end=209410 valid=1 raw=ACCESS base=ACCESS p=0.110,0.000,0.000,0.890 state=ACCESS conf=0.824 unc=0 fault=0x0 bad=0/0 t_feat_us=4605 t_inf_us=123 lat_ms=21
+00:04:26.305 > [win] n=409 t_end=209910 valid=1 raw=ACCESS base=ACCESS p=0.121,0.000,0.000,0.879 state=ACCESS conf=0.870 unc=0 fault=0x0 bad=0/0 t_feat_us=4611 t_inf_us=123 lat_ms=20
+00:04:26.778 > [win] n=410 t_end=210410 valid=1 raw=ACCESS base=ACCESS p=0.132,0.000,0.000,0.868 state=ACCESS conf=0.879 unc=0 fault=0x0 bad=0/0 t_feat_us=4609 t_inf_us=123 lat_ms=20
+00:04:27.284 > [win] n=411 t_end=210910 valid=1 raw=ACCESS base=ACCESS p=0.146,0.000,0.000,0.854 state=ACCESS conf=0.867 unc=0 fault=0x0 bad=0/0 t_feat_us=4611 t_inf_us=123 lat_ms=20
+00:04:27.780 > [win] n=412 t_end=211410 valid=1 raw=ACCESS base=ACCESS p=0.177,0.000,0.000,0.823 state=ACCESS conf=0.848 unc=0 fault=0x0 bad=0/0 t_feat_us=4612 t_inf_us=123 lat_ms=21
+00:04:28.278 > [win] n=413 t_end=211910 valid=1 raw=ACCESS base=ACCESS p=0.175,0.000,0.000,0.825 state=ACCESS conf=0.834 unc=0 fault=0x0 bad=0/0 t_feat_us=4617 t_inf_us=123 lat_ms=20
+00:04:28.775 > [win] n=414 t_end=212410 valid=1 raw=ACCESS base=ACCESS p=0.139,0.000,0.000,0.861 state=ACCESS conf=0.836 unc=0 fault=0x0 bad=0/0 t_feat_us=4619 t_inf_us=123 lat_ms=20
+00:04:29.274 > [win] n=415 t_end=212910 valid=1 raw=ACCESS base=ACCESS p=0.173,0.000,0.000,0.827 state=ACCESS conf=0.838 unc=0 fault=0x0 bad=0/0 t_feat_us=4602 t_inf_us=123 lat_ms=20
+00:04:29.772 > [win] n=416 t_end=213410 valid=1 raw=ACCESS base=ACCESS p=0.171,0.000,0.000,0.829 state=ACCESS conf=0.839 unc=0 fault=0x0 bad=0/0 t_feat_us=4599 t_inf_us=123 lat_ms=21
+00:04:30.273 > [win] n=417 t_end=213910 valid=1 raw=ACCESS base=ACCESS p=0.222,0.000,0.000,0.778 state=ACCESS conf=0.811 unc=0 fault=0x0 bad=0/0 t_feat_us=4600 t_inf_us=123 lat_ms=20
+00:04:30.798 > [win] n=418 t_end=214410 valid=1 raw=ACCESS base=ACCESS p=0.223,0.000,0.000,0.777 state=ACCESS conf=0.795 unc=0 fault=0x0 bad=0/0 t_feat_us=4614 t_inf_us=123 lat_ms=20
+00:04:31.323 > [win] n=419 t_end=214910 valid=1 raw=ACCESS base=ACCESS p=0.202,0.000,0.000,0.798 state=ACCESS conf=0.785 unc=0 fault=0x0 bad=0/0 t_feat_us=4628 t_inf_us=123 lat_ms=20
+00:04:31.713 > wifi off
+00:04:31.778 > [wifi] RW007 held in reset (radio off); `wifi on` starts it again
+00:04:31.778 > > [win] n=420 t_end=215410 valid=1 raw=ACCESS base=ACCESS p=0.242,0.000,0.000,0.758 state=ACCESS conf=0.778 unc=0 fault=0x0 bad=0/0 t_feat_us=4641 t_inf_us=123 lat_ms=21
+00:04:32.274 > [win] n=421 t_end=215910 valid=1 raw=ACCESS base=ACCESS p=0.234,0.000,0.000,0.766 state=ACCESS conf=0.774 unc=0 fault=0x0 bad=0/0 t_feat_us=4636 t_inf_us=124 lat_ms=20
+00:04:32.774 > [win] n=422 t_end=216410 valid=1 raw=ACCESS base=ACCESS p=0.266,0.000,0.000,0.734 state=ACCESS conf=0.753 unc=0 fault=0x0 bad=0/0 t_feat_us=4622 t_inf_us=123 lat_ms=20
+00:04:33.270 > [win] n=423 t_end=216910 valid=1 raw=ACCESS base=ACCESS p=0.377,0.000,0.000,0.623 state=ACCESS conf=0.708 unc=0 fault=0x0 bad=0/0 t_feat_us=4625 t_inf_us=124 lat_ms=20
+00:04:33.821 > [win] n=424 t_end=217410 valid=1 raw=ACCESS base=ACCESS p=0.407,0.000,0.000,0.593 state=ACCESS conf=0.650 unc=0 fault=0x0 bad=0/0 t_feat_us=4618 t_inf_us=123 lat_ms=21
+00:04:34.291 > [win] n=425 t_end=217910 valid=1 raw=ACCESS base=ACCESS p=0.371,0.000,0.000,0.629 state=ACCESS conf=0.615 unc=0 fault=0x0 bad=0/0 t_feat_us=4625 t_inf_us=124 lat_ms=20
+00:04:34.797 > [win] n=426 t_end=218410 valid=1 raw=ACCESS base=ACCESS p=0.310,0.000,0.000,0.690 state=ACCESS conf=0.637 unc=0 fault=0x0 bad=0/0 t_feat_us=4628 t_inf_us=123 lat_ms=20
+00:04:35.296 > [win] n=427 t_end=218910 valid=1 raw=ACCESS base=ACCESS p=0.219,0.000,0.000,0.781 state=ACCESS conf=0.700 unc=0 fault=0x0 bad=0/0 t_feat_us=4626 t_inf_us=123 lat_ms=20
+00:04:35.805 > [win] n=428 t_end=219410 valid=1 raw=ACCESS base=ACCESS p=0.207,0.000,0.000,0.793 state=ACCESS conf=0.754 unc=0 fault=0x0 bad=0/0 t_feat_us=4619 t_inf_us=123 lat_ms=21
+00:04:36.301 > [win] n=429 t_end=219910 valid=1 raw=ACCESS base=ACCESS p=0.186,0.000,0.000,0.814 state=ACCESS conf=0.796 unc=0 fault=0x0 bad=0/0 t_feat_us=4613 t_inf_us=123 lat_ms=20
+00:04:36.799 > [win] n=430 t_end=220410 valid=1 raw=ACCESS base=ACCESS p=0.170,0.000,0.000,0.830 state=ACCESS conf=0.812 unc=0 fault=0x0 bad=0/0 t_feat_us=4611 t_inf_us=123 lat_ms=20
+00:04:37.297 > [win] n=431 t_end=220910 valid=1 raw=ACCESS base=ACCESS p=0.172,0.000,0.000,0.828 state=ACCESS conf=0.824 unc=0 fault=0x0 bad=0/0 t_feat_us=4600 t_inf_us=123 lat_ms=20
+00:04:37.794 > [win] n=432 t_end=221410 valid=1 raw=ACCESS base=ACCESS p=0.209,0.000,0.000,0.791 state=ACCESS conf=0.816 unc=0 fault=0x0 bad=0/0 t_feat_us=4607 t_inf_us=123 lat_ms=21
+00:04:38.315 > [win] n=433 t_end=221910 valid=1 raw=ACCESS base=ACCESS p=0.207,0.000,0.000,0.793 state=ACCESS conf=0.804 unc=0 fault=0x0 bad=0/0 t_feat_us=4611 t_inf_us=123 lat_ms=20
+00:04:38.796 > [win] n=434 t_end=222410 valid=1 raw=ACCESS base=ACCESS p=0.241,0.000,0.000,0.759 state=ACCESS conf=0.781 unc=0 fault=0x0 bad=0/0 t_feat_us=4604 t_inf_us=123 lat_ms=20
+00:04:39.316 > [win] n=435 t_end=222910 valid=1 raw=ACCESS base=ACCESS p=0.238,0.000,0.000,0.762 state=ACCESS conf=0.771 unc=0 fault=0x0 bad=0/0 t_feat_us=4613 t_inf_us=123 lat_ms=20
+00:04:39.774 > [win] n=436 t_end=223410 valid=1 raw=ACCESS base=ACCESS p=0.223,0.000,0.000,0.777 state=ACCESS conf=0.766 unc=0 fault=0x0 bad=0/0 t_feat_us=4603 t_inf_us=123 lat_ms=21
+00:04:40.278 > [win] n=437 t_end=223910 valid=1 raw=ACCESS base=ACCESS p=0.273,0.000,0.000,0.727 state=ACCESS conf=0.755 unc=0 fault=0x0 bad=0/0 t_feat_us=4598 t_inf_us=123 lat_ms=20
+00:04:40.774 > [win] n=438 t_end=224410 valid=1 raw=ACCESS base=ACCESS p=0.310,0.000,0.000,0.690 state=ACCESS conf=0.731 unc=0 fault=0x0 bad=0/0 t_feat_us=4606 t_inf_us=123 lat_ms=20
+00:04:41.273 > [win] n=439 t_end=224910 valid=1 raw=ACCESS base=ACCESS p=0.272,0.000,0.000,0.728 state=ACCESS conf=0.715 unc=0 fault=0x0 bad=0/0 t_feat_us=4600 t_inf_us=124 lat_ms=20
+00:04:41.819 > [win] n=440 t_end=225410 valid=1 raw=ACCESS base=ACCESS p=0.233,0.000,0.000,0.767 state=ACCESS conf=0.728 unc=0 fault=0x0 bad=0/0 t_feat_us=4602 t_inf_us=123 lat_ms=21
+00:04:42.272 > [win] n=441 t_end=225910 valid=1 raw=ACCESS base=ACCESS p=0.227,0.000,0.000,0.773 state=ACCESS conf=0.756 unc=0 fault=0x0 bad=0/0 t_feat_us=4609 t_inf_us=123 lat_ms=20
+00:04:42.780 > [win] n=442 t_end=226410 valid=1 raw=ACCESS base=ACCESS p=0.164,0.000,0.000,0.836 state=ACCESS conf=0.792 unc=0 fault=0x0 bad=0/0 t_feat_us=4611 t_inf_us=124 lat_ms=20
+00:04:43.299 > [win] n=443 t_end=226910 valid=1 raw=ACCESS base=ACCESS p=0.145,0.000,0.000,0.855 state=ACCESS conf=0.821 unc=0 fault=0x0 bad=0/0 t_feat_us=4610 t_inf_us=123 lat_ms=20
+00:04:43.788 > [win] n=444 t_end=227410 valid=1 raw=ACCESS base=ACCESS p=0.161,0.000,0.000,0.839 state=ACCESS conf=0.843 unc=0 fault=0x0 bad=0/0 t_feat_us=4618 t_inf_us=123 lat_ms=21
+00:04:44.285 > [win] n=445 t_end=227910 valid=1 raw=ACCESS base=ACCESS p=0.178,0.000,0.000,0.822 state=ACCESS conf=0.839 unc=0 fault=0x0 bad=0/0 t_feat_us=4616 t_inf_us=123 lat_ms=20
+00:04:44.782 > [win] n=446 t_end=228410 valid=1 raw=ACCESS base=ACCESS p=0.167,0.000,0.000,0.833 state=ACCESS conf=0.831 unc=0 fault=0x0 bad=0/0 t_feat_us=4621 t_inf_us=124 lat_ms=20
+00:04:45.281 > [win] n=447 t_end=228910 valid=1 raw=ACCESS base=ACCESS p=0.240,0.000,0.000,0.760 state=ACCESS conf=0.805 unc=0 fault=0x0 bad=0/0 t_feat_us=4621 t_inf_us=123 lat_ms=20
+00:04:45.781 > [win] n=448 t_end=229410 valid=1 raw=ACCESS base=ACCESS p=0.243,0.000,0.000,0.757 state=ACCESS conf=0.783 unc=0 fault=0x0 bad=0/0 t_feat_us=4629 t_inf_us=123 lat_ms=21
+00:04:46.280 > [win] n=449 t_end=229910 valid=1 raw=ACCESS base=ACCESS p=0.258,0.000,0.000,0.742 state=ACCESS conf=0.753 unc=0 fault=0x0 bad=0/0 t_feat_us=4622 t_inf_us=123 lat_ms=20
+00:04:46.770 > [win] n=450 t_end=230410 valid=1 raw=ACCESS base=ACCESS p=0.247,0.000,0.000,0.753 state=ACCESS conf=0.751 unc=0 fault=0x0 bad=0/0 t_feat_us=4618 t_inf_us=123 lat_ms=20
+00:04:47.115 > wifi on
+00:04:47.168 > [wifi] t=230804 reset RW007 (RST PG15), waiting for INT PG11
+00:04:47.275 > [win] n=451 t_end=230910 valid=1 raw=ACCESS base=ACCESS p=0.261,0.000,0.000,0.739 state=ACCESS conf=0.745 unc=0 fault=0x0 bad=0/0 t_feat_us=4616 t_inf_us=123 lat_ms=20
+00:04:47.798 > [win] n=452 t_end=231410 valid=1 raw=ACCESS base=ACCESS p=0.315,0.000,0.000,0.685 state=ACCESS conf=0.726 unc=0 fault=0x0 bad=0/0 t_feat_us=4602 t_inf_us=123 lat_ms=21
+00:04:48.169 > [wifi] t=231827 boot: INT high 672 ms after reset; wake window: no answer (expected)
+00:04:48.230 > [wifi] t=231827 init OK in 50 ms: station mode, sn=[rw007c745bb22fc584aa6e44] fw=[RW007_2.1.0-a7a0]
+00:04:48.230 > [wifi] mac FC:58:4A:A6:E4:4A
+00:04:48.230 > [wifi] stats: transfers=10 retries=0 stage1_err=0 stage2_err=0 int_timeouts=0 int_edges=28 rx=5 unsolicited=0
+00:04:48.230 > > [win] n=453 t_end=231910 valid=1 raw=ACCESS base=ACCESS p=0.364,0.000,0.000,0.636 state=ACCESS conf=0.687 unc=0 fault=0x0 bad=0/0 t_feat_us=4599 t_inf_us=124 lat_ms=20
+00:04:48.602 > wifi stats
+00:04:48.602 > [wifi] stats: transfers=10 retries=0 stage1_err=0 stage2_err=0 int_timeouts=0 int_edges=28 rx=5 unsolicited=0
+00:04:48.665 > > [win] n=454 t_end=232410 valid=1 raw=ACCESS base=ACCESS p=0.320,0.000,0.000,0.680 state=ACCESS conf=0.667 unc=0 fault=0x0 bad=0/0 t_feat_us=4591 t_inf_us=123 lat_ms=20
+00:04:49.288 > [win] n=455 t_end=232910 valid=1 raw=ACCESS base=ACCESS p=0.241,0.000,0.000,0.759 state=ACCESS conf=0.692 unc=0 fault=0x0 bad=0/0 t_feat_us=4596 t_inf_us=123 lat_ms=20
+00:04:49.787 > [win] n=456 t_end=233410 valid=1 raw=ACCESS base=ACCESS p=0.166,0.000,0.000,0.834 state=ACCESS conf=0.758 unc=0 fault=0x0 bad=0/0 t_feat_us=4596 t_inf_us=123 lat_ms=21
+00:04:50.320 > [win] n=457 t_end=233910 valid=1 raw=ACCESS base=ACCESS p=0.160,0.000,0.000,0.840 state=ACCESS conf=0.811 unc=0 fault=0x0 bad=0/0 t_feat_us=4601 t_inf_us=123 lat_ms=20
+00:04:50.811 > [win] n=458 t_end=234410 valid=1 raw=ACCESS base=ACCESS p=0.192,0.000,0.000,0.808 state=ACCESS conf=0.827 unc=0 fault=0x0 bad=0/0 t_feat_us=4601 t_inf_us=123 lat_ms=20
+00:04:51.299 > [win] n=459 t_end=234910 valid=1 raw=ACCESS base=ACCESS p=0.257,0.000,0.000,0.743 state=ACCESS conf=0.797 unc=0 fault=0x0 bad=0/0 t_feat_us=4602 t_inf_us=123 lat_ms=20
+00:04:51.776 > [win] n=460 t_end=235410 valid=1 raw=ACCESS base=ACCESS p=0.273,0.000,0.000,0.727 state=ACCESS conf=0.759 unc=0 fault=0x0 bad=0/0 t_feat_us=4606 t_inf_us=123 lat_ms=21
+00:04:52.269 > [win] n=461 t_end=235910 valid=1 raw=ACCESS base=ACCESS p=0.226,0.000,0.000,0.774 state=ACCESS conf=0.748 unc=0 fault=0x0 bad=0/0 t_feat_us=4607 t_inf_us=123 lat_ms=20
+00:04:52.830 > [win] n=462 t_end=236410 valid=1 raw=ACCESS base=ACCESS p=0.184,0.000,0.000,0.816 state=ACCESS conf=0.772 unc=0 fault=0x0 bad=0/0 t_feat_us=4605 t_inf_us=123 lat_ms=20
+00:04:53.330 > [win] n=463 t_end=236910 valid=1 raw=ACCESS base=ACCESS p=0.214,0.000,0.000,0.786 state=ACCESS conf=0.792 unc=0 fault=0x0 bad=0/0 t_feat_us=4590 t_inf_us=123 lat_ms=20
+00:04:53.832 > [win] n=464 t_end=237410 valid=1 raw=ACCESS base=ACCESS p=0.161,0.000,0.000,0.839 state=ACCESS conf=0.814 unc=0 fault=0x0 bad=0/0 t_feat_us=4596 t_inf_us=123 lat_ms=21
+00:04:54.330 > [win] n=465 t_end=237910 valid=1 raw=ACCESS base=ACCESS p=0.207,0.000,0.000,0.793 state=ACCESS conf=0.806 unc=0 fault=0x0 bad=0/0 t_feat_us=4594 t_inf_us=123 lat_ms=20
+00:04:54.828 > [win] n=466 t_end=238410 valid=1 raw=ACCESS base=ACCESS p=0.224,0.000,0.000,0.776 state=ACCESS conf=0.803 unc=0 fault=0x0 bad=0/0 t_feat_us=4596 t_inf_us=123 lat_ms=20
+00:04:55.325 > [win] n=467 t_end=238910 valid=1 raw=ACCESS base=ACCESS p=0.246,0.000,0.000,0.754 state=ACCESS conf=0.774 unc=0 fault=0x0 bad=0/0 t_feat_us=4597 t_inf_us=123 lat_ms=20
+00:04:55.825 > [win] n=468 t_end=239410 valid=1 raw=ACCESS base=ACCESS p=0.295,0.000,0.000,0.705 state=ACCESS conf=0.745 unc=0 fault=0x0 bad=0/0 t_feat_us=4597 t_inf_us=123 lat_ms=21
+00:04:56.324 > [win] n=469 t_end=239910 valid=1 raw=ACCESS base=ACCESS p=0.283,0.000,0.000,0.717 state=ACCESS conf=0.725 unc=0 fault=0x0 bad=0/0 t_feat_us=4595 t_inf_us=123 lat_ms=20
+00:04:56.823 > [win] n=470 t_end=240410 valid=1 raw=ACCESS base=ACCESS p=0.294,0.000,0.000,0.706 state=ACCESS conf=0.709 unc=0 fault=0x0 bad=0/0 t_feat_us=4592 t_inf_us=123 lat_ms=20
+00:04:57.321 > [win] n=471 t_end=240910 valid=1 raw=ACCESS base=ACCESS p=0.201,0.000,0.000,0.799 state=ACCESS conf=0.741 unc=0 fault=0x0 bad=0/0 t_feat_us=4601 t_inf_us=123 lat_ms=20
+00:04:57.806 > [win] n=472 t_end=241410 valid=1 raw=ACCESS base=ACCESS p=0.194,0.000,0.000,0.806 state=ACCESS conf=0.771 unc=0 fault=0x0 bad=0/0 t_feat_us=4616 t_inf_us=123 lat_ms=21
+00:04:58.300 > [win] n=473 t_end=241910 valid=1 raw=ACCESS base=ACCESS p=0.168,0.000,0.000,0.832 state=ACCESS conf=0.813 unc=0 fault=0x0 bad=0/0 t_feat_us=4625 t_inf_us=123 lat_ms=20
+00:04:58.796 > [win] n=474 t_end=242410 valid=1 raw=ACCESS base=ACCESS p=0.170,0.000,0.000,0.830 state=ACCESS conf=0.823 unc=0 fault=0x0 bad=0/0 t_feat_us=4631 t_inf_us=123 lat_ms=20
+00:04:59.031 > infer
+00:04:59.031 > [infer] t=242684 active, model present (688210ce), windows 474: valid 254, classified 254, rejected 220 (imu 134, als 86, gap 4), results dropped 0
+00:04:59.096 > [infer] decisions: STILL 0, CARRIED 0, ROUGH 0, ACCESS 254
+00:04:59.096 > [infer] timing over the last 128 windows: features median 4610 us p95 4632 us max 4654 us; MLP median 123 us p95 124 us max 124 us
+00:04:59.097 > [infer] last window 474: valid, why: motion sd 0.009 g, jerk 0.32 m/s2, light 4.5 lux, prox 10, tilt 0.0 deg
+00:04:59.097 > > [win] n=475 t_end=242910 valid=1 raw=ACCESS base=ACCESS p=0.174,0.000,0.000,0.826 state=ACCESS conf=0.829 unc=0 fault=0x0 bad=0/0 t_feat_us=4620 t_inf_us=123 lat_ms=20
+00:04:59.775 > [win] n=476 t_end=243410 valid=1 raw=ACCESS base=ACCESS p=0.190,0.000,0.000,0.810 state=ACCESS conf=0.822 unc=0 fault=0x0 bad=0/0 t_feat_us=4608 t_inf_us=123 lat_ms=21
+00:05:00.272 > [win] n=477 t_end=243910 valid=1 raw=ACCESS base=ACCESS p=0.176,0.000,0.000,0.824 state=ACCESS conf=0.820 unc=0 fault=0x0 bad=0/0 t_feat_us=4602 t_inf_us=123 lat_ms=20
+00:05:00.829 > [win] n=478 t_end=244410 valid=1 raw=ACCESS base=ACCESS p=0.184,0.000,0.000,0.816 state=ACCESS conf=0.817 unc=0 fault=0x0 bad=0/0 t_feat_us=4595 t_inf_us=123 lat_ms=20
+00:05:01.330 > [win] n=479 t_end=244910 valid=1 raw=ACCESS base=ACCESS p=0.199,0.000,0.000,0.801 state=ACCESS conf=0.814 unc=0 fault=0x0 bad=0/0 t_feat_us=4603 t_inf_us=123 lat_ms=20
+00:05:01.828 > [win] n=480 t_end=245410 valid=1 raw=ACCESS base=ACCESS p=0.209,0.000,0.000,0.791 state=ACCESS conf=0.802 unc=0 fault=0x0 bad=0/0 t_feat_us=4596 t_inf_us=123 lat_ms=20
+00:05:02.324 > [win] n=481 t_end=245910 valid=1 raw=ACCESS base=ACCESS p=0.227,0.000,0.000,0.773 state=ACCESS conf=0.788 unc=0 fault=0x0 bad=0/0 t_feat_us=4601 t_inf_us=123 lat_ms=20
+00:05:02.819 > [win] n=482 t_end=246410 valid=1 raw=ACCESS base=ACCESS p=0.277,0.000,0.000,0.723 state=ACCESS conf=0.762 unc=0 fault=0x0 bad=0/0 t_feat_us=4613 t_inf_us=123 lat_ms=20
+00:05:03.313 > [win] n=483 t_end=246910 valid=1 raw=ACCESS base=ACCESS p=0.229,0.000,0.000,0.771 state=ACCESS conf=0.755 unc=0 fault=0x0 bad=0/0 t_feat_us=4613 t_inf_us=123 lat_ms=20
+00:05:03.800 > [win] n=484 t_end=247410 valid=1 raw=ACCESS base=ACCESS p=0.301,0.000,0.000,0.699 state=ACCESS conf=0.731 unc=0 fault=0x0 bad=0/0 t_feat_us=4630 t_inf_us=123 lat_ms=21
+00:05:04.286 > [win] n=485 t_end=247910 valid=1 raw=ACCESS base=ACCESS p=0.216,0.000,0.000,0.784 state=ACCESS conf=0.751 unc=0 fault=0x0 bad=0/0 t_feat_us=4620 t_inf_us=123 lat_ms=20
+00:05:04.800 > [win] n=486 t_end=248410 valid=1 raw=ACCESS base=ACCESS p=0.198,0.000,0.000,0.802 state=ACCESS conf=0.762 unc=0 fault=0x0 bad=0/0 t_feat_us=4616 t_inf_us=123 lat_ms=20
+00:05:05.298 > [win] n=487 t_end=248910 valid=1 raw=ACCESS base=ACCESS p=0.214,0.000,0.000,0.786 state=ACCESS conf=0.791 unc=0 fault=0x0 bad=0/0 t_feat_us=4606 t_inf_us=124 lat_ms=20
+00:05:05.809 > [win] n=488 t_end=249410 valid=1 raw=ACCESS base=ACCESS p=0.185,0.000,0.000,0.815 state=ACCESS conf=0.801 unc=0 fault=0x0 bad=0/0 t_feat_us=4592 t_inf_us=123 lat_ms=21
+00:05:06.309 > [win] n=489 t_end=249910 valid=1 raw=ACCESS base=ACCESS p=0.214,0.000,0.000,0.786 state=ACCESS conf=0.796 unc=0 fault=0x0 bad=0/0 t_feat_us=4588 t_inf_us=123 lat_ms=20
+00:05:06.807 > [win] n=490 t_end=250410 valid=1 raw=ACCESS base=ACCESS p=0.195,0.000,0.000,0.805 state=ACCESS conf=0.802 unc=0 fault=0x0 bad=0/0 t_feat_us=4594 t_inf_us=123 lat_ms=20
+00:05:07.303 > [win] n=491 t_end=250910 valid=1 raw=ACCESS base=ACCESS p=0.232,0.000,0.000,0.768 state=ACCESS conf=0.786 unc=0 fault=0x0 bad=0/0 t_feat_us=4608 t_inf_us=123 lat_ms=20
+00:05:07.801 > [win] n=492 t_end=251410 valid=1 raw=ACCESS base=ACCESS p=0.215,0.000,0.000,0.785 state=ACCESS conf=0.786 unc=0 fault=0x0 bad=0/0 t_feat_us=4612 t_inf_us=123 lat_ms=20
+00:05:07.989 > 
+00:05:07.989 > 
+00:05:07.989 > === PackSense 0.5.0-m5 (git 2b022d6) built Dec 12 2026 22:17:50 ===
+00:05:07.989 > [boot] board: RT-Spark HW1.1 | MCU dev_id=0x413 rev_id=0x101f flash=1024 KB
+00:05:07.989 > [boot] reset cause: PIN (RCC_CSR=0x04000000)
+00:05:07.989 > [boot] clock source: HSE 8 MHz crystal -> PLL
+00:05:07.989 > [boot] RCC: SWS=PLL PLLSRC=HSE M=8 N=336 P=2 Q=7 flash_latency=5 WS
+00:05:07.989 > [boot] clocks (computed, HSE_VALUE=8000000): SYSCLK=168000000 HCLK=168000000 PCLK1=42000000 PCLK2=84000000 Hz
+00:05:07.989 > [boot] HAL init OK: HAL v1.8.5, HAL tick on TIM6 (prio 4), NVIC grouping 4
+00:05:07.990 > [boot] FPU: CPACR CP10/CP11=full access
+00:05:08.051 > [boot] FreeRTOS V11.1.0: tick 1000 Hz, heap 40960 B (heap_4, 40944 B usable), max syscall prio 5
+00:05:08.051 > [boot] CCM RAM: 47848 of 65536 B used (.ccmram)
+00:05:08.051 > [boot] starting scheduler
+00:05:08.052 > [selftest] t=0 boot self-test
+00:05:08.052 > [cli] ready, type 'help'
+00:05:08.052 > > [rtos] scheduler started, first task running at tick 0
+00:05:08.175 > [log] event log: 1002 records, next slot 1002, boot 38
+00:05:08.362 > [selftest] LCD        OK
+00:05:08.486 > [selftest] IMU        OK
+00:05:08.799 > [selftest] ALS/PS     OK
+00:05:08.799 > [selftest] AHT        OK
+00:05:08.799 > [selftest] RTC        OK LSE time unset
+00:05:08.799 > [selftest] SPI flash  OK 8192 KB
+00:05:08.799 > [selftest] LED matrix OK
+00:05:08.799 > [selftest] SD card    absent
+00:05:08.799 > [selftest] Codec      OK
+00:05:09.793 > [selftest] Wi-Fi      OK 2.1.0-a7a0 off
+00:05:09.846 > [selftest] Model      OK 688210ce
+00:05:09.846 > [selftest] t=1788 boot: 10 OK, 1 absent, 0 FAIL (mask 0x000) in 1788 ms
+00:05:09.846 > [event] seq=1067 t=1789 rtc-unset boot=38 BOOT mode=BOOT state=- conf=0 a=67108864 b=0
+00:05:11.818 > [wdg] t=3789 IWDG started: timeout 4000 ms, check-in window 2000 ms, 7 tasks
+00:05:11.818 > [mode] t=3789 BOOT -> RUN
+00:05:11.882 > i[event] seq=1068 t=3789 rtc-unset boot=38 MODE mode=RUN state=- conf=0 a=1 b=0
+00:05:11.882 > nfer log off
+00:05:11.945 > > infer log on
+00:05:13.004 > > [win] n=1 t_end=5779 valid=1 raw=ACCESS base=ACCESS p=0.384,0.000,0.000,0.616 state=ACCESS conf=0.616 unc=0 fault=0x0 bad=0/0 t_feat_us=12647 t_inf_us=123 lat_ms=28
+00:05:13.877 > [event] seq=1069 t=5792 rtc-unset boot=38 STATE mode=RUN state=ACCESS conf=62 a=0 b=0
+00:05:13.877 > [event] seq=1070 t=5792 rtc-unset boot=38 ACCESS mode=RUN state=ACCESS conf=62 a=0 b=0
+00:05:14.335 > [win] n=2 t_end=6279 valid=1 raw=ACCESS base=ACCESS p=0.363,0.000,0.000,0.637 state=ACCESS conf=0.626 unc=0 fault=0x0 bad=0/0 t_feat_us=4598 t_inf_us=123 lat_ms=20
+00:05:14.838 > [win] n=3 t_end=6779 valid=1 raw=ACCESS base=ACCESS p=0.371,0.000,0.000,0.629 state=ACCESS conf=0.627 unc=0 fault=0x0 bad=0/0 t_feat_us=4598 t_inf_us=123 lat_ms=20
+00:05:15.321 > [win] n=4 t_end=7279 valid=1 raw=ACCESS base=ACCESS p=0.301,0.000,0.000,0.699 state=ACCESS conf=0.655 unc=0 fault=0x0 bad=0/0 t_feat_us=4608 t_inf_us=123 lat_ms=20
+00:05:15.853 > [win] n=5 t_end=7779 valid=1 raw=ACCESS base=ACCESS p=0.269,0.000,0.000,0.731 state=ACCESS conf=0.686 unc=0 fault=0x0 bad=0/0 t_feat_us=4608 t_inf_us=123 lat_ms=20
+00:05:16.353 > [win] n=6 t_end=8279 valid=1 raw=ACCESS base=ACCESS p=0.268,0.000,0.000,0.732 state=ACCESS conf=0.720 unc=0 fault=0x0 bad=0/0 t_feat_us=4607 t_inf_us=123 lat_ms=20
+00:05:16.848 > [win] n=7 t_end=8779 valid=1 raw=ACCESS base=ACCESS p=0.231,0.000,0.000,0.769 state=ACCESS conf=0.744 unc=0 fault=0x0 bad=0/0 t_feat_us=4608 t_inf_us=123 lat_ms=20
+00:05:17.347 > [win] n=8 t_end=9279 valid=1 raw=ACCESS base=ACCESS p=0.294,0.000,0.000,0.706 state=ACCESS conf=0.735 unc=0 fault=0x0 bad=0/0 t_feat_us=4601 t_inf_us=123 lat_ms=20
+00:05:17.842 > [win] n=9 t_end=9779 valid=1 raw=ACCESS base=ACCESS p=0.291,0.000,0.000,0.709 state=ACCESS conf=0.728 unc=0 fault=0x0 bad=0/0 t_feat_us=4599 t_inf_us=123 lat_ms=20
+00:05:18.340 > [win] n=10 t_end=10279 valid=1 raw=ACCESS base=ACCESS p=0.350,0.000,0.000,0.650 state=ACCESS conf=0.688 unc=0 fault=0x0 bad=0/0 t_feat_us=4599 t_inf_us=123 lat_ms=20
+00:05:18.847 > [win] n=11 t_end=10779 valid=1 raw=ACCESS base=ACCESS p=0.295,0.000,0.000,0.705 state=ACCESS conf=0.688 unc=0 fault=0x0 bad=0/0 t_feat_us=4597 t_inf_us=124 lat_ms=20
+00:05:19.336 > [win] n=12 t_end=11279 valid=1 raw=ACCESS base=ACCESS p=0.330,0.000,0.000,0.670 state=ACCESS conf=0.675 unc=0 fault=0x0 bad=0/0 t_feat_us=4596 t_inf_us=123 lat_ms=20
+00:05:19.823 > [win] n=13 t_end=11779 valid=1 raw=ACCESS base=ACCESS p=0.346,0.000,0.000,0.654 state=ACCESS conf=0.676 unc=0 fault=0x0 bad=0/0 t_feat_us=4591 t_inf_us=124 lat_ms=20
+00:05:20.326 > [win] n=14 t_end=12279 valid=1 raw=ACCESS base=ACCESS p=0.232,0.000,0.000,0.768 state=ACCESS conf=0.697 unc=0 fault=0x0 bad=0/0 t_feat_us=4591 t_inf_us=123 lat_ms=20
+00:05:20.826 > [win] n=15 t_end=12779 valid=1 raw=ACCESS base=ACCESS p=0.317,0.000,0.000,0.683 state=ACCESS conf=0.702 unc=0 fault=0x0 bad=0/0 t_feat_us=4593 t_inf_us=123 lat_ms=20
+00:05:21.325 > [win] n=16 t_end=13279 valid=1 raw=ACCESS base=ACCESS p=0.271,0.000,0.000,0.729 state=ACCESS conf=0.727 unc=0 fault=0x0 bad=0/0 t_feat_us=4599 t_inf_us=123 lat_ms=20
+00:05:21.810 > [win] n=17 t_end=13779 valid=1 raw=ACCESS base=ACCESS p=0.228,0.000,0.000,0.772 state=ACCESS conf=0.728 unc=0 fault=0x0 bad=0/0 t_feat_us=4604 t_inf_us=123 lat_ms=20
+00:05:22.314 > [win] n=18 t_end=14279 valid=1 raw=ACCESS base=ACCESS p=0.312,0.000,0.000,0.688 state=ACCESS conf=0.730 unc=0 fault=0x0 bad=0/0 t_feat_us=4601 t_inf_us=123 lat_ms=20
+00:05:22.811 > [win] n=19 t_end=14779 valid=1 raw=ACCESS base=ACCESS p=0.286,0.000,0.000,0.714 state=ACCESS conf=0.725 unc=0 fault=0x0 bad=0/0 t_feat_us=4594 t_inf_us=123 lat_ms=20
+00:05:23.356 > [win] n=20 t_end=15279 valid=1 raw=ACCESS base=ACCESS p=0.360,0.000,0.000,0.640 state=ACCESS conf=0.681 unc=0 fault=0x0 bad=0/0 t_feat_us=4594 t_inf_us=124 lat_ms=20
+00:05:23.356 > log 20
+00:05:23.416 > [log] flash OK, 1006 records (capacity 2048), boot 38, written 4, write errors 0, dropped 0
+00:05:23.416 > [log] seq=1051 t=372284 rtc-unset boot=36 STATE mode=RUN state=STILL conf=72 a=0 b=0
+00:05:23.416 > [log] seq=1052 t=423284 rtc-unset boot=36 CLIMATE mode=RUN state=- conf=0 a=1 b=0
+00:05:23.416 > [log] seq=1053 t=452784 rtc-unset boot=36 STATE mode=RUN state=ACCESS conf=66 a=0 b=0
+00:05:23.417 > [log] seq=1054 t=452784 rtc-unset boot=36 ACCESS mode=RUN state=ACCESS conf=66 a=0 b=0
+00:05:23.417 > [log] seq=1055 t=1789 rtc-unset boot=37 BOOT mode=BOOT state=- conf=0 a=67108864 b=0
+00:05:23.417 > [log] seq=1056 t=3789 rtc-unset boot=37 MODE mode=RUN state=- conf=0 a=1 b=0
+00:05:23.476 > [log] seq=1057 t=5792 rtc-unset boot=37 STATE mode=RUN state=ACCESS conf=62 a=0 b=0
+00:05:23.476 > [log] seq=1058 t=5792 rtc-unset boot=37 ACCESS mode=RUN state=ACCESS conf=62 a=0 b=0
+00:05:23.476 > [log] seq=1059 t=30779 rtc-unset boot=37 FAULT mode=RUN state=- conf=0 a=1 b=0
+00:05:23.477 > [log] seq=1060 t=36279 rtc-unset boot=37 CLIMATE mode=RUN state=- conf=0 a=1 b=0
+00:05:23.477 > [log] seq=1061 t=95910 rtc-unset boot=37 FAULT mode=RUN state=- conf=0 a=9 b=1
+00:05:23.477 > [log] seq=1062 t=97915 rtc-unset boot=37 FAULT mode=RUN state=- conf=0 a=0 b=9
+00:05:23.477 > [log] seq=1063 t=105410 rtc-unset boot=37 FAULT mode=RUN state=- conf=0 a=2 b=0
+00:05:23.477 > [log] seq=1064 t=148415 rtc-unset boot=37 FAULT mode=RUN state=- conf=0 a=0 b=2
+00:05:23.530 > [log] seq=1065 t=155915 rtc-unset boot=37 FAULT mode=RUN state=- conf=0 a=4 b=0
+00:05:23.531 > [log] seq=1066 t=185915 rtc-unset boot=37 FAULT mode=RUN state=- conf=0 a=0 b=4
+00:05:23.531 > [log] seq=1067 t=1789 rtc-unset boot=38 BOOT mode=BOOT state=- conf=0 a=67108864 b=0
+00:05:23.531 > [log] seq=1068 t=3789 rtc-unset boot=38 MODE mode=RUN state=- conf=0 a=1 b=0
+00:05:23.531 > [log] seq=1069 t=5792 rtc-unset boot=38 STATE mode=RUN state=ACCESS conf=62 a=0 b=0
+00:05:23.531 > [log] seq=1070 t=5792 rtc-unset boot=38 ACCESS mode=RUN state=ACCESS conf=62 a=0 b=0
+00:05:23.531 > > [win] n=21 t_end=15779 valid=1 raw=ACCESS base=ACCESS p=0.323,0.000,0.000,0.677 state=ACCESS conf=0.677 unc=0 fault=0x0 bad=0/0 t_feat_us=4598 t_inf_us=124 lat_ms=20
+00:05:23.885 > fault hang infer
+00:05:23.948 > [fault] t=15923 Infer stops checking in: watchdog reset expected within 6000 ms
+00:05:23.948 > > [win] n=22 t_end=16279 valid=1 raw=ACCESS base=ACCESS p=0.283,0.000,0.000,0.717 state=ACCESS conf=0.678 unc=0 fault=0x0 bad=0/0 t_feat_us=4604 t_inf_us=123 lat_ms=20
+00:05:24.819 > [win] n=23 t_end=16779 valid=1 raw=ACCESS base=ACCESS p=0.225,0.000,0.000,0.775 state=ACCESS conf=0.723 unc=0 fault=0x0 bad=0/0 t_feat_us=4604 t_inf_us=123 lat_ms=20
+00:05:25.316 > [win] n=24 t_end=17279 valid=1 raw=ACCESS base=ACCESS p=0.191,0.000,0.000,0.809 state=ACCESS conf=0.767 unc=0 fault=0x0 bad=0/0 t_feat_us=4603 t_inf_us=123 lat_ms=20
+00:05:25.812 > [win] n=25 t_end=17779 valid=1 raw=ACCESS base=ACCESS p=0.217,0.000,0.000,0.783 state=ACCESS conf=0.789 unc=0 fault=0x0 bad=0/0 t_feat_us=4603 t_inf_us=123 lat_ms=20
+00:05:26.060 > [wdg] t=18000 check-in missing, IWDG no longer fed: Infer
+00:05:26.310 > [win] n=26 t_end=18279 valid=1 raw=ACCESS base=ACCESS p=0.172,0.000,0.000,0.828 state=ACCESS conf=0.807 unc=0 fault=0x0 bad=0/0 t_feat_us=4603 t_inf_us=123 lat_ms=20
+00:05:26.863 > [win] n=27 t_end=18779 valid=1 raw=ACCESS base=ACCESS p=0.176,0.000,0.000,0.824 state=ACCESS conf=0.811 unc=0 fault=0x0 bad=0/0 t_feat_us=4606 t_inf_us=123 lat_ms=20
+00:05:27.361 > [win] n=28 t_end=19279 valid=1 raw=ACCESS base=ACCESS p=0.193,0.000,0.000,0.807 state=ACCESS conf=0.820 unc=0 fault=0x0 bad=0/0 t_feat_us=4607 t_inf_us=123 lat_ms=20
+00:05:27.838 > [win] n=29 t_end=19779 valid=1 raw=ACCESS base=ACCESS p=0.179,0.000,0.000,0.821 state=ACCESS conf=0.817 unc=0 fault=0x0 bad=0/0 t_feat_us=4606 t_inf_us=123 lat_ms=20
+00:05:28.307 > [win] n=30 t_end=20279 valid=1 raw=ACCESS base=ACCESS p=0.196,0.000,0.000,0.804 state=ACCESS conf=0.811 unc=0 fault=0x0 bad=0/0 t_feat_us=4607 t_inf_us=123 lat_ms=20
+00:05:28.809 > [win] n=31 t_end=20779 valid=1 raw=ACCESS base=ACCESS p=0.207,0.000,0.000,0.793 state=ACCESS conf=0.806 unc=0 fault=0x0 bad=0/0 t_feat_us=4605 t_inf_us=123 lat_ms=20
+00:05:29.345 > [win] n=32 t_end=21279 valid=1 raw=ACCESS base=ACCESS p=0.232,0.000,0.000,0.768 state=ACCESS conf=0.788 unc=0 fault=0x0 bad=0/0 t_feat_us=4607 t_inf_us=123 lat_ms=20
+00:05:29.454 > 
+00:05:29.454 > 
+00:05:29.454 > === PackSense 0.5.0-m5 (git 2b022d6) built Dec 12 2026 22:17:50 ===
+00:05:29.454 > [boot] board: RT-Spark HW1.1 | MCU dev_id=0x413 rev_id=0x101f flash=1024 KB
+00:05:29.455 > [boot] reset cause: IWDG PIN (RCC_CSR=0x24000000)
+00:05:29.455 > [boot] clock source: HSE 8 MHz crystal -> PLL
+00:05:29.455 > [boot] RCC: SWS=PLL PLLSRC=HSE M=8 N=336 P=2 Q=7 flash_latency=5 WS
+00:05:29.455 > [boot] clocks (computed, HSE_VALUE=8000000): SYSCLK=168000000 HCLK=168000000 PCLK1=42000000 PCLK2=84000000 Hz
+00:05:29.508 > [boot] HAL init OK: HAL v1.8.5, HAL tick on TIM6 (prio 4), NVIC grouping 4
+00:05:29.508 > [boot] FPU: CPACR CP10/CP11=full access
+00:05:29.508 > [boot] FreeRTOS V11.1.0: tick 1000 Hz, heap 40960 B (heap_4, 40944 B usable), max syscall prio 5
+00:05:29.508 > [boot] CCM RAM: 47848 of 65536 B used (.ccmram)
+00:05:29.508 > [wdg] the last reset was the watchdog; tasks that missed their check-in: Infer
+00:05:29.508 > [boot] starting scheduler
+00:05:29.508 > [selftest] t=0 boot self-test
+00:05:29.508 > [cli] ready, type 'help'
+00:05:29.509 > > [rtos] scheduler started, first task running at tick 0
+00:05:29.667 > [log] event log: 1006 records, next slot 1006, boot 39
+00:05:29.897 > [selftest] LCD        OK
+00:05:30.021 > [selftest] IMU        OK
+00:05:30.269 > [selftest] ALS/PS     OK
+00:05:30.269 > [selftest] AHT        OK
+00:05:30.269 > [selftest] RTC        OK LSE time unset
+00:05:30.269 > [selftest] SPI flash  OK 8192 KB
+00:05:30.269 > [selftest] LED matrix OK
+00:05:30.270 > [selftest] SD card    absent
+00:05:30.270 > [selftest] Codec      OK
+00:05:31.325 > [selftest] Wi-Fi      OK 2.1.0-a7a0 off
+00:05:31.325 > [selftest] Model      OK 688210ce
+00:05:31.325 > [selftest] t=1788 boot: 10 OK, 1 absent, 0 FAIL (mask 0x000) in 1788 ms
+00:05:31.325 > [event] seq=1071 t=1789 rtc-unset boot=39 BOOT mode=BOOT state=- conf=0 a=603979776 b=0
+00:05:33.292 > [wdg] t=3789 IWDG started: timeout 4000 ms, check-in window 2000 ms, 7 tasks
+00:05:33.352 > [mode] t=3789 BOOT -> RUN
+00:05:33.352 > [event] seq=1072 t=3789 rtc-unset boot=39 WDG mode=BOOT state=- conf=0 a=4 b=0
+00:05:33.352 > [event] seq=1073 t=3789 rtc-unset boot=39 MODE mode=RUN state=- conf=0 a=1 b=0
+00:05:33.417 > infer log off
+00:05:33.471 > > fault
+00:05:34.554 > [fault] IMU    ok consecutive=0 failures=0 degraded=0 reinit=0 recovered=0
+00:05:34.554 > [fault] ALS/PS ok consecutive=0 failures=0 degraded=0 reinit=0 recovered=0
+00:05:34.554 > [fault] AHT    ok consecutive=0 failures=0 degraded=0 reinit=0 recovered=0
+00:05:34.554 > [fault] watchdog running: windows ok 0 missed 0
+00:05:34.554 > [fault]   Sensor    last check-in 7 ms ago
+00:05:34.554 > [fault]   Env       last check-in 99 ms ago
+00:05:34.554 > [fault]   Infer     last check-in 6 ms ago
+00:05:34.554 > [fault]   Ui        last check-in 1 ms ago
+00:05:34.555 > [fault]   Log       last check-in 178 ms ago
+00:05:34.555 > [fault]   Capture   last check-in 996 ms ago
+00:05:34.555 > [fault]   Heartbeat last check-in 496 ms ago
+00:05:34.555 > > log 10
+00:05:34.931 > [log] flash OK, 1009 records (capacity 2048), boot 39, written 3, write errors 0, dropped 0
+00:05:34.931 > [log] seq=1064 t=148415 rtc-unset boot=37 FAULT mode=RUN state=- conf=0 a=0 b=2
+00:05:34.931 > [log] seq=1065 t=155915 rtc-unset boot=37 FAULT mode=RUN state=- conf=0 a=4 b=0
+00:05:34.931 > [log] seq=1066 t=185915 rtc-unset boot=37 FAULT mode=RUN state=- conf=0 a=0 b=4
+00:05:34.992 > [log] seq=1067 t=1789 rtc-unset boot=38 BOOT mode=BOOT state=- conf=0 a=67108864 b=0
+00:05:34.992 > [log] seq=1068 t=3789 rtc-unset boot=38 MODE mode=RUN state=- conf=0 a=1 b=0
+00:05:34.992 > [log] seq=1069 t=5792 rtc-unset boot=38 STATE mode=RUN state=ACCESS conf=62 a=0 b=0
+00:05:34.992 > [log] seq=1070 t=5792 rtc-unset boot=38 ACCESS mode=RUN state=ACCESS conf=62 a=0 b=0
+00:05:34.992 > [log] seq=1071 t=1789 rtc-unset boot=39 BOOT mode=BOOT state=- conf=0 a=603979776 b=0
+00:05:34.994 > [log] seq=1072 t=3789 rtc-unset boot=39 WDG mode=BOOT state=- conf=0 a=4 b=0
+00:05:34.994 > [log] seq=1073 t=3789 rtc-unset boot=39 MODE mode=RUN state=- conf=0 a=1 b=0
+00:05:34.994 > > [event] seq=1074 t=5792 rtc-unset boot=39 STATE mode=RUN state=ACCESS conf=78 a=0 b=0
+00:05:35.367 > [event] seq=1075 t=5792 rtc-unset boot=39 ACCESS mode=RUN state=ACCESS conf=78 a=0 b=0
+00:05:35.367 > infer
+00:05:35.367 > [infer] t=5840 active, model present (688210ce), windows 1: valid 1, classified 1, rejected 0 (imu 0, als 0, gap 0), results dropped 0
+00:05:35.367 > [infer] decisions: STILL 0, CARRIED 0, ROUGH 0, ACCESS 1
+00:05:35.367 > [infer] timing over the last 0 windows: features median 0 us p95 0 us max 0 us; MLP median 0 us p95 0 us max 0 us
+00:05:35.367 > [infer] last window 1: valid, why: motion sd 0.010 g, jerk 0.33 m/s2, light 4.1 lux, prox 12, tilt 0.1 deg
+00:05:35.430 > > diag mem
+00:05:35.801 > [diag mem] t=6300 heap_free=40944 heap_min=40928 console_rx_dropped=0
+00:05:35.856 > [diag mem] task            prio state    hwm_words cpu_permille
+00:05:35.856 > [diag mem] CLI                2 run            782            0
+00:05:35.856 > [diag mem] IDLE               0 ready          101          946
+00:05:35.856 > [diag mem] Sensor             5 blocked        369            2
+00:05:35.856 > [diag mem] Ui                 3 blocked        514           24
+00:05:35.856 > [diag mem] Infer              4 blocked        880            3
+00:05:35.856 > [diag mem] Heartbeat          1 blocked        124            0
+00:05:35.856 > [diag mem] Log                1 blocked        866           22
+00:05:35.857 > [diag mem] Env                2 blocked        306            0
+00:05:35.857 > [diag mem] Capture            3 blocked        693            0
+00:05:35.913 > [diag mem] Tmr Svc            2 blocked        206            0
