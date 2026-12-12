@@ -1,10 +1,19 @@
 # Session split (PRD 7.2): no session appears in both lists, so no trial
-# contributes windows to both train and test. Edit to match the recorded
-# sessions (data/manifest.csv); the plan in docs/test_sheets/m3_capture.md
-# holds out session 4 (different bag and carrier) as the test set.
+# contributes windows to both train and test. Sessions = recording rounds
+# (data/rounds_sessions.csv, built by tools/import_rounds.py). The plan in
+# docs/test_sheets/m3_capture.md holds out the 4th round as the test set; it
+# was fixed before any training. S04 differs from the training rounds in load
+# (empty bag; training rounds were light / medium / heavy) and is a dim-room
+# round with operator P1 (who also recorded S01).
 train: [S01, S02, S03]
 test: [S04]
 
-# Trials to drop, as "S<nn>/<trial>" (wrong label, someone bumped the bag, ...).
-# Give the reason in a comment.
-exclude_trials: []
+# Trials to drop, as "S<nn>/<trial>". Reasons come from the operator sheet of
+# 2026-12-12 (data/rounds_map.csv has the board session/trial of each one).
+exclude_trials:
+  - S01/11  # test 10 marked FAILED: board turned off during the test (retest = S01/12)
+  - S02/4   # test 4 FAILED: CARRIED walk recorded under the STILL label (label not changed)
+  - S02/5   # test 5 FAILED: CARRIED walk recorded under the STILL label (label not changed)
+  - S02/6   # test 6 FAILED: STILL label not changed, then power lost after 3.2 s
+  - S02/10  # test 7 FAILED: power bank turned off after 2.5 s (retest = S02/11)
+  - S03/8   # test 8 FAILED: power bank turned off after 3.2 s (retest = S03/9)

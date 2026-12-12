@@ -34,7 +34,7 @@ import baseline  # noqa: E402
 from common import FEATURES, LABELS, OUT, REPORTS  # noqa: E402
 
 HIDDEN = (24, 16)
-ALPHAS = [1e-4, 1e-3, 1e-2, 1e-1, 1.0]
+ALPHAS = [1e-4, 1e-3, 1e-2, 1e-1, 1.0, 3.0, 10.0, 30.0]  # widened 2026-12-12: CV best was at the old edge (1.0)
 DEPTHS = [3, 4, 5, 6, 8]
 SEED = 0
 
