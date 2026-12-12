@@ -761,7 +761,7 @@ def run_plan(name, port, force, out_dir):
     if os.path.exists(out) and not force:
         print("%s already exists. Use --force to overwrite it." % out)
         return False
-    has_seg = any(s[0] == "seg" for s in PLANS[name])
+    has_seg = any(s[0] in ("seg", "pseg") for s in PLANS[name])
 
     print("\n=== %s: capturing to %s" % (name.upper(), out))
     with open(out, "w", encoding="utf-8", newline="\n") as log, \
