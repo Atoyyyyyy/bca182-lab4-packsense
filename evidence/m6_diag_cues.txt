@@ -1,0 +1,25 @@
+# operator cues shown by tools/capture_m2.py (PC time, 2026-12-12)
+23:21:26.143 sent: infer log off
+23:22:11.127 answer: Page 1 Sensors: did the a/g numbers change when you tilted it, and light/ps when you covered it? (y/n) -> y
+23:22:36.346 answer: Page 2 Tasks: heap free/min and a task list with hwm and cpu% numbers? (y/n) -> y
+23:22:50.289 answer: Page 3 Inference: model, window counts, feature/MLP timing and latency lines? (y/n) -> y
+23:23:04.942 answer: Page 4 System: RTC, flash, event log, SD card, Wi-Fi, watchdog and uptime lines? (y/n) -> y
+23:23:39.126 answer: I/O test: did you see the red LED, the blue LED, the matrix red, green and blue, and hear the chirp?
+   (y, or name what was missing) -> y
+23:23:51.113 sent: diag sensors
+23:23:51.635 sent: i2c stats
+23:23:52.003 sent: fault
+23:23:52.453 sent: infer
+23:23:52.884 sent: ui
+23:23:53.261 sent: rtc
+23:23:53.640 sent: flash
+23:23:54.016 sent: sd
+23:23:54.424 sent: codec
+23:23:54.853 sent: ir loop
+23:23:55.357 sent: wifi on
+23:23:56.804 sent: wifi stats
+23:23:57.195 sent: wifi off
+23:23:57.619 sent: log 10
+23:23:58.054 sent: diag mem
+23:23:58.500 sent: version
+23:27:00.166 answer: Video of the DIAG walk recorded? (type: done / skip) -> skip

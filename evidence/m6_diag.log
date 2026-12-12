@@ -1,0 +1,153 @@
+23:21:13.424 > 
+23:21:13.424 > 
+23:21:13.424 > === PackSense 0.5.0-m5 (git 2b022d6) built Dec 12 2026 22:17:50 ===
+23:21:13.425 > [boot] board: RT-Spark HW1.1 | MCU dev_id=0x413 rev_id=0x101f flash=1024 KB
+23:21:13.425 > [boot] reset cause: PIN (RCC_CSR=0x04000000)
+23:21:13.425 > [boot] clock source: HSE 8 MHz crystal -> PLL
+23:21:13.425 > [boot] RCC: SWS=PLL PLLSRC=HSE M=8 N=336 P=2 Q=7 flash_latency=5 WS
+23:21:13.425 > [boot] clocks (computed, HSE_VALUE=8000000): SYSCLK=168000000 HCLK=168000000 PCLK1=42000000 PCLK2=84000000 Hz
+23:21:13.426 > [boot] HAL init OK: HAL v1.8.5, HAL tick on TIM6 (prio 4), NVIC grouping 4
+23:21:13.426 > [boot] FPU: CPACR CP10/CP11=full access
+23:21:13.426 > [boot] FreeRTOS V11.1.0: tick 1000 Hz, heap 40960 B (heap_4, 40944 B usable), max syscall prio 5
+23:21:13.489 > [boot] CCM RAM: 47848 of 65536 B used (.ccmram)
+23:21:13.489 > [boot] starting scheduler
+23:21:13.489 > [selftest] t=0 boot self-test
+23:21:13.489 > [cli] ready, type 'help'
+23:21:13.489 > > [rtos] scheduler started, first task running at tick 0
+23:21:13.610 > [log] event log: 829 records, next slot 829, boot 33
+23:21:13.797 > [selftest] LCD        OK
+23:21:13.976 > [selftest] IMU        OK
+23:21:14.218 > [selftest] ALS/PS     OK
+23:21:14.218 > [selftest] AHT        OK
+23:21:14.218 > [selftest] RTC        OK LSE time unset
+23:21:14.218 > [selftest] SPI flash  OK 8192 KB
+23:21:14.218 > [selftest] LED matrix OK
+23:21:14.218 > [selftest] SD card    absent
+23:21:14.218 > [selftest] Codec      OK
+23:21:15.237 > [selftest] Wi-Fi      OK 2.1.0-a7a0 off
+23:21:15.237 > [selftest] Model      OK 688210ce
+23:21:15.237 > [selftest] t=1788 boot: 10 OK, 1 absent, 0 FAIL (mask 0x000) in 1788 ms
+23:21:15.237 > [event] seq=894 t=1789 rtc-unset boot=33 BOOT mode=BOOT state=- conf=0 a=67108864 b=0
+23:21:17.249 > [wdg] t=3789 IWDG started: timeout 4000 ms, check-in window 2000 ms, 7 tasks
+23:21:17.249 > [mode] t=3789 BOOT -> RUN
+23:21:17.310 > [event] seq=895 t=3789 rtc-unset boot=33 MODE mode=RUN state=- conf=0 a=1 b=0
+23:21:17.310 > infer log off
+23:21:17.373 > > [event] seq=896 t=5791 rtc-unset boot=33 STATE mode=RUN state=ACCESS conf=91 a=0 b=0
+23:21:19.282 > [event] seq=897 t=5791 rtc-unset boot=33 ACCESS mode=RUN state=ACCESS conf=91 a=0 b=0
+23:21:26.174 > infer log off
+23:21:26.234 > > [key] t=16306 UP press edge=16215 settled=16292 edge_to_feedback_ms=91
+23:21:29.947 > [mode] t=16450 RUN -> DIAG
+23:21:29.947 > [key] t=16479 UP release held=158 edge=16408 action=diag_enter edge_to_action_ms=71
+23:21:29.947 > [event] seq=898 t=16450 rtc-unset boot=33 MODE mode=DIAG state=- conf=0 a=4 b=1
+23:21:49.798 > [event] seq=899 t=36283 rtc-unset boot=33 CLIMATE mode=DIAG state=- conf=0 a=1 b=0
+23:22:04.809 > [event] seq=900 t=51283 rtc-unset boot=33 STATE mode=DIAG state=STILL conf=46 a=0 b=0
+23:22:07.296 > [event] seq=901 t=53783 rtc-unset boot=33 STATE mode=DIAG state=ACCESS conf=60 a=0 b=0
+23:22:07.296 > [event] seq=902 t=53783 rtc-unset boot=33 ACCESS mode=DIAG state=ACCESS conf=60 a=0 b=0
+23:22:17.770 > [event] seq=903 t=64283 rtc-unset boot=33 STATE mode=DIAG state=STILL conf=58 a=0 b=0
+23:22:21.245 > [event] seq=904 t=67783 rtc-unset boot=33 STATE mode=DIAG state=ACCESS conf=61 a=0 b=0
+23:22:21.245 > [event] seq=905 t=67783 rtc-unset boot=33 ACCESS mode=DIAG state=ACCESS conf=61 a=0 b=0
+23:22:22.044 > [key] t=68559 RIGHT press edge=68492 settled=68544 edge_to_feedback_ms=67
+23:22:22.223 > [key] t=68769 RIGHT release held=195 edge=68683 action=page_next edge_to_action_ms=86
+23:22:40.491 > [key] t=86998 RIGHT press edge=86909 settled=86981 edge_to_feedback_ms=89
+23:22:40.619 > [key] t=87172 RIGHT release held=163 edge=87101 action=page_next edge_to_action_ms=71
+23:22:52.206 > [key] t=98759 RIGHT press edge=98681 settled=98744 edge_to_feedback_ms=78
+23:22:52.437 > [key] t=98957 RIGHT release held=185 edge=98863 action=page_next edge_to_action_ms=94
+23:23:07.988 > [key] t=114506 RIGHT press edge=114418 settled=114492 edge_to_feedback_ms=88
+23:23:08.112 > [key] t=114663 RIGHT release held=144 edge=114600 action=page_next edge_to_action_ms=63
+23:23:17.777 > [key] t=124303 DOWN press edge=124258 settled=124290 edge_to_feedback_ms=45
+23:23:18.024 > [key] t=124560 DOWN release held=270 edge=124484 action=io_test edge_to_action_ms=76
+23:23:19.518 > [ui] t=126073 I/O test: red LED, blue LED, matrix R/G/B, buzzer chirp (check by eye/ear)
+23:23:30.738 > [key] t=137254 DOWN press edge=137206 settled=137241 edge_to_feedback_ms=48
+23:23:30.923 > [key] t=137428 DOWN release held=187 edge=137378 action=io_test edge_to_action_ms=50
+23:23:32.404 > [ui] t=138941 I/O test: red LED, blue LED, matrix R/G/B, buzzer chirp (check by eye/ear)
+23:23:46.582 > [key] t=153092 UP press edge=153042 settled=153078 edge_to_feedback_ms=50
+23:23:46.761 > [mode] t=153285 DIAG -> RUN
+23:23:46.761 > [key] t=153313 UP release held=207 edge=153230 action=diag_exit edge_to_action_ms=83
+23:23:46.833 > [event] seq=906 t=153285 rtc-unset boot=33 MODE mode=RUN state=- conf=0 a=1 b=4
+23:23:51.122 > diag sensors
+23:23:51.186 > [diag sensors] imu t=157727 st=OK |a|=10.063 m/s2 g=(-1.82, 1.47, -1.47) dps temp=38.03 C reads=15395 errors=0
+23:23:51.186 > [diag sensors] als t=157728 st=OK lux=0.00 ps=3 ir=1 reads=3080 errors=0
+23:23:51.249 > [diag sensors] env t=157808 st=OK temp=31.27 C rh=77.96 % chip=AHT2x (CRC byte valid) reads=155 errors=0
+23:23:51.312 > [i2c] bus=i2c2(PF1/PF0) transfers=33967 nacks=0 timeouts=0 bus_errors=0 recoveries=0
+23:23:51.312 > [i2c] bus=soft(PE0/PE1) transfers=311 nacks=0 timeouts=0 bus_errors=0 recoveries=0
+23:23:51.312 > > i2c stats
+23:23:51.696 > [i2c] bus=i2c2(PF1/PF0) transfers=34059 nacks=0 timeouts=0 bus_errors=0 recoveries=0
+23:23:51.696 > [i2c] bus=soft(PE0/PE1) transfers=313 nacks=0 timeouts=0 bus_errors=0 recoveries=0
+23:23:51.696 > > fault
+23:23:52.078 > [fault] IMU    ok consecutive=0 failures=0 degraded=0 reinit=0 recovered=0
+23:23:52.078 > [fault] ALS/PS ok consecutive=0 failures=0 degraded=0 reinit=0 recovered=0
+23:23:52.078 > [fault] AHT    ok consecutive=0 failures=0 degraded=0 reinit=0 recovered=0
+23:23:52.078 > [fault] watchdog running: windows ok 76 missed 0
+23:23:52.078 > [fault]   Sensor    last check-in 8 ms ago
+23:23:52.078 > [fault]   Env       last check-in 690 ms ago
+23:23:52.080 > [fault]   Infer     last check-in 8 ms ago
+23:23:52.080 > [fault]   Ui        last check-in 39 ms ago
+23:23:52.080 > [fault]   Log       last check-in 259 ms ago
+23:23:52.080 > [fault]   Capture   last check-in 587 ms ago
+23:23:52.080 > [fault]   Heartbeat last check-in 87 ms ago
+23:23:52.140 > > infer
+23:23:52.515 > [infer] t=159037 active, model present (688210ce), windows 307: valid 307, classified 307, rejected 0 (imu 0, als 0, gap 0), results dropped 0
+23:23:52.515 > [infer] decisions: STILL 12, CARRIED 0, ROUGH 0, ACCESS 295
+23:23:52.515 > [infer] timing over the last 128 windows: features median 3611 us p95 4051 us max 4195 us; MLP median 123 us p95 125 us max 125 us
+23:23:52.515 > [infer] last window 307: valid, why: motion sd 0.010 g, jerk 0.16 m/s2, light 0.2 lux, prox 11, tilt 0.5 deg
+23:23:52.576 > > ui
+23:23:52.951 > [ui] mode RUN, alarm off, muted no, climate WARNING, lcd ok; window-close -> feedback over 128 windows: median 19 ms p95 49 ms max 1323 ms
+23:23:52.951 > > rtc
+23:23:53.323 > [rtc] t=159835 2000-01-01 01:19:51.097 source=LSE time_valid=no (not set since power-up)
+23:23:53.323 > > flash
+23:23:53.694 > [flash] t=160224 JEDEC EF 40 17 size=8388608 bytes
+23:23:53.694 > > sd
+23:23:54.095 > [sd] t=160592 card-detect pin PF3 = high (polarity not confirmed yet)
+23:23:54.095 > [sd] t=160595 init NOT_PRESENT in 3 ms hal_error=0x00000004
+23:23:54.095 > [sd] no card answered on SDIO (none inserted, or not seated)
+23:23:54.095 > > codec
+23:23:54.469 > [codec] t=161008 ES8388 at 0x10 on I2C2: ACK
+23:23:54.469 > [codec] reg 00: 06 5C C3 FC C0 00 00 7C 80 00 00 02 00 06 30 20
+23:23:54.469 > [codec] reg 10: C0 C0 38 B0 32 06 00 00 06 22 C0 C0 08 00 1F F7
+23:23:54.469 > [codec] reg 20: FD FF 1F F7 FD FF 00 38 28 28 38 00 00 00 00 00
+23:23:54.534 > [codec] reg 30: 00 00 00 AA AA
+23:23:54.534 > [codec] t=161015 dump OK: 53 registers in 7 ms; DACPOWER(0x04)=0xC0 LOUT1VOL(0x2E)=0x00
+23:23:54.534 > > ir loop
+23:23:54.905 > [ir] t=161446 init OK: carrier 38000 Hz on PB1 (TIM8_CH3N), receiver PF8 level=high (idle)
+23:23:55.035 > [ir] t=161543 loop OK: bursts=20 detected=20 extra_edges=0 idle_edges=0 delay=251 us low=530 us (burst 560 us)
+23:23:55.035 > > wifi on
+23:23:55.394 > [wifi] t=161953 reset RW007 (RST PG15), waiting for INT PG11
+23:23:56.432 > [wifi] t=162970 boot: INT high 666 ms after reset; wake window: no answer (expected)
+23:23:56.432 > [wifi] t=162970 init OK in 50 ms: station mode, sn=[rw007c745bb22fc584aa6e44] fw=[RW007_2.1.0-a7a0]
+23:23:56.432 > [wifi] mac FC:58:4A:A6:E4:4A
+23:23:56.432 > [wifi] stats: transfers=10 retries=0 stage1_err=0 stage2_err=0 int_timeouts=0 int_edges=28 rx=5 unsolicited=0
+23:23:56.494 > > wifi stats
+23:23:56.869 > [wifi] stats: transfers=10 retries=0 stage1_err=0 stage2_err=0 int_timeouts=0 int_edges=28 rx=5 unsolicited=0
+23:23:56.869 > > wifi off
+23:23:57.241 > [wifi] RW007 held in reset (radio off); `wifi on` starts it again
+23:23:57.305 > > log 10
+23:23:57.679 > [log] flash OK, 842 records (capacity 2048), boot 33, written 13, write errors 0, dropped 0
+23:23:57.679 > [log] seq=897 t=5791 rtc-unset boot=33 ACCESS mode=RUN state=ACCESS conf=91 a=0 b=0
+23:23:57.679 > [log] seq=898 t=16450 rtc-unset boot=33 MODE mode=DIAG state=- conf=0 a=4 b=1
+23:23:57.679 > [log] seq=899 t=36283 rtc-unset boot=33 CLIMATE mode=DIAG state=- conf=0 a=1 b=0
+23:23:57.679 > [log] seq=900 t=51283 rtc-unset boot=33 STATE mode=DIAG state=STILL conf=46 a=0 b=0
+23:23:57.741 > [log] seq=901 t=53783 rtc-unset boot=33 STATE mode=DIAG state=ACCESS conf=60 a=0 b=0
+23:23:57.741 > [log] seq=902 t=53783 rtc-unset boot=33 ACCESS mode=DIAG state=ACCESS conf=60 a=0 b=0
+23:23:57.741 > [log] seq=903 t=64283 rtc-unset boot=33 STATE mode=DIAG state=STILL conf=58 a=0 b=0
+23:23:57.742 > [log] seq=904 t=67783 rtc-unset boot=33 STATE mode=DIAG state=ACCESS conf=61 a=0 b=0
+23:23:57.742 > [log] seq=905 t=67783 rtc-unset boot=33 ACCESS mode=DIAG state=ACCESS conf=61 a=0 b=0
+23:23:57.742 > [log] seq=906 t=153285 rtc-unset boot=33 MODE mode=RUN state=- conf=0 a=1 b=4
+23:23:57.742 > > diag mem
+23:23:58.116 > [diag mem] t=164650 heap_free=40944 heap_min=40928 console_rx_dropped=0
+23:23:58.116 > [diag mem] task            prio state    hwm_words cpu_permille
+23:23:58.116 > [diag mem] CLI                2 run            766            0
+23:23:58.116 > [diag mem] IDLE               0 ready          101          922
+23:23:58.116 > [diag mem] Sensor             5 blocked        369            4
+23:23:58.179 > [diag mem] Ui                 3 blocked        401           59
+23:23:58.179 > [diag mem] Env                2 blocked        306            1
+23:23:58.179 > [diag mem] Infer              4 blocked        880           10
+23:23:58.179 > [diag mem] Capture            3 blocked        693            0
+23:23:58.179 > [diag mem] Heartbeat          1 blocked        124            0
+23:23:58.179 > [diag mem] Log                1 blocked        858            0
+23:23:58.179 > [diag mem] Tmr Svc            2 blocked        206            0
+23:23:58.179 > > version
+23:23:58.549 > PackSense 0.5.0-m5 (git 2b022d6) built Dec 12 2026 22:17:48
+23:23:58.549 > > [event] seq=907 t=191784 rtc-unset boot=33 STATE mode=RUN state=STILL conf=65 a=0 b=0
+23:26:50.774 > [event] seq=908 t=337284 rtc-unset boot=33 STATE mode=RUN state=ACCESS conf=66 a=0 b=0
+23:26:50.774 > [event] seq=909 t=337284 rtc-unset boot=33 ACCESS mode=RUN state=ACCESS conf=66 a=0 b=0
+23:26:52.271 > [event] seq=910 t=338784 rtc-unset boot=33 STATE mode=RUN state=STILL conf=66 a=0 b=0
