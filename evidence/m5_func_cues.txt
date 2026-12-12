@@ -1,0 +1,36 @@
+# operator cues shown by tools/capture_m2.py (PC time, 2026-12-12)
+22:38:37.880 sent: infer log on
+22:38:52.601 cue: STILL - do not touch the bag (20 s)
+22:39:12.601 cue: stop
+22:39:20.155 answer: What state did the LCD show at the end? -> still
+22:39:30.350 cue: CARRIED - walk normally with the bag on your back (25 s)
+22:39:55.359 cue: stop
+22:40:01.677 answer: What state did the LCD show while you walked? -> carried
+22:40:09.262 cue: ROUGH - set down hard / toss onto a cushion, 3 times (20 s)
+22:40:29.277 cue: stop
+22:40:38.803 answer: Did you see 'Rough handling detected' and hear a chirp? (y/n, or what you saw) -> y
+22:40:53.991 cue: ACCESS - open, reach in, move items, close (20 s)
+22:41:14.007 cue: stop
+22:41:19.678 answer: What state did the LCD show while your hand was in the bag? -> access
+22:41:58.855 cue: hold LEFT ~1 s to arm GUARD, then leave the bag closed (10 s)
+22:42:08.874 cue: stop
+22:42:14.889 answer: Does the header say GUARD? (y/n) -> y
+22:43:05.332 cue: open the bag, reach in; press any key when the alarm sounds (30 s)
+22:43:35.343 cue: stop
+22:43:44.575 answer: Did the alarm sound, and did one key press stop it? (y/n, or what happened) -> y
+22:44:00.897 cue: hold LEFT ~1 s to disarm (8 s)
+22:44:08.917 cue: stop
+22:44:08.917 sent: fault inject imu
+22:44:09.378 cue: watch the LCD bottom line (8 s)
+22:44:17.395 cue: stop
+22:44:21.838 answer: Does the LCD show 'Sensor fault - IMU'? (y/n) -> y
+22:44:21.838 sent: fault clear imu
+22:44:22.294 cue: watch the LCD bottom line (10 s)
+22:44:32.311 cue: stop
+22:44:40.972 answer: Did the fault line go away? (y/n) -> y
+22:44:40.972 sent: infer log off
+22:44:41.376 sent: infer
+22:44:41.807 sent: ui
+22:44:42.183 sent: fault
+22:44:42.593 sent: log 40
+22:44:43.155 sent: diag mem

@@ -1,0 +1,11 @@
+# operator cues shown by tools/capture_m2.py (PC time, 2026-12-12)
+22:32:27.632 sent: selftest model
+22:32:28.256 sent: selftest model v
+22:32:29.106 sent: infer log on
+22:32:29.528 cue: leave the board still (live windows are being logged) (30 s)
+22:32:59.537 cue: stop
+22:32:59.538 sent: infer log off
+22:32:59.963 sent: infer
+22:33:00.404 sent: ui
+22:33:00.792 sent: diag mem
+22:33:01.224 sent: version
