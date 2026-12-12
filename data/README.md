@@ -64,9 +64,44 @@ manifest; codes are listed here:
 
 | Code | Meaning |
 |---|---|
-| B1, B2 | bags (describe: type, size) — TODO when recorded |
-| L1, L2 | locations (describe: room type, bright/dim) — TODO when recorded |
-| P1, P2 | operators (team members; never written as names) |
+| B1 | the team's backpack, used for all four rounds (only one bag was available) |
+| L1 | indoor room, bright (rounds 1 and 3) |
+| L2 | indoor room, dim (rounds 2 and 4); some ACCESS trials in L1 were also done with the light turned down (`room light dim` in `rounds_map.csv`) |
+| P1, P2, P3 | operators (the three team members; never written as names) |
+| load | dummy weight in the bag: `empty`, `light`, `medium`, `heavy` (books / water bottle, never a laptop) |
+
+## Recorded sessions (2026-12-12)
+
+| Session | Round | Operator | Bag | Load | Location | Trials (kept) | Split |
+|---|---|---|---|---|---|---|---|
+| S01 | 1 | P1 | B1 | medium | L1 bright | 16 (15) | train |
+| S02 | 2 | P2 | B1 | heavy | L2 dim | 18 (14) | train |
+| S03 | 3 | P3 | B1 | light | L1 bright | 15 (14) | train |
+| S04 | 4 | P1 | B1 | empty | L2 dim | 14 (14) | **test** |
+
+The board starts a new session number at every restart, and it lost power
+four times during the recordings (the power bank switched off, or the cable
+came loose during a ROUGH trial). The board's 5 sessions therefore do not line
+up with the 4 rounds. `tools/import_rounds.py` regroups the raw dump
+(`raw/capture_dump_20261212_220605.bin`, as downloaded, 131 403 records, 0 bad
+checksums) by round using [`rounds_map.csv`](rounds_map.csv), one row per
+recorded trial with its board session/trial, new session/trial id, keep or
+exclude, and the reason from the operator sheet. Excluded trials stay in the
+CSVs and are dropped in `ml/split.yaml`:
+
+- 3 trials cut short by a power loss (2.5–3.2 s);
+- 2 CARRIED walks recorded under the STILL label (the label was not changed;
+  the motion data confirms walking), plus the third one that was also cut short;
+- 1 ROUGH trial the operator marked as failed (board turned off during it).
+
+S01 has a 4th CARRIED trial that is not on the operator sheet; its motion is
+the same as the other walks, so it is kept.
+
+**Light sensor:** with the board in the laptop compartment, the AP3216C read
+0 lux in 99.6 % of all samples (maximum 1.75 lux, a few ACCESS trials in S02).
+Opening the bag let almost no light reach the sensor. The light features carry
+next to no information in this data set, so ACCESS is recognised from motion
+and the proximity reading. See the report's improvements section.
 
 ## Volume
 

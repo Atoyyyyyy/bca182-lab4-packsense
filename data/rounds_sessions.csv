@@ -1,0 +1,5 @@
+session_id,date,operator,bag,load,location,notes
+S01,2026-12-12,P1,B1,medium,L1,round 1
+S02,2026-12-12,P2,B1,heavy,L2,round 2
+S03,2026-12-12,P3,B1,light,L1,round 3
+S04,2026-12-12,P1,B1,empty,L2,round 4 (held-out test session)

@@ -1,0 +1,17 @@
+session_id,date,operator,bag,load,location,label,n_trials,seconds,notes,source_key
+S01,2026-12-12,P1,B1,medium,L1,STILL,3,90.0,round 1,capture_dump_20261212_220605.bin:board_sessions=1+2
+S01,2026-12-12,P1,B1,medium,L1,CARRIED,4,120.0,round 1,capture_dump_20261212_220605.bin:board_sessions=1+2
+S01,2026-12-12,P1,B1,medium,L1,ROUGH,5,75.0,round 1; 1 trial(s) excluded in ml/split.yaml,capture_dump_20261212_220605.bin:board_sessions=1+2
+S01,2026-12-12,P1,B1,medium,L1,ACCESS,4,60.0,round 1,capture_dump_20261212_220605.bin:board_sessions=1+2
+S02,2026-12-12,P2,B1,heavy,L2,STILL,6,153.2,round 2; 3 trial(s) excluded in ml/split.yaml,capture_dump_20261212_220605.bin:board_sessions=2+3+4
+S02,2026-12-12,P2,B1,heavy,L2,CARRIED,3,90.0,round 2,capture_dump_20261212_220605.bin:board_sessions=2+3+4
+S02,2026-12-12,P2,B1,heavy,L2,ROUGH,5,62.5,round 2; 1 trial(s) excluded in ml/split.yaml,capture_dump_20261212_220605.bin:board_sessions=2+3+4
+S02,2026-12-12,P2,B1,heavy,L2,ACCESS,4,60.0,round 2,capture_dump_20261212_220605.bin:board_sessions=2+3+4
+S03,2026-12-12,P3,B1,light,L1,STILL,3,90.0,round 3,capture_dump_20261212_220605.bin:board_sessions=4+5
+S03,2026-12-12,P3,B1,light,L1,CARRIED,3,90.0,round 3,capture_dump_20261212_220605.bin:board_sessions=4+5
+S03,2026-12-12,P3,B1,light,L1,ROUGH,5,63.2,round 3; 1 trial(s) excluded in ml/split.yaml,capture_dump_20261212_220605.bin:board_sessions=4+5
+S03,2026-12-12,P3,B1,light,L1,ACCESS,4,60.0,round 3,capture_dump_20261212_220605.bin:board_sessions=4+5
+S04,2026-12-12,P1,B1,empty,L2,STILL,3,90.0,round 4 (held-out test session),capture_dump_20261212_220605.bin:board_sessions=5
+S04,2026-12-12,P1,B1,empty,L2,CARRIED,3,90.0,round 4 (held-out test session),capture_dump_20261212_220605.bin:board_sessions=5
+S04,2026-12-12,P1,B1,empty,L2,ROUGH,4,60.0,round 4 (held-out test session),capture_dump_20261212_220605.bin:board_sessions=5
+S04,2026-12-12,P1,B1,empty,L2,ACCESS,4,60.0,round 4 (held-out test session),capture_dump_20261212_220605.bin:board_sessions=5

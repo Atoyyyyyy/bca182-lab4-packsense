@@ -1,0 +1,64 @@
+board_session,board_trial,session_id,trial_id,label,status,note
+1,1,S01,1,STILL,keep,test 1
+1,2,S01,2,STILL,keep,test 2
+1,3,S01,3,STILL,keep,test 3
+1,4,S01,4,CARRIED,keep,test 4
+1,5,S01,5,CARRIED,keep,test 5
+1,6,S01,6,CARRIED,keep,test 6
+1,7,S01,7,CARRIED,keep,extra 4th CARRIED trial (sheet lists tests 4-6 only); motion matches walking (accel sd 0.13 g like trials 4-6)
+1,8,S01,8,ROUGH,keep,test 7
+1,9,S01,9,ROUGH,keep,test 8
+1,10,S01,10,ROUGH,keep,test 9
+1,11,S01,11,ROUGH,exclude,test 10 FAILED on the operator sheet: board turned off during the test
+2,1,S01,12,ROUGH,keep,test 10 retest (board restarted: board session 2)
+2,2,S01,13,ACCESS,keep,test 11
+2,3,S01,14,ACCESS,keep,test 12
+2,4,S01,15,ACCESS,keep,test 13
+2,5,S01,16,ACCESS,keep,test 14
+2,6,S02,1,STILL,keep,test 1
+2,7,S02,2,STILL,keep,test 2
+2,8,S02,3,STILL,keep,test 3
+2,9,S02,4,STILL,exclude,test 4 FAILED: a CARRIED walk recorded under the STILL label (label not changed); motion is walking
+2,10,S02,5,STILL,exclude,test 5 FAILED: a CARRIED walk recorded under the STILL label (label not changed); motion is walking
+2,11,S02,6,STILL,exclude,test 6 FAILED: STILL label not changed and the board lost power after 3.2 s
+3,1,S02,7,CARRIED,keep,test 4 retest (board session 3)
+3,2,S02,8,CARRIED,keep,test 5 retest
+3,3,S02,9,CARRIED,keep,test 6 retest
+3,4,S02,10,ROUGH,exclude,test 7 FAILED: power bank turned off after 2.5 s
+4,1,S02,11,ROUGH,keep,test 7 retest (board session 4)
+4,2,S02,12,ROUGH,keep,test 8
+4,3,S02,13,ROUGH,keep,test 9
+4,4,S02,14,ROUGH,keep,test 10
+4,5,S02,15,ACCESS,keep,test 11
+4,6,S02,16,ACCESS,keep,test 12
+4,7,S02,17,ACCESS,keep,test 13
+4,8,S02,18,ACCESS,keep,test 14; room light dim
+4,9,S03,1,STILL,keep,test 1
+4,10,S03,2,STILL,keep,test 2
+4,11,S03,3,STILL,keep,test 3
+4,12,S03,4,CARRIED,keep,test 4
+4,13,S03,5,CARRIED,keep,test 5
+4,14,S03,6,CARRIED,keep,test 6
+4,15,S03,7,ROUGH,keep,test 7
+4,16,S03,8,ROUGH,exclude,test 8 FAILED: power bank turned off after 3.2 s
+5,1,S03,9,ROUGH,keep,test 8 retest (board session 5)
+5,2,S03,10,ROUGH,keep,test 9
+5,3,S03,11,ROUGH,keep,test 10
+5,4,S03,12,ACCESS,keep,test 11
+5,5,S03,13,ACCESS,keep,test 12
+5,6,S03,14,ACCESS,keep,test 13; room light dim
+5,7,S03,15,ACCESS,keep,test 14; room light dim
+5,8,S04,1,STILL,keep,test 1
+5,9,S04,2,STILL,keep,test 2
+5,10,S04,3,STILL,keep,test 3
+5,11,S04,4,CARRIED,keep,test 4
+5,12,S04,5,CARRIED,keep,test 5
+5,13,S04,6,CARRIED,keep,test 6
+5,14,S04,7,ROUGH,keep,test 7
+5,15,S04,8,ROUGH,keep,test 8
+5,16,S04,9,ROUGH,keep,test 9
+5,17,S04,10,ROUGH,keep,test 10
+5,18,S04,11,ACCESS,keep,test 11; room light dim
+5,19,S04,12,ACCESS,keep,test 12; room light dim
+5,20,S04,13,ACCESS,keep,test 13
+5,21,S04,14,ACCESS,keep,test 14
