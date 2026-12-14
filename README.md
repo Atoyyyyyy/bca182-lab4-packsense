@@ -116,7 +116,7 @@ and [`docs/test_sheets/m2_io.md`](docs/test_sheets/m2_io.md).
 | | Milestone | Status |
 |---|---|---|
 | M0 | Repo + design docs | done (concept sign-off: TODO) |
-| M1 | PlatformIO board + FreeRTOS bring-up | done: on-board log passes `check_heartbeat.py` ([results](docs/task_table.md#m1-on-board-results)); LED blink by eye: TODO(measure) |
+| M1 | PlatformIO board + FreeRTOS bring-up | done: on-board log passes `check_heartbeat.py` ([results](docs/task_table.md#m1-on-board-results)); LED 1 Hz blink confirmed by eye in `evidence/m2_leds.log` |
 | M2 | Sensor/module drivers + DIAG mode | done: every fitted module verified with evidence logs ([results](docs/task_table.md#m2-on-board-results-i2c-sensors)), Wi-Fi last ([RW007](docs/task_table.md#m2-on-board-results-rw007-wi-fi)); no microSD card ([exceptions](docs/hardware/exceptions.md)) |
 | M3 | Data capture | done: 4 sessions S01–S04 recorded 2026-12-12 (63 trials, 21.9 min; [manifest](data/manifest.csv), [protocol](data/README.md)) |
 | M4 | Features, baseline, model, C export | done: MLP 42→24→16→4, held-out S04 macro-F1 0.957 vs baseline 0.480 ([results](ml/reports/results.md)); exported to `src/model/` |
