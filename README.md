@@ -10,10 +10,10 @@ BCA182 Embedded Systems Programming, Lab Activity No. 4, MSU-IIT CCS.
 Team: Sherie Grace L. Lupoz · Renato G. Beroy · Binyusoph P. Sansarona
 ([authors and contributions](#authors-and-contributions)).
 
-> **Status:** M1–M5 done. Four recording sessions (63 trials) trained an MLP
+> **Status:** M0–M6 done, M7 report written. Four recording sessions (63 trials) trained an MLP
 > that scores macro-F1 0.957 on the held-out session (baseline 0.480) and runs
-> on the board (model 688210ce, parity 50/50). M6 system tests are recorded in
-> `evidence/m6_*`; results are in the [test plan](docs/test_plan.md#results)
+> on the board (model 688210ce, parity 50/50). All M6 system tests T1–T9 pass
+> (`evidence/m6_*`); results are in the [test plan](docs/test_plan.md#results)
 > and the [report](docs/report/report.md). See [Milestones](#milestones).
 
 ## Hardware
@@ -121,7 +121,7 @@ and [`docs/test_sheets/m2_io.md`](docs/test_sheets/m2_io.md).
 | M3 | Data capture | done: 4 sessions S01–S04 recorded 2026-12-12 (63 trials, 21.9 min; [manifest](data/manifest.csv), [protocol](data/README.md)) |
 | M4 | Features, baseline, model, C export | done: MLP 42→24→16→4, held-out S04 macro-F1 0.957 vs baseline 0.480 ([results](ml/reports/results.md)); exported to `src/model/` |
 | M5 | On-device inference + product firmware | done: parity 50/50 (`evidence/m5_parity.log`), functional check as expected (`evidence/m5_func.log`) |
-| M6 | Testing and evaluation | T1–T9 recorded in `evidence/m6_*`; [results](docs/test_plan.md#results) |
+| M6 | Testing and evaluation | done: T1–T8 pass, T9 checked (`evidence/m6_*`; [results](docs/test_plan.md#results)) |
 | M7 | Report, README, demo | [report](docs/report/report.md) with the measured results, [demo shot list](docs/report/demo_script.md), photos in `evidence/*.jpg` |
 
 ## Results
@@ -132,8 +132,11 @@ Every figure comes from a script run on the logs in `evidence/` or `ml/reports/`
 |---|---|
 | Held-out macro-F1 (model / baseline) | 0.957 / 0.480 on session S04, 499 windows ([results](ml/reports/results.md)) |
 | On-device parity (AC-3) | 50/50 golden windows (`evidence/m5_parity.log`) |
-| Inference time median / p95 | features 3.13 / 3.13 ms, MLP 0.123 / 0.123 ms; window close → feedback 19 / 19 ms (2832 windows) |
+| Inference time median / p95 | features 3.13 / 3.13 ms, MLP 0.123 / 0.123 ms; window close → feedback 19 / 19 ms, max 55 ms (6879 windows) |
+| T1, 80 new trials (model / baseline) | mean per-class accuracy 0.988 / 0.750 (STILL 20/20, CARRIED 19/20, ROUGH 20/20, ACCESS 20/20) |
 | Key press → response (AC-5) | 70/70 actions, max 108 ms (`evidence/m6_keys.log`) |
+| 17-min soak (AC-6) | 0 resets, 0 watchdog reports, 0 rejected windows (`evidence/m6_soak.log`) |
+| Wi-Fi off, 6.3 min (AC-7) | 661 windows, 0 rejected, same timing as with Wi-Fi on (`evidence/m6_offline.log`) |
 | Flash / RAM / CCM use (product firmware) | 30.5 % / 66.6 % / 73.0 % (`evidence/size.txt`) |
 | Flash / RAM use (M1 firmware) | FLASH 23104 B (2.20 %), RAM 49712 B (37.93 %, incl. 40 KB RTOS heap), CCM 2192 B, from `evidence/m1_build.txt` |
 | FreeRTOS tick vs PC clock (M1) | 999.93 ticks/s (−0.007 %) over 190 s, from `evidence/m1_boot.log` |

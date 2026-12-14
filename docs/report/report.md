@@ -4,9 +4,8 @@
 "Design and Development of an Edge AI Consumer Product", MSU-IIT CCS.
 Group: Sherie Grace L. Lupoz, Renato G. Beroy, Binyusoph P. Sansarona.
 
-> **Draft (M7).** Sections that depend on the recorded data and the M6 tests
-> say `TODO(measure)`. They are filled in only from scripts run on files in
-> `data/` and `evidence/` (PRD §0.3). Repository:
+> Every number below comes from a script run on the files in `data/`,
+> `ml/reports/` and `evidence/` (PRD §0.3). Repository:
 > <https://github.com/Atoyyyyyy/bca182-lab4-packsense>.
 
 ## 1. Problem and design
@@ -50,14 +49,14 @@ spread, jerk, light, proximity, tilt), the GUARD state and the climate.
 | ID | Criterion | Result |
 |---|---|---|
 | AC-1 | Held-out macro-F1 ≥ 0.85, no class recall < 0.75 | **met**: macro-F1 0.957 on the held-out session S04, lowest recall 0.91 (ROUGH) (`ml/reports/results.md`) |
-| AC-2 | Model beats the threshold baseline on macro-F1 | **met** on S04: 0.957 vs 0.480; T1 on new trials: see §6.2 |
+| AC-2 | Model beats the threshold baseline on macro-F1 | **met**: S04 macro-F1 0.957 vs 0.480; T1 on 80 new trials: mean per-class accuracy 0.988 vs 0.750 |
 | AC-3 | On-device argmax matches the PC model on ≥ 98 % of 50 golden windows | **PASS**, 50/50 golden windows, model 688210ce (`evidence/m5_parity.log`) |
-| AC-4 | Median and p95 inference time from ≥ 50 runs; window close → feedback < 500 ms | **PASS**: features 3.13 ms, MLP 0.123 ms (median = p95); window close → feedback median 19 ms, max 20 ms over 2832 windows (T2) |
+| AC-4 | Median and p95 inference time from ≥ 50 runs; window close → feedback < 500 ms | **PASS**: features 3.13 ms, MLP 0.123 ms (median = p95); window close → feedback median 19 ms, max 55 ms over 6879 windows (T2) |
 | AC-5 | Key press → visible/audible response < 150 ms | **PASS**: 70/70 key actions, max 108 ms (T7, `evidence/m6_keys.log`) |
-| AC-6 | 15-min soak, 0 crashes / hangs / watchdog resets; missed reads counted | TODO(measure): T4 |
-| AC-7 | ≥ 5 min with Wi-Fi off, inference and feedback unchanged | TODO(measure): T5 |
+| AC-6 | 15-min soak, 0 crashes / hangs / watchdog resets; missed reads counted | **PASS**: 17.2 min, 0 resets, 0 watchdog reports, 0 rejected windows, 0 sensor read errors (T4, `evidence/m6_soak.log`) |
+| AC-7 | ≥ 5 min with Wi-Fi off, inference and feedback unchanged | **PASS**: 6.3 min, 661 windows, 0 rejected, same timing as with Wi-Fi on, LCD kept updating (T5, `evidence/m6_offline.log`) |
 | AC-8 | Sensor NACK / SD absent / Wi-Fi loss → fault shown, invalid data rejected, no crash | **PASS**: cases (a)–(e) as expected, the hung task was named after the watchdog reset (T6, `evidence/m6_fault.log`) |
-| AC-9 | Flash < 70 %, RAM < 80 %, no task stack HWM < 64 words | **PASS**: Flash 30.5 %, RAM 66.6 %, CCM 73.0 % (`evidence/size.txt`); lowest HWM: see T3 in §6.2 |
+| AC-9 | Flash < 70 %, RAM < 80 %, no task stack HWM < 64 words | **PASS**: Flash 30.5 %, RAM 66.6 %, CCM 73.0 % (`evidence/size.txt`); lowest task HWM 101 words (IDLE) |
 
 ## 2. Hardware: verified inventory
 
@@ -111,7 +110,7 @@ Eight application tasks, all with static stacks in CCM RAM; the I2C2 bus and
 the SPI2 bus (flash + RW007) are each protected by a mutex; buzzer patterns
 run on a software timer; sampling uses `xTaskDelayUntil`. The task table with
 priorities, stacks, periods and measured high-water marks is in
-`docs/task_table.md` (HWM: TODO(measure) from the M6 soak).
+`docs/task_table.md` (HWM measured in the M6 soak).
 
 ### 3.2 FreeRTOS integration and reliability
 
@@ -230,11 +229,11 @@ are the independent check on new data.
 | Test | Result |
 |---|---|
 | AC-3 parity | **PASS**: the MCU's argmax matches the PC model on 50/50 golden windows (`evidence/m5_parity.log`); `m5_func`: STILL, CARRIED, ROUGH (banner + chirp), ACCESS, GUARD alarm + one-key acknowledge and the IMU fault screen all shown as expected (`evidence/m5_func.log`) |
-| T1 per-class accuracy, 20 new trials per class (model vs baseline) | STILL 20/20 (baseline 20/20), CARRIED 19/20 (baseline 0/20, all shown as ACCESS); ROUGH, ACCESS: TODO(measure). False ROUGH/ACCESS alerts in the 40 STILL/CARRIED trials: model 2, baseline 21 |
-| T2 features / MLP time, window close → feedback (median, p95) | features 3127 / 3128 µs (max 4626), MLP 123 / 123 µs, window close → feedback 19 / 19 ms (max 20 ms), n = 2832 windows from the T1 logs (`tools/latency_stats.py`) |
-| T3 Flash / SRAM / CCM use, lowest task HWM | Flash 30.5 %, SRAM 66.6 %, CCM 73.0 % of the linker regions (`evidence/size.txt`); lowest stack HWM in `m6_fault.log`: IDLE 101 words, Heartbeat 124 words (all ≥ 64) |
-| T4 15-min soak: resets, watchdog, rejected windows, false alerts | TODO(measure) |
-| T5 offline 5 min vs online | TODO(measure) |
+| T1 per-class accuracy, 20 new trials per class (model vs baseline) | **model 0.988 vs baseline 0.750** mean per-class accuracy: STILL 20/20 (baseline 20/20), CARRIED 19/20 (baseline 0/20, all shown as ACCESS; the model's miss was UNCERTAIN), ROUGH 20/20 (20/20), ACCESS 20/20 (20/20). False ROUGH/ACCESS alerts in the 40 STILL/CARRIED trials: model 2, baseline 21. Two trials marked gone wrong by the operator (S06 shaky table, C01 did not walk) were repeated (`_redo.log`). The alert itself (ROUGH banner + chirp, ACCESS event / GUARD alarm) fired in only 10 of 20 ROUGH and 8 of 20 ACCESS trials (improvement 4) |
+| T2 features / MLP time, window close → feedback (median, p95) | features 3127 / 3128 µs (max 4667), MLP 123 / 123 µs (max 125), window close → feedback 19 / 19 ms (max 55 ms), n = 6879 windows from the T1, soak and offline logs (`tools/latency_stats.py`) |
+| T3 Flash / SRAM / CCM use, lowest task HWM | Flash 30.5 %, SRAM 66.6 %, CCM 73.0 % of the linker regions (`evidence/size.txt`); lowest stack HWM over the soak, offline and fault logs: IDLE 101 words, Heartbeat 124, Tmr Svc 206, Env 281 (all ≥ 64) |
+| T4 15-min soak: resets, watchdog, rejected windows, false alerts | **PASS**: 17.2 min, 0 resets, 0 watchdog reports, 1873 windows, 0 rejected, no window numbers missing (longest gap 0.64 s), no sensor fault; window close → feedback median 19 ms, max 55 ms; heap minimum free 40928 B. Alerts at the expected steps: hard set-down (ROUGH), opening (ACCESS), GUARD opening (alarm, stopped by one key press). The toss was shown as ROUGH for 8 s but raised no alert (improvement 4 in the report). 6 false alerts, all during or within 8 s of the GUARD arm / disarm holds (13:22:06–13:23:01); none in the 12.5 min at rest or the 3 min of walking. Operator: no restart, freeze or LCD stall (`evidence/m6_soak.log`) |
+| T5 offline 5 min vs online | **PASS**: 6.3 min with the RW007 held in reset: 661 windows, 0 rejected, none missing; features 3127 µs, MLP 123 µs, window close → feedback 19 ms (max 20), the same medians as the soak with Wi-Fi on; RW007 `rx` unchanged (5) in both runs. One false ACCESS while the bag was picked up. Operator: the LCD kept showing and changing the state the whole time (`evidence/m6_offline.log`). Part B (power bank) not run |
 | T6 controlled failures (a)–(e) | (a) IMU, ALS/PS and AHT faults: LCD `Sensor fault - <name>` (operator: yes ×3), DEGRADED after 3 failed reads, recovered after `fault clear`; windows with the IMU or ALS failing were rejected, not classified (220 of 514). (b) No SD card: `NOT_PRESENT`, nothing else affected. (c) Wi-Fi off and on: 76 windows in 38 s (2.0 / s), all valid. (d) RESET while classifying: back in RUN by itself. (e) `fault hang infer`: `[wdg] check-in missing ... Infer`, IWDG reset, the next boot reported the watchdog and named Infer; back in RUN (operator: yes) |
 | T7 key actions 10/10, response times | **PASS**: acknowledge, arm, disarm, mute, unmute, DIAG in, DIAG out each 10/10; release → action median 64–88 ms, max 108 ms; press → LCD echo median 71 ms, p95 95 ms over 84 presses (`tools/t7_keys.py`) |
 | T8 DIAG walk | **PASS**: all five DIAG pages live (operator: yes for each, I/O test LEDs, matrix R/G/B and chirp seen), every verified module answered its console check (`evidence/m6_diag.log`) |
@@ -267,7 +266,10 @@ Test procedures and scoring rules: `docs/test_plan.md`.
 2. **Exit delay after arming GUARD.** In T7 run 3 the board raised 9 ACCESS
    alarms in GUARD (`evidence/m6_keys.log`, events `ACCESS mode=GUARD`), only
    because the operator was handling it on the desk to do the arm / disarm
-   holds. Fix: ignore ACCESS for about 10 s after GUARD is armed (as house
+   holds. The soak shows the same thing in the bag: all 6 of its false alerts
+   came during or within 8 s of the GUARD arm / disarm holds (reaching into
+   the bag to press a key looks like ACCESS or ROUGH), and none in 15.5 min of
+   rest and walking. Fix: ignore ACCESS for about 10 s after GUARD is armed (as house
    alarms do), and require two ACCESS windows in a row before the alarm
    sounds.
 3. **Re-alarm after an acknowledge.** In GUARD, if the bag stays open after
@@ -276,6 +278,18 @@ Test procedures and scoring rules: `docs/test_plan.md`.
    acknowledge while GUARD was still armed. Fix: after an
    acknowledge, alarm again only once the bag has been seen STILL or CARRIED
    in between.
+4. **Alert on the first confident window, not only on the state change.**
+   The screen showed ROUGH in 20/20 T1 ROUGH trials, but the alert (banner +
+   chirp) fired in only 10 of them, and an ACCESS event was logged in only 8
+   of the 20 ACCESS trials. In the soak the toss was shown as ROUGH for 8 s
+   with no alert. Cause (`src/app/ui.c`, `on_result`): the alert is raised
+   only in the window where the displayed state changes, and only if that
+   window is confident. When the change happens on an uncertain window
+   (confidence 0.33 for the soak toss), the confident windows that follow
+   (up to 0.99) do not change the state again, so no alert fires. In GUARD
+   the same path would miss an alarm. Fix: remember whether the current
+   ROUGH / ACCESS episode has alerted, and alert on its first confident
+   window.
 
 ## 9. Privacy, safety and accessibility
 

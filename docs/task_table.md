@@ -241,19 +241,20 @@ CCM RAM 2192 B (3.34 %).
 
 The full PRD §6.3 task set. Priorities, stacks and periods are from
 `include/app_config.h`. All stacks and TCBs are static, in CCM RAM. HWM:
-`TODO(measure)` until it comes from a `diag mem` dump in an `evidence/` log
-(M5 parity / M6 soak); `tools/analyze_soak.py` prints the lowest value per task.
+the lowest free stack (words) over the `diag mem` dumps in `evidence/m6_soak.log`
+(17.2 min of mixed use), from `tools/analyze_soak.py`. Kernel tasks: IDLE 101,
+Tmr Svc 206.
 
 | Task | Function | Prio | Stack (words) | Period / activation | Communication | Watchdog check-in | HWM (measured) |
 |---|---|---|---|---|---|---|---|
-| `Sensor` | IMU 100 Hz, AP3216C every 5th tick; validates, time-stamps, flags each sample (PRD 6.4); DEGRADED after 3 failed reads, IMU re-init every 5 s; `fault inject` | 5 | 512 | `xTaskDelayUntil` 10 ms while sampling; sleeps on a notification otherwise | → `qSamples` (64 × `sample_t`); I2C2 mutex | every sample (≤ 500 ms idle) | TODO(measure) |
-| `Infer` | 200-sample ring (stored as capture-log records, so quantised like the training data), validity check, 42 features, MLP, baseline, majority-of-3 smoothing; DWT timing | 4 | 1024 | every sample; a window every 50 samples (0.5 s hop) | ← `qSamples`; → `qResults` (4) to `Ui` | every loop (≤ 200 ms) | TODO(measure) |
-| `Ui` | Boot self-test, mode state machine (`app_mode.c`), keys, LCD screens, LED / LED matrix / buzzer, alerts, climate rule, `[win]` log line | 3 | 768 | waits ≤ 50 ms on `qResults`; DIAG redraw 500 ms | ← `qResults`, key queue, mode requests; → `qLog` | every loop | TODO(measure) |
-| `Capture` | CAPTURE mode (M3): trials to the flash log, its own keys / LCD / LED handling | 3 | 768 | 10 ms loop in the mode; request queue (1 s timeout) otherwise | ← `qSamples` (only in CAPTURE), request queue + ack semaphore | every loop (≤ 1 s) | TODO(measure) |
-| `Env` | AHT 1 Hz; ALS/PS and AHT re-init while DEGRADED | 2 | 384 | `xTaskDelayUntil` 1000 ms | soft-I2C (own bus); latest T/RH copied into each sample | twice per period | TODO(measure) |
-| `CLI` | Console commands (DIAG readouts, `mode`, `fault`, `selftest model`, `capture dump`…) | 2 | 1024 | blocks on console RX | console mutex; requests to `Ui` / `Capture` | **not monitored**: service commands may block for minutes (`capture dump`); a CLI that spins at prio 2 starves `Log` and `Heartbeat`, which then miss their check-ins | TODO(measure) |
-| `Log` | Event ring in SPI flash 0x000000–0x00FFFF (2048 × 32 B, seq + checksum), `[event]` console line, `log` command | 1 | 1024 | blocks on `qLog` (1 s timeout) | ← `qLog` (16); SPI2 bus mutex | every loop (≤ 1 s) | TODO(measure) |
-| `Heartbeat` | Watchdog feeder: every 500 ms checks the 2 s check-in window and feeds the IWDG only if all 7 monitored tasks checked in; optional `[hb]` line | 1 | 256 | `xTaskDelayUntil` 500 ms | check-in event group | is the feeder | TODO(measure) |
+| `Sensor` | IMU 100 Hz, AP3216C every 5th tick; validates, time-stamps, flags each sample (PRD 6.4); DEGRADED after 3 failed reads, IMU re-init every 5 s; `fault inject` | 5 | 512 | `xTaskDelayUntil` 10 ms while sampling; sleeps on a notification otherwise | → `qSamples` (64 × `sample_t`); I2C2 mutex | every sample (≤ 500 ms idle) | 369 |
+| `Infer` | 200-sample ring (stored as capture-log records, so quantised like the training data), validity check, 42 features, MLP, baseline, majority-of-3 smoothing; DWT timing | 4 | 1024 | every sample; a window every 50 samples (0.5 s hop) | ← `qSamples`; → `qResults` (4) to `Ui` | every loop (≤ 200 ms) | 880 |
+| `Ui` | Boot self-test, mode state machine (`app_mode.c`), keys, LCD screens, LED / LED matrix / buzzer, alerts, climate rule, `[win]` log line | 3 | 768 | waits ≤ 50 ms on `qResults`; DIAG redraw 500 ms | ← `qResults`, key queue, mode requests; → `qLog` | every loop | 432 |
+| `Capture` | CAPTURE mode (M3): trials to the flash log, its own keys / LCD / LED handling | 3 | 768 | 10 ms loop in the mode; request queue (1 s timeout) otherwise | ← `qSamples` (only in CAPTURE), request queue + ack semaphore | every loop (≤ 1 s) | 693 |
+| `Env` | AHT 1 Hz; ALS/PS and AHT re-init while DEGRADED | 2 | 384 | `xTaskDelayUntil` 1000 ms | soft-I2C (own bus); latest T/RH copied into each sample | twice per period | 281 |
+| `CLI` | Console commands (DIAG readouts, `mode`, `fault`, `selftest model`, `capture dump`…) | 2 | 1024 | blocks on console RX | console mutex; requests to `Ui` / `Capture` | **not monitored**: service commands may block for minutes (`capture dump`); a CLI that spins at prio 2 starves `Log` and `Heartbeat`, which then miss their check-ins | 782 |
+| `Log` | Event ring in SPI flash 0x000000–0x00FFFF (2048 × 32 B, seq + checksum), `[event]` console line, `log` command | 1 | 1024 | blocks on `qLog` (1 s timeout) | ← `qLog` (16); SPI2 bus mutex | every loop (≤ 1 s) | 860 |
+| `Heartbeat` | Watchdog feeder: every 500 ms checks the 2 s check-in window and feeds the IWDG only if all 7 monitored tasks checked in; optional `[hb]` line | 1 | 256 | `xTaskDelayUntil` 500 ms | check-in event group | is the feeder | 124 |
 
 Watchdog: IWDG timeout 4 s (LSI / 64), frozen while a debugger halts the core.
 A missing check-in is printed (`[wdg] check-in missing ...`), saved in RTC

@@ -5,14 +5,14 @@ scored and which file proves it. The step-by-step operator sheet is
 [`test_sheets/m6_tests.md`](test_sheets/m6_tests.md).
 
 **Rule (PRD §0.3):** every number in the *Result* column comes from a script
-run on a log in `evidence/`. Until then it says `TODO(measure)`.
+run on a log in `evidence/`.
 
 ## Under test
 
 | Item | Value |
 |---|---|
 | Firmware | `0.5.0-m5` or later, built from a clean tree (the banner must not say `-dirty`) |
-| Model | the trained MLP exported by `ml/export_c.py` after M3/M4: TODO(measure) version hash from `infer` |
+| Model | the trained MLP exported by `ml/export_c.py` after M3/M4: version 688210ce (trained 2026-12-12), firmware 2b022d6 |
 | Board | RT-Spark HW1.1, as audited in `docs/hardware/inventory.md` |
 | Set-up | board flat against the bag's back panel, LCD facing into the compartment (same as the M3 recordings); USB cable from the ST-LINK port out through the corner of the zipper to the laptop, which logs the console |
 | Gate | M5 parity done first: `evidence/m5_parity.log` with `AC-3 ... PASS` |
@@ -25,15 +25,15 @@ part B shows this).
 
 | Test | Criterion | Run with | Pass condition | Evidence | Analysis | Result |
 |---|---|---|---|---|---|---|
-| T1 Functional per class | AC-1, AC-2 on new trials | `capture_m2.py m6_t1_still` / `_carried` / `_rough` / `_access` (20 trials each, sheet `test_sheets/T1.csv`) | ≥ 20 scored trials per class; observed vs expected table and per-class accuracy reported (targets: mean ≥ 0.85, no class < 0.75; the model beats the baseline) | `evidence/m6_t1_<class>.log`, `_notes.csv`, `_cues.txt` | `tools/t1_results.py evidence/m6_t1_*.log --sheet docs/test_sheets/T1.csv --md` | TODO(measure) |
-| T2 Latency | AC-4 | every RUN log has one `[win]` line per window with `t_feat_us`, `t_inf_us`, `lat_ms` | ≥ 50 timed inferences; median and p95 reported; window close → feedback < 500 ms | the T1 and T4 logs, `evidence/m5_parity.log` | `tools/latency_stats.py evidence/m6_t1_*.log evidence/m6_soak.log --md` | TODO(measure) |
-| T3 Memory | AC-9 | `pio run -t clean`, then `pio run -v > evidence/size.txt`; `diag mem` at ~10 min of the soak | Flash < 70 %, SRAM and CCM RAM < 80 %, every task HWM ≥ 64 words | `evidence/size.txt`, `diag mem` dumps in `m6_soak.log` | `tools/size_report.py evidence/size.txt --md`; HWM: `tools/analyze_soak.py` | TODO(measure) |
-| T4 Soak | AC-6 | `capture_m2.py m6_soak` (16 min of scripted mixed use, Wi-Fi module on) | ≥ 15 min, 0 resets, 0 watchdog reports; missed reads / rejected windows counted; false alerts counted | `evidence/m6_soak.log`, `_notes.csv` | `tools/analyze_soak.py evidence/m6_soak.log --notes evidence/m6_soak_notes.csv` | TODO(measure) |
-| T5 Offline | AC-7 | A: `capture_m2.py m6_offline` (5.5 min, RW007 held in reset). B (optional): ≥ 5 min on a power bank, no laptop, then `capture_m2.py m6_eventlog` (`log 200`) | inference and feedback unchanged: same window rate, no rejected windows, same latency as T4; LCD kept updating (video); B: state changes logged throughout the power-bank boot | `evidence/m6_offline.log`, `_notes.csv`, `evidence/m6_eventlog.log`, video link in `evidence/video_links.md` | `analyze_soak.py` + `latency_stats.py` on T4 and T5, side by side | TODO(measure) |
-| T6 Controlled failure | AC-8 | `capture_m2.py m6_fault` | each case: fault shown on the LCD, invalid windows not classified, no crash, other tasks keep running, recovery after the cause is removed | `evidence/m6_fault.log`, `_cues.txt` (operator answers) | `analyze_soak.py evidence/m6_fault.log` + the case table below | TODO(measure) |
-| T7 Input control | AC-5 | `capture_m2.py m6_keys` | acknowledge, arm, disarm, mute, unmute, DIAG in / out: each 10/10, every response < 150 ms | `evidence/m6_keys.log`, `_notes.csv` | `tools/t7_keys.py evidence/m6_keys.log --md` | TODO(measure) |
-| T8 Diagnostics | PRD §5.1 DIAG, inventory | `capture_m2.py m6_diag` | all 5 DIAG pages live; every verified module answers its console check | `evidence/m6_diag.log`, `_cues.txt`, video link | read the log against `docs/hardware/inventory.md` | TODO(measure) |
-| T9 Privacy / safety / accessibility | PRD §3 risks | review [`test_sheets/T9_checklist.md`](test_sheets/T9_checklist.md) | every item checked on the board and signed | the filled-in checklist | — | TODO (H) |
+| T1 Functional per class | AC-1, AC-2 on new trials | `capture_m2.py m6_t1_still` / `_carried` / `_rough` / `_access` (20 trials each, sheet `test_sheets/T1.csv`) | ≥ 20 scored trials per class; observed vs expected table and per-class accuracy reported (targets: mean ≥ 0.85, no class < 0.75; the model beats the baseline) | `evidence/m6_t1_<class>.log`, `_notes.csv`, `_cues.txt` | `tools/t1_results.py evidence/m6_t1_*.log --sheet docs/test_sheets/T1.csv --md` | PASS (mean 0.988, baseline 0.750) ([Results](#results)) |
+| T2 Latency | AC-4 | every RUN log has one `[win]` line per window with `t_feat_us`, `t_inf_us`, `lat_ms` | ≥ 50 timed inferences; median and p95 reported; window close → feedback < 500 ms | the T1 and T4 logs, `evidence/m5_parity.log` | `tools/latency_stats.py evidence/m6_t1_*.log evidence/m6_soak.log --md` | PASS ([Results](#results)) |
+| T3 Memory | AC-9 | `pio run -t clean`, then `pio run -v > evidence/size.txt`; `diag mem` at ~10 min of the soak | Flash < 70 %, SRAM and CCM RAM < 80 %, every task HWM ≥ 64 words | `evidence/size.txt`, `diag mem` dumps in `m6_soak.log` | `tools/size_report.py evidence/size.txt --md`; HWM: `tools/analyze_soak.py` | PASS ([Results](#results)) |
+| T4 Soak | AC-6 | `capture_m2.py m6_soak` (16 min of scripted mixed use, Wi-Fi module on) | ≥ 15 min, 0 resets, 0 watchdog reports; missed reads / rejected windows counted; false alerts counted | `evidence/m6_soak.log`, `_notes.csv` | `tools/analyze_soak.py evidence/m6_soak.log --notes evidence/m6_soak_notes.csv` | PASS ([Results](#results)) |
+| T5 Offline | AC-7 | A: `capture_m2.py m6_offline` (5.5 min, RW007 held in reset). B (optional): ≥ 5 min on a power bank, no laptop, then `capture_m2.py m6_eventlog` (`log 200`) | inference and feedback unchanged: same window rate, no rejected windows, same latency as T4; LCD kept updating (video); B: state changes logged throughout the power-bank boot | `evidence/m6_offline.log`, `_notes.csv`, `evidence/m6_eventlog.log`, video link in `evidence/video_links.md` | `analyze_soak.py` + `latency_stats.py` on T4 and T5, side by side | PASS (part A) ([Results](#results)) |
+| T6 Controlled failure | AC-8 | `capture_m2.py m6_fault` | each case: fault shown on the LCD, invalid windows not classified, no crash, other tasks keep running, recovery after the cause is removed | `evidence/m6_fault.log`, `_cues.txt` (operator answers) | `analyze_soak.py evidence/m6_fault.log` + the case table below | PASS ([Results](#results)) |
+| T7 Input control | AC-5 | `capture_m2.py m6_keys` | acknowledge, arm, disarm, mute, unmute, DIAG in / out: each 10/10, every response < 150 ms | `evidence/m6_keys.log`, `_notes.csv` | `tools/t7_keys.py evidence/m6_keys.log --md` | PASS ([Results](#results)) |
+| T8 Diagnostics | PRD §5.1 DIAG, inventory | `capture_m2.py m6_diag` | all 5 DIAG pages live; every verified module answers its console check | `evidence/m6_diag.log`, `_cues.txt`, video link | read the log against `docs/hardware/inventory.md` | PASS ([Results](#results)) |
+| T9 Privacy / safety / accessibility | PRD §3 risks | review [`test_sheets/T9_checklist.md`](test_sheets/T9_checklist.md) | every item checked on the board and signed | the filled-in checklist | — | 16 of 17 checked ([Results](#results)) |
 
 Order and time: T3 build (2 min) → T7 (5 min) → T8 (4 min) → T6 (5 min) →
 T1 four runs (about 45 min with set-up) → T4 (17 min) → T5 (6 min, plus the
@@ -150,11 +150,11 @@ Filled in only from the logs named above.
 
 | Test | Result | Source |
 |---|---|---|
-| T1 | TODO(measure) | `t1_results.py` |
-| T2 | features median 3127 µs (p95 3128, max 4626), MLP 123 µs, window close → feedback median 19 ms (p95 19, max 20); n = 2832 windows (T1 STILL + CARRIED logs). AC-4 PASS | `latency_stats.py` |
-| T3 | Flash 30.5 %, RAM 66.6 %, CCM 73.0 % (`size.txt`, build ceb3655 = firmware sources of 2b022d6); lowest HWM in `m6_fault.log`: IDLE 101 words. AC-9 PASS | `size_report.py`, `analyze_soak.py` |
-| T4 | TODO(measure) | `analyze_soak.py` |
-| T5 | TODO(measure) | `analyze_soak.py`, `latency_stats.py` |
+| T1 | **model 0.988 vs baseline 0.750** mean per-class accuracy: STILL 20/20 (baseline 20/20), CARRIED 19/20 (baseline 0/20, all shown as ACCESS; the model's miss was UNCERTAIN), ROUGH 20/20 (20/20), ACCESS 20/20 (20/20). False ROUGH/ACCESS alerts in the 40 STILL/CARRIED trials: model 2, baseline 21. Two trials marked gone wrong by the operator (S06 shaky table, C01 did not walk) were repeated (`_redo.log`). The alert itself (ROUGH banner + chirp, ACCESS event / GUARD alarm) fired in only 10 of 20 ROUGH and 8 of 20 ACCESS trials (improvement 4). AC-1 / AC-2 targets met on new trials (mean ≥ 0.85, no class < 0.75, model beats the baseline) | `t1_results.py` |
+| T2 | features 3127 / 3128 µs (max 4667), MLP 123 / 123 µs (max 125), window close → feedback 19 / 19 ms (max 55 ms), n = 6879 windows from the T1, soak and offline logs (`tools/latency_stats.py`). AC-4 PASS | `latency_stats.py` |
+| T3 | Flash 30.5 %, SRAM 66.6 %, CCM 73.0 % of the linker regions (`evidence/size.txt`); lowest stack HWM over the soak, offline and fault logs: IDLE 101 words, Heartbeat 124, Tmr Svc 206, Env 281 (all ≥ 64). AC-9 PASS | `size_report.py`, `analyze_soak.py` |
+| T4 | **PASS**: 17.2 min, 0 resets, 0 watchdog reports, 1873 windows, 0 rejected, no window numbers missing (longest gap 0.64 s), no sensor fault; window close → feedback median 19 ms, max 55 ms; heap minimum free 40928 B. Alerts at the expected steps: hard set-down (ROUGH), opening (ACCESS), GUARD opening (alarm, stopped by one key press). The toss was shown as ROUGH for 8 s but raised no alert (improvement 4 in the report). 6 false alerts, all during or within 8 s of the GUARD arm / disarm holds (13:22:06–13:23:01); none in the 12.5 min at rest or the 3 min of walking. Operator: no restart, freeze or LCD stall (`evidence/m6_soak.log`). AC-6 PASS | `analyze_soak.py` |
+| T5 | **PASS**: 6.3 min with the RW007 held in reset: 661 windows, 0 rejected, none missing; features 3127 µs, MLP 123 µs, window close → feedback 19 ms (max 20), the same medians as the soak with Wi-Fi on; RW007 `rx` unchanged (5) in both runs. One false ACCESS while the bag was picked up. Operator: the LCD kept showing and changing the state the whole time (`evidence/m6_offline.log`). Part B (power bank) not run. AC-7 PASS | `analyze_soak.py`, `latency_stats.py` |
 | T6 | (a) IMU / ALS / AHT faults shown, DEGRADED after 3 reads, recovered; 220 of 514 windows rejected while the IMU or ALS failed. (b) SD `NOT_PRESENT`. (c) Wi-Fi off/on: 76 windows in 38 s, all valid. (d) RESET → RUN. (e) hung Infer → IWDG reset, Infer named. AC-8 PASS | `m6_fault.log`, cues |
 | T7 | run 3: every action 10/10, max response 108 ms (press → echo median 71 ms, p95 95 ms). AC-5 PASS. Runs 1–2 (22/70, 67/70 done, all < 150 ms) are kept as `m6_keys_run1/2` | `t7_keys.py` |
 | T8 | all 5 pages confirmed by the operator, every verified module answered its console check. PASS | `m6_diag.log`, cues |
@@ -162,9 +162,20 @@ Filled in only from the logs named above.
 
 ## Improvements supported by the test data
 
-PRD §9 asks for at least two. They are written only after the logs exist,
-each with the number that motivates it (for example the most frequent
-confusion in the T1 matrix, or the false-alert count in T4). TODO(measure).
+PRD §9 asks for at least two; each is tied to a number from the logs. Full
+text: report §8.
+
+1. Light sensor dark in the bag: 0 lux in 99.6 % of the recorded samples; the
+   baseline scored 0/20 on T1 CARRIED because of it. Move the sensor to the
+   zipper opening or add a reed switch.
+2. Exit delay after arming GUARD: 9 GUARD alarms while handling the board in
+   T7 run 3, and all 6 soak false alerts within 8 s of an arm / disarm hold.
+3. Re-alarm after an acknowledge: the alarm sounded again 6.2–6.6 s after the
+   acknowledge twice in T7 run 3.
+4. Alert on the first confident window: the alert fired in only 10/20 T1
+   ROUGH and 8/20 ACCESS trials although the state was shown, because it is
+   raised only on the state-change window and only if that window is
+   confident.
 
 ## Known limits of these tests
 
