@@ -151,13 +151,13 @@ Filled in only from the logs named above.
 | Test | Result | Source |
 |---|---|---|
 | T1 | TODO(measure) | `t1_results.py` |
-| T2 | TODO(measure) | `latency_stats.py` |
-| T3 | TODO(measure) | `size_report.py`, `analyze_soak.py` |
+| T2 | features median 3127 µs (p95 3128, max 4626), MLP 123 µs, window close → feedback median 19 ms (p95 19, max 20); n = 2832 windows (T1 STILL + CARRIED logs). AC-4 PASS | `latency_stats.py` |
+| T3 | Flash 30.5 %, RAM 66.6 %, CCM 73.0 % (`size.txt`, build ceb3655 = firmware sources of 2b022d6); lowest HWM in `m6_fault.log`: IDLE 101 words. AC-9 PASS | `size_report.py`, `analyze_soak.py` |
 | T4 | TODO(measure) | `analyze_soak.py` |
 | T5 | TODO(measure) | `analyze_soak.py`, `latency_stats.py` |
-| T6 | TODO(measure) | `m6_fault.log`, cues |
-| T7 | TODO(measure) | `t7_keys.py` |
-| T8 | TODO(measure) | `m6_diag.log`, cues |
+| T6 | (a) IMU / ALS / AHT faults shown, DEGRADED after 3 reads, recovered; 220 of 514 windows rejected while the IMU or ALS failed. (b) SD `NOT_PRESENT`. (c) Wi-Fi off/on: 76 windows in 38 s, all valid. (d) RESET → RUN. (e) hung Infer → IWDG reset, Infer named. AC-8 PASS | `m6_fault.log`, cues |
+| T7 | run 3: every action 10/10, max response 108 ms (press → echo median 71 ms, p95 95 ms). AC-5 PASS. Runs 1–2 (22/70, 67/70 done, all < 150 ms) are kept as `m6_keys_run1/2` | `t7_keys.py` |
+| T8 | all 5 pages confirmed by the operator, every verified module answered its console check. PASS | `m6_diag.log`, cues |
 | T9 | TODO (H) | checklist |
 
 ## Improvements supported by the test data

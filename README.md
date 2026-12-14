@@ -10,15 +10,11 @@ BCA182 Embedded Systems Programming, Lab Activity No. 4, MSU-IIT CCS.
 Team: Sherie Grace L. Lupoz · Renato G. Beroy · Binyusoph P. Sansarona
 ([authors and contributions](#authors-and-contributions)).
 
-> **Status:** M1 done. M2 done: every fitted module verified on the board with
-> evidence logs (microSD: no card in the kit). M3 capture firmware/tools and the M4 ML
-> pipeline + C inference are written and checked (synthetic smoke test only;
-> no real data yet). M5 product firmware (all PRD §6.3 tasks, modes, alerts,
-> event log, watchdog) runs on the board with a placeholder model. M6 test
-> plan, guided test runs and analysis scripts, and the M7 report draft and
-> demo script are written; their results wait for real data. **Next:**
-> record the M3 sessions, then train/export the real model.
-> See [Milestones](#milestones).
+> **Status:** M1–M5 done. Four recording sessions (63 trials) trained an MLP
+> that scores macro-F1 0.957 on the held-out session (baseline 0.480) and runs
+> on the board (model 688210ce, parity 50/50). M6 system tests are recorded in
+> `evidence/m6_*`; results are in the [test plan](docs/test_plan.md#results)
+> and the [report](docs/report/report.md). See [Milestones](#milestones).
 
 ## Hardware
 
@@ -122,20 +118,23 @@ and [`docs/test_sheets/m2_io.md`](docs/test_sheets/m2_io.md).
 | M0 | Repo + design docs | done (concept sign-off: TODO) |
 | M1 | PlatformIO board + FreeRTOS bring-up | done: on-board log passes `check_heartbeat.py` ([results](docs/task_table.md#m1-on-board-results)); LED blink by eye: TODO(measure) |
 | M2 | Sensor/module drivers + DIAG mode | done: every fitted module verified with evidence logs ([results](docs/task_table.md#m2-on-board-results-i2c-sensors)), Wi-Fi last ([RW007](docs/task_table.md#m2-on-board-results-rw007-wi-fi)); no microSD card ([exceptions](docs/hardware/exceptions.md)) |
-| M3 | Data capture | firmware (CAPTURE mode → SPI flash log), `tools/capture.py`, protocol ([data/README.md](data/README.md), [test sheet](docs/test_sheets/m3_capture.md)) done; **recording sessions: TODO (H)** |
-| M4 | Features, baseline, model, C export | `ml/` pipeline, C features + MLP + baseline, `selftest model` done and smoke-tested on synthetic data; **real training: after M3** |
-| M5 | On-device inference + product firmware | firmware done and running (placeholder model); parity + functional check after M4 ([test sheet](docs/test_sheets/m5_product.md)) |
-| M6 | Testing and evaluation | [test plan](docs/test_plan.md) T1–T9, guided capture plans (`capture_m2.py m6_*`), analysis scripts (`t1_results.py`, `t7_keys.py`, `size_report.py`, `analyze_soak.py`, `latency_stats.py`) and the [operator sheet](docs/test_sheets/m6_tests.md) done; **runs: after M5 parity (H)** |
-| M7 | Report, README, demo | [report draft](docs/report/report.md) (results `TODO(measure)`), [demo shot list](docs/report/demo_script.md), troubleshooting table; **video, contributions, review: H** |
+| M3 | Data capture | done: 4 sessions S01–S04 recorded 2026-12-12 (63 trials, 21.9 min; [manifest](data/manifest.csv), [protocol](data/README.md)) |
+| M4 | Features, baseline, model, C export | done: MLP 42→24→16→4, held-out S04 macro-F1 0.957 vs baseline 0.480 ([results](ml/reports/results.md)); exported to `src/model/` |
+| M5 | On-device inference + product firmware | done: parity 50/50 (`evidence/m5_parity.log`), functional check as expected (`evidence/m5_func.log`) |
+| M6 | Testing and evaluation | T1–T9 recorded in `evidence/m6_*`; [results](docs/test_plan.md#results) |
+| M7 | Report, README, demo | [report](docs/report/report.md) with the measured results, [demo shot list](docs/report/demo_script.md), photos in `evidence/*.jpg` |
 
 ## Results
 
-All figures are `TODO(measure)` until they are produced from real logs in `evidence/`.
+Every figure comes from a script run on the logs in `evidence/` or `ml/reports/`.
 
 | Metric | Value |
 |---|---|
-| Held-out macro-F1 (model / baseline) | TODO(measure) |
-| Inference time median / p95 | TODO(measure) |
+| Held-out macro-F1 (model / baseline) | 0.957 / 0.480 on session S04, 499 windows ([results](ml/reports/results.md)) |
+| On-device parity (AC-3) | 50/50 golden windows (`evidence/m5_parity.log`) |
+| Inference time median / p95 | features 3.13 / 3.13 ms, MLP 0.123 / 0.123 ms; window close → feedback 19 / 19 ms (2832 windows) |
+| Key press → response (AC-5) | 70/70 actions, max 108 ms (`evidence/m6_keys.log`) |
+| Flash / RAM / CCM use (product firmware) | 30.5 % / 66.6 % / 73.0 % (`evidence/size.txt`) |
 | Flash / RAM use (M1 firmware) | FLASH 23104 B (2.20 %), RAM 49712 B (37.93 %, incl. 40 KB RTOS heap), CCM 2192 B, from `evidence/m1_build.txt` |
 | FreeRTOS tick vs PC clock (M1) | 999.93 ticks/s (−0.007 %) over 190 s, from `evidence/m1_boot.log` |
 
