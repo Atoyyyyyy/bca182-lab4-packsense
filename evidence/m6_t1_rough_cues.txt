@@ -1,0 +1,49 @@
+# operator cues shown by tools/capture_m2.py (PC time, 2026-12-14)
+12:57:37.288 sent: infer
+12:57:37.680 sent: infer log on
+12:57:49.624 cue: R01: set it down HARD on the floor, lift it, set it down hard again (8 s)
+12:57:57.625 cue: stop
+12:58:23.992 cue: R02: toss it onto the cushion/bed, pick it up, toss again (8 s)
+12:58:32.001 cue: stop
+12:58:54.716 cue: R03: swing it back and forth hard the whole time (8 s)
+12:59:02.718 cue: stop
+12:59:11.100 cue: R04: shake it hard the whole time (8 s)
+12:59:19.118 cue: stop
+12:59:26.572 cue: R05: set it down HARD on the desk, lift it, set it down hard again (8 s)
+12:59:34.586 cue: stop
+12:59:42.861 cue: R06: drop-toss it onto the chair seat, pick it up, again (8 s)
+12:59:50.875 cue: stop
+12:59:59.681 cue: R07: toss it onto the cushion/bed, pick it up, toss again (8 s)
+13:00:07.695 cue: stop
+13:00:14.234 cue: R08: shake it hard the whole time (8 s)
+13:00:22.247 cue: stop
+13:00:29.805 cue: R09: set it down HARD on the floor, lift it, set it down hard again (8 s)
+13:00:37.811 cue: stop
+13:00:43.884 cue: R10: swing it back and forth hard the whole time (8 s)
+13:00:51.902 cue: stop
+13:00:58.156 cue: R11: toss it onto the cushion/bed, pick it up, toss again (8 s)
+13:01:06.167 cue: stop
+13:01:10.617 cue: R12: set it down HARD on the desk, lift it, set it down hard again (8 s)
+13:01:18.623 cue: stop
+13:01:23.649 cue: R13: shake it hard the whole time (8 s)
+13:01:31.656 cue: stop
+13:01:37.446 cue: R14: set it down HARD on the floor, lift it, set it down hard again (8 s)
+13:01:45.461 cue: stop
+13:01:50.451 cue: R15: swing it back and forth hard the whole time (8 s)
+13:01:58.454 cue: stop
+13:02:05.947 cue: R16: drop-toss it onto the chair seat, pick it up, again (8 s)
+13:02:13.947 cue: stop
+13:02:19.659 cue: R17: toss it onto the cushion/bed, pick it up, toss again (8 s)
+13:02:27.662 cue: stop
+13:02:36.231 cue: R18: shake it hard the whole time (8 s)
+13:02:44.241 cue: stop
+13:02:48.591 cue: R19: set it down HARD on the floor, lift it, set it down hard again (8 s)
+13:02:56.595 cue: stop
+13:03:00.402 cue: R20: swing it back and forth hard the whole time (8 s)
+13:03:08.410 cue: stop
+13:03:09.886 sent: infer log off
+13:03:10.314 sent: infer
+13:03:10.746 sent: ui
+13:03:11.124 sent: log 40
+13:03:11.809 sent: diag mem
+13:03:12.258 sent: version

@@ -1,0 +1,49 @@
+# operator cues shown by tools/capture_m2.py (PC time, 2026-12-14)
+13:05:30.077 sent: infer
+13:05:30.489 sent: infer log on
+13:05:36.120 cue: A01: open the compartment, reach in, move items around, close it (12 s)
+13:05:48.126 cue: stop
+13:05:56.452 cue: A02: open the compartment, reach in, move items around, close it (12 s)
+13:06:08.468 cue: stop
+13:06:21.382 cue: A03: open the compartment, reach in, feel around, close it (12 s)
+13:06:33.386 cue: stop
+13:06:39.320 cue: A04: open the compartment SLOWLY, reach in, move items, close it (12 s)
+13:06:51.325 cue: stop
+13:07:00.692 cue: A05: open the compartment, take one item out, put it back, close it (12 s)
+13:07:12.704 cue: stop
+13:07:24.157 cue: A06: open the compartment FAST, reach in, move items, close it (12 s)
+13:07:36.165 cue: stop
+13:07:46.058 cue: A07: open the compartment, reach in, feel around, close it (12 s)
+13:07:58.063 cue: stop
+13:08:09.303 cue: A08: open the compartment halfway, reach in, move items, close it (12 s)
+13:08:21.304 cue: stop
+13:08:37.981 cue: A09: open the compartment, reach in, move items around, close it (12 s)
+13:08:50.000 cue: stop
+13:09:04.586 cue: A10: open the compartment, reach in, feel around, close it (12 s)
+13:09:16.588 cue: stop
+13:09:25.716 cue: A11: open the compartment, take one item out, put it back, close it (12 s)
+13:09:37.719 cue: stop
+13:09:43.101 cue: A12: open the compartment SLOWLY, reach in, move items, close it (12 s)
+13:09:55.120 cue: stop
+13:10:00.278 cue: A13: open the compartment FAST, reach in, move items, close it (12 s)
+13:10:12.285 cue: stop
+13:10:21.389 cue: A14: open the compartment, reach in, move items around, close it (12 s)
+13:10:33.401 cue: stop
+13:10:39.861 cue: A15: open the compartment, reach in, move items around, close it (12 s)
+13:10:51.862 cue: stop
+13:11:02.191 cue: A16: open the compartment halfway, reach in, move items, close it (12 s)
+13:11:14.197 cue: stop
+13:11:24.441 cue: A17: open the compartment, take one item out, put it back, close it (12 s)
+13:11:36.449 cue: stop
+13:11:44.179 cue: A18: open the compartment, reach in, move items around, close it (12 s)
+13:11:56.196 cue: stop
+13:12:00.126 cue: A19: open the compartment, reach in, feel around, close it (12 s)
+13:12:12.137 cue: stop
+13:12:15.919 cue: A20: open the compartment, reach in, move items around, close it (12 s)
+13:12:27.921 cue: stop
+13:12:31.223 sent: infer log off
+13:12:32.081 sent: infer
+13:12:32.492 sent: ui
+13:12:32.869 sent: log 40
+13:12:33.550 sent: diag mem
+13:12:33.995 sent: version
