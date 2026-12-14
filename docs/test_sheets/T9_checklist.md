@@ -15,7 +15,7 @@ Checked by (operator codes): P1–P3 (team) Date: 2026-12-14 Firmware (`version`
 | P3 | Training / test data carry no names | `data/README.md`: operator codes P1, P2, …; bag and location codes; `*_private*` files are git-ignored | `git grep` the team's names in `data/` and `evidence/`: no hits | ☑ |
 | P4 | Nearby Wi-Fi networks are not published | `wifi scan` prints the name **length**, RSSI, channel, security and the vendor prefix (OUI) only, never the network name or full address (`src/app/wifi_cmds.c`) | `evidence/m2_wifi.log` has no network names | ☑ |
 | P5 | Nothing leaves the device over a network | The product never joins a network: the RW007 is held in reset after the boot self-test (`ui.c`), there is no upload code, and `include/secrets.h` is not used by the firmware | `wifi stats` after a soak: `rx` does not grow while the module is off | ☑ |
-| P6 | The raw capture log on the board is erased after download | `tools/capture.py wipe` erases the SPI flash capture area (M3 procedure) | `tools/capture.py status` shows `log: 0 of ... records` after the last download | ☐ open: on 2026-12-14 `capture.py status` still showed `log: 131403 of 258048 records` |
+| P6 | The raw capture log on the board is erased after download | `tools/capture.py wipe` erases the SPI flash capture area (M3 procedure) | `tools/capture.py status` shows `log: 0 of ... records` after the last download | ☑ wiped 2026-12-14 after the dump was saved in `data/raw/`: `capture.py status` → `log: 0 of 258048 records` |
 
 ## Safety
 

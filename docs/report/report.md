@@ -293,8 +293,8 @@ Test procedures and scoring rules: `docs/test_plan.md`.
 
 ## 9. Privacy, safety and accessibility
 
-Summary of `docs/test_sheets/T9_checklist.md`, checked by the team on 2026-12-14
-(16 of 17 items ticked; P6, wiping the raw capture log on the board, is done last):
+Summary of `docs/test_sheets/T9_checklist.md`, all 17 items checked by the team
+on 2026-12-14 (the raw capture log on the board was wiped after the download):
 no audio or images are recorded; the event log holds states, times and the
 bag's T/RH only; data files use operator codes, never names; nearby Wi-Fi
 network names are never logged; nothing is sent over a network. Rough-handling

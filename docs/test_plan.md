@@ -33,7 +33,7 @@ part B shows this).
 | T6 Controlled failure | AC-8 | `capture_m2.py m6_fault` | each case: fault shown on the LCD, invalid windows not classified, no crash, other tasks keep running, recovery after the cause is removed | `evidence/m6_fault.log`, `_cues.txt` (operator answers) | `analyze_soak.py evidence/m6_fault.log` + the case table below | PASS ([Results](#results)) |
 | T7 Input control | AC-5 | `capture_m2.py m6_keys` | acknowledge, arm, disarm, mute, unmute, DIAG in / out: each 10/10, every response < 150 ms | `evidence/m6_keys.log`, `_notes.csv` | `tools/t7_keys.py evidence/m6_keys.log --md` | PASS ([Results](#results)) |
 | T8 Diagnostics | PRD §5.1 DIAG, inventory | `capture_m2.py m6_diag` | all 5 DIAG pages live; every verified module answers its console check | `evidence/m6_diag.log`, `_cues.txt`, video link | read the log against `docs/hardware/inventory.md` | PASS ([Results](#results)) |
-| T9 Privacy / safety / accessibility | PRD §3 risks | review [`test_sheets/T9_checklist.md`](test_sheets/T9_checklist.md) | every item checked on the board and signed | the filled-in checklist | — | 16 of 17 checked ([Results](#results)) |
+| T9 Privacy / safety / accessibility | PRD §3 risks | review [`test_sheets/T9_checklist.md`](test_sheets/T9_checklist.md) | every item checked on the board and signed | the filled-in checklist | — | all 17 checked ([Results](#results)) |
 
 Order and time: T3 build (2 min) → T7 (5 min) → T8 (4 min) → T6 (5 min) →
 T1 four runs (about 45 min with set-up) → T4 (17 min) → T5 (6 min, plus the
@@ -158,7 +158,7 @@ Filled in only from the logs named above.
 | T6 | (a) IMU / ALS / AHT faults shown, DEGRADED after 3 reads, recovered; 220 of 514 windows rejected while the IMU or ALS failed. (b) SD `NOT_PRESENT`. (c) Wi-Fi off/on: 76 windows in 38 s, all valid. (d) RESET → RUN. (e) hung Infer → IWDG reset, Infer named. AC-8 PASS | `m6_fault.log`, cues |
 | T7 | run 3: every action 10/10, max response 108 ms (press → echo median 71 ms, p95 95 ms). AC-5 PASS. Runs 1–2 (22/70, 67/70 done, all < 150 ms) are kept as `m6_keys_run1/2` | `t7_keys.py` |
 | T8 | all 5 pages confirmed by the operator, every verified module answered its console check. PASS | `m6_diag.log`, cues |
-| T9 | 16 of 17 items checked by the team on 2026-12-14; P6 (wipe the raw capture log) open | checklist |
+| T9 | all 17 items checked on 2026-12-14 (P6: capture log wiped, 0 records) | checklist |
 
 ## Improvements supported by the test data
 
