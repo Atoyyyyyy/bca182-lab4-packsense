@@ -1,0 +1,783 @@
+13:30:45.302 > 
+13:30:45.302 > 
+13:30:45.303 > === PackSense 0.5.0-m5 (git 2b022d6) built Dec 12 2026 22:17:50 ===
+13:30:45.303 > [boot] board: RT-Spark HW1.1 | MCU dev_id=0x413 rev_id=0x101f flash=1024 KB
+13:30:45.303 > [boot] reset cause: PIN (RCC_CSR=0x04000000)
+13:30:45.303 > [boot] clock source: HSE 8 MHz crystal -> PLL
+13:30:45.303 > [boot] RCC: SWS=PLL PLLSRC=HSE M=8 N=336 P=2 Q=7 flash_latency=5 WS
+13:30:45.304 > [boot] clocks (computed, HSE_VALUE=8000000): SYSCLK=168000000 HCLK=168000000 PCLK1=42000000 PCLK2=84000000 Hz
+13:30:45.304 > [boot] HAL init OK: HAL v1.8.5, HAL tick on TIM6 (prio 4), NVIC grouping 4
+13:30:45.309 > [boot] FPU: CPACR CP10/CP11=full access
+13:30:45.309 > [boot] FreeRTOS V11.1.0: tick 1000 Hz, heap 40960 B (heap_4, 40944 B usable), max syscall prio 5
+13:30:45.309 > [boot] CCM RAM: 47848 of 65536 B used (.ccmram)
+13:30:45.364 > [boot] starting scheduler
+13:30:45.365 > [selftest] t=0 boot self-test
+13:30:45.365 > [cli] ready, type 'help'
+13:30:45.365 > > [rtos] scheduler started, first task running at tick 0
+13:30:45.488 > [log] event log: 1933 records, next slot 1933, boot 50
+13:30:45.677 > [selftest] LCD        OK
+13:30:45.802 > [selftest] IMU        OK
+13:30:46.055 > [selftest] ALS/PS     OK
+13:30:46.117 > [selftest] AHT        OK
+13:30:46.117 > [selftest] RTC        OK LSE time unset
+13:30:46.119 > [selftest] SPI flash  OK 8192 KB
+13:30:46.119 > [selftest] LED matrix OK
+13:30:46.119 > [selftest] SD card    absent
+13:30:46.119 > [selftest] Codec      OK
+13:30:47.124 > [selftest] Wi-Fi      OK 2.1.0-a7a0 off
+13:30:47.124 > [selftest] Model      OK 688210ce
+13:30:47.124 > [selftest] t=1788 boot: 10 OK, 1 absent, 0 FAIL (mask 0x000) in 1788 ms
+13:30:47.124 > [event] seq=1998 t=1789 rtc-unset boot=50 BOOT mode=BOOT state=- conf=0 a=67108864 b=0
+13:30:49.133 > [wdg] t=3789 IWDG started: timeout 4000 ms, check-in window 2000 ms, 7 tasks
+13:30:49.133 > [mode] t=3789 BOOT -> RUN
+13:30:49.133 > [event] seq=1999 t=3789 rtc-unset boot=50 MODE mode=RUN state=- conf=0 a=1 b=0
+13:30:49.196 > infer log off
+13:30:49.262 > > [event] seq=2000 t=5792 rtc-unset boot=50 STATE mode=RUN state=ACCESS conf=100 a=0 b=0
+13:30:51.152 > [event] seq=2001 t=5792 rtc-unset boot=50 ACCESS mode=RUN state=ACCESS conf=100 a=0 b=0
+13:31:30.064 > wifi off
+13:31:30.064 > [wifi] RW007 held in reset (radio off); `wifi on` starts it again
+13:31:30.064 > > infer log on
+13:31:30.497 > > [win] n=80 t_end=45279 valid=1 raw=ACCESS base=ACCESS p=0.000,0.000,0.000,1.000 state=ACCESS conf=1.000 unc=0 fault=0x0 bad=0/0 t_feat_us=4446 t_inf_us=123 lat_ms=20
+13:31:31.111 > [win] n=81 t_end=45779 valid=1 raw=ACCESS base=ACCESS p=0.000,0.000,0.000,1.000 state=ACCESS conf=1.000 unc=0 fault=0x0 bad=0/0 t_feat_us=4448 t_inf_us=123 lat_ms=20
+13:31:31.613 > [win] n=82 t_end=46279 valid=1 raw=ACCESS base=ACCESS p=0.001,0.001,0.000,0.998 state=ACCESS conf=0.999 unc=0 fault=0x0 bad=0/0 t_feat_us=4452 t_inf_us=123 lat_ms=20
+13:31:32.111 > [win] n=83 t_end=46779 valid=1 raw=ACCESS base=ACCESS p=0.001,0.001,0.000,0.998 state=ACCESS conf=0.999 unc=0 fault=0x0 bad=0/0 t_feat_us=4477 t_inf_us=123 lat_ms=20
+13:31:32.614 > [win] n=84 t_end=47279 valid=1 raw=ACCESS base=ACCESS p=0.001,0.001,0.000,0.998 state=ACCESS conf=0.998 unc=0 fault=0x0 bad=0/0 t_feat_us=4622 t_inf_us=123 lat_ms=20
+13:31:33.171 > [win] n=85 t_end=47779 valid=1 raw=ACCESS base=ACCESS p=0.002,0.000,0.000,0.997 state=ACCESS conf=0.998 unc=0 fault=0x0 bad=0/0 t_feat_us=4613 t_inf_us=123 lat_ms=20
+13:31:33.646 > [win] n=86 t_end=48279 valid=1 raw=ACCESS base=ACCESS p=0.006,0.000,0.000,0.994 state=ACCESS conf=0.997 unc=0 fault=0x0 bad=0/0 t_feat_us=4611 t_inf_us=123 lat_ms=20
+13:31:34.138 > [win] n=87 t_end=48779 valid=1 raw=ACCESS base=ACCESS p=0.007,0.000,0.000,0.993 state=ACCESS conf=0.995 unc=0 fault=0x0 bad=0/0 t_feat_us=4620 t_inf_us=123 lat_ms=20
+13:31:34.630 > [win] n=88 t_end=49279 valid=1 raw=ACCESS base=ACCESS p=0.007,0.000,0.000,0.992 state=ACCESS conf=0.993 unc=0 fault=0x0 bad=0/0 t_feat_us=4621 t_inf_us=123 lat_ms=20
+13:31:35.130 > [win] n=89 t_end=49779 valid=1 raw=ACCESS base=ACCESS p=0.013,0.000,0.000,0.987 state=ACCESS conf=0.991 unc=0 fault=0x0 bad=0/0 t_feat_us=4630 t_inf_us=123 lat_ms=20
+13:31:35.634 > [win] n=90 t_end=50279 valid=1 raw=ACCESS base=ACCESS p=0.002,0.000,0.000,0.998 state=ACCESS conf=0.992 unc=0 fault=0x0 bad=0/0 t_feat_us=4625 t_inf_us=123 lat_ms=20
+13:31:36.137 > [win] n=91 t_end=50779 valid=1 raw=ACCESS base=ACCESS p=0.002,0.000,0.000,0.998 state=ACCESS conf=0.994 unc=0 fault=0x0 bad=0/0 t_feat_us=4625 t_inf_us=123 lat_ms=20
+13:31:36.638 > [win] n=92 t_end=51279 valid=1 raw=ACCESS base=ACCESS p=0.001,0.001,0.000,0.998 state=ACCESS conf=0.998 unc=0 fault=0x0 bad=0/0 t_feat_us=4616 t_inf_us=123 lat_ms=20
+13:31:37.135 > [win] n=93 t_end=51779 valid=1 raw=ACCESS base=ROUGH p=0.002,0.000,0.000,0.998 state=ACCESS conf=0.998 unc=0 fault=0x0 bad=0/0 t_feat_us=4613 t_inf_us=123 lat_ms=20
+13:31:37.634 > [win] n=94 t_end=52279 valid=1 raw=ACCESS base=ROUGH p=0.003,0.000,0.000,0.997 state=ACCESS conf=0.998 unc=0 fault=0x0 bad=0/0 t_feat_us=4616 t_inf_us=123 lat_ms=20
+13:31:38.135 > [win] n=95 t_end=52779 valid=1 raw=ACCESS base=ROUGH p=0.002,0.000,0.000,0.998 state=ACCESS conf=0.998 unc=0 fault=0x0 bad=0/0 t_feat_us=4619 t_inf_us=123 lat_ms=20
+13:31:38.631 > [win] n=96 t_end=53279 valid=1 raw=ACCESS base=ROUGH p=0.001,0.000,0.000,0.999 state=ACCESS conf=0.998 unc=0 fault=0x0 bad=0/0 t_feat_us=4621 t_inf_us=123 lat_ms=20
+13:31:39.133 > [win] n=97 t_end=53779 valid=1 raw=ACCESS base=ROUGH p=0.002,0.000,0.000,0.998 state=ACCESS conf=0.998 unc=0 fault=0x0 bad=0/0 t_feat_us=4621 t_inf_us=123 lat_ms=20
+13:31:39.630 > [win] n=98 t_end=54279 valid=1 raw=ACCESS base=ROUGH p=0.002,0.000,0.000,0.998 state=ACCESS conf=0.998 unc=0 fault=0x0 bad=0/0 t_feat_us=4620 t_inf_us=123 lat_ms=20
+13:31:40.129 > [win] n=99 t_end=54779 valid=1 raw=ACCESS base=ROUGH p=0.003,0.000,0.000,0.997 state=ACCESS conf=0.998 unc=0 fault=0x0 bad=0/0 t_feat_us=4501 t_inf_us=123 lat_ms=20
+13:31:40.627 > [win] n=100 t_end=55279 valid=1 raw=ACCESS base=ROUGH p=0.001,0.000,0.000,0.998 state=ACCESS conf=0.998 unc=0 fault=0x0 bad=0/0 t_feat_us=4134 t_inf_us=123 lat_ms=20
+13:31:41.123 > [win] n=101 t_end=55779 valid=1 raw=ACCESS base=ROUGH p=0.003,0.000,0.000,0.996 state=ACCESS conf=0.997 unc=0 fault=0x0 bad=0/0 t_feat_us=3762 t_inf_us=124 lat_ms=19
+13:31:41.623 > [win] n=102 t_end=56279 valid=1 raw=ACCESS base=ACCESS p=0.001,0.002,0.000,0.997 state=ACCESS conf=0.997 unc=0 fault=0x0 bad=0/0 t_feat_us=3392 t_inf_us=123 lat_ms=19
+13:31:42.125 > [win] n=103 t_end=56779 valid=1 raw=ROUGH base=ACCESS p=0.102,0.067,0.458,0.373 state=ACCESS conf=0.789 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:31:42.636 > [win] n=104 t_end=57279 valid=1 raw=ACCESS base=ACCESS p=0.053,0.121,0.216,0.610 state=ACCESS conf=0.660 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:31:43.136 > [win] n=105 t_end=57779 valid=1 raw=ACCESS base=ACCESS p=0.059,0.133,0.306,0.502 state=ACCESS conf=0.495 unc=1 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:31:43.636 > [win] n=106 t_end=58279 valid=1 raw=ACCESS base=ACCESS p=0.063,0.134,0.398,0.405 state=ACCESS conf=0.506 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:31:44.140 > [win] n=107 t_end=58779 valid=1 raw=ROUGH base=ACCESS p=0.034,0.228,0.531,0.206 state=ACCESS conf=0.371 unc=1 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:31:44.640 > [win] n=108 t_end=59279 valid=1 raw=CARRIED base=ACCESS p=0.009,0.503,0.387,0.102 state=CARRIED conf=0.288 unc=1 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:31:44.640 > [event] seq=2002 t=59283 rtc-unset boot=50 STATE mode=RUN state=CARRIED conf=29 a=0 b=0
+13:31:45.144 > [win] n=109 t_end=59779 valid=1 raw=ACCESS base=ACCESS p=0.240,0.009,0.172,0.579 state=ACCESS conf=0.296 unc=1 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:31:45.144 > [event] seq=2003 t=59782 rtc-unset boot=50 STATE mode=RUN state=ACCESS conf=30 a=0 b=0
+13:31:45.646 > [win] n=110 t_end=60279 valid=1 raw=STILL base=STILL p=0.898,0.000,0.066,0.037 state=STILL conf=0.382 unc=1 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:31:45.646 > [event] seq=2004 t=60282 rtc-unset boot=50 STATE mode=RUN state=STILL conf=38 a=0 b=0
+13:31:46.160 > [win] n=111 t_end=60779 valid=1 raw=STILL base=STILL p=0.891,0.000,0.066,0.043 state=STILL conf=0.676 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:31:46.647 > [win] n=112 t_end=61279 valid=1 raw=STILL base=STILL p=0.897,0.000,0.063,0.040 state=STILL conf=0.895 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:31:47.157 > [win] n=113 t_end=61779 valid=1 raw=STILL base=STILL p=0.956,0.000,0.029,0.014 state=STILL conf=0.915 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:31:47.636 > [win] n=114 t_end=62279 valid=1 raw=STILL base=STILL p=0.968,0.000,0.022,0.010 state=STILL conf=0.941 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:31:48.131 > [win] n=115 t_end=62779 valid=1 raw=STILL base=STILL p=0.971,0.000,0.019,0.009 state=STILL conf=0.965 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:31:48.622 > [win] n=116 t_end=63279 valid=1 raw=STILL base=STILL p=0.984,0.000,0.011,0.005 state=STILL conf=0.974 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:31:49.113 > [win] n=117 t_end=63779 valid=1 raw=STILL base=STILL p=0.988,0.000,0.008,0.003 state=STILL conf=0.981 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:31:49.665 > [win] n=118 t_end=64279 valid=1 raw=STILL base=STILL p=0.985,0.000,0.010,0.005 state=STILL conf=0.986 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:31:50.165 > [win] n=119 t_end=64779 valid=1 raw=STILL base=STILL p=0.985,0.000,0.010,0.004 state=STILL conf=0.986 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:31:50.648 > [win] n=120 t_end=65279 valid=1 raw=STILL base=STILL p=0.982,0.000,0.013,0.005 state=STILL conf=0.984 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:31:51.138 > [win] n=121 t_end=65779 valid=1 raw=STILL base=STILL p=0.973,0.000,0.019,0.008 state=STILL conf=0.980 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:31:51.639 > [win] n=122 t_end=66279 valid=1 raw=STILL base=STILL p=0.962,0.000,0.026,0.012 state=STILL conf=0.972 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:31:52.143 > [win] n=123 t_end=66779 valid=1 raw=STILL base=STILL p=0.955,0.000,0.032,0.013 state=STILL conf=0.963 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:31:52.648 > [win] n=124 t_end=67279 valid=1 raw=STILL base=STILL p=0.961,0.000,0.027,0.013 state=STILL conf=0.959 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:31:53.150 > [win] n=125 t_end=67779 valid=1 raw=STILL base=STILL p=0.953,0.000,0.033,0.014 state=STILL conf=0.956 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:31:53.655 > [win] n=126 t_end=68279 valid=1 raw=STILL base=STILL p=0.960,0.000,0.028,0.012 state=STILL conf=0.958 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:31:54.156 > [win] n=127 t_end=68779 valid=1 raw=STILL base=STILL p=0.966,0.000,0.023,0.011 state=STILL conf=0.960 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:31:54.653 > [win] n=128 t_end=69279 valid=1 raw=STILL base=STILL p=0.953,0.000,0.032,0.015 state=STILL conf=0.960 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:31:55.151 > [win] n=129 t_end=69779 valid=1 raw=STILL base=STILL p=0.947,0.000,0.034,0.019 state=STILL conf=0.956 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:31:55.657 > [win] n=130 t_end=70279 valid=1 raw=STILL base=STILL p=0.971,0.000,0.018,0.010 state=STILL conf=0.957 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:31:56.164 > [win] n=131 t_end=70779 valid=1 raw=STILL base=STILL p=0.972,0.000,0.018,0.010 state=STILL conf=0.964 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:31:56.673 > [win] n=132 t_end=71279 valid=1 raw=STILL base=STILL p=0.966,0.000,0.022,0.012 state=STILL conf=0.970 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:31:57.114 > [win] n=133 t_end=71779 valid=1 raw=STILL base=STILL p=0.952,0.000,0.031,0.017 state=STILL conf=0.963 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:31:57.660 > [win] n=134 t_end=72279 valid=1 raw=STILL base=STILL p=0.937,0.000,0.041,0.022 state=STILL conf=0.952 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:31:58.148 > [win] n=135 t_end=72779 valid=1 raw=STILL base=STILL p=0.956,0.000,0.028,0.016 state=STILL conf=0.948 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:31:58.637 > [win] n=136 t_end=73279 valid=1 raw=STILL base=STILL p=0.961,0.000,0.025,0.014 state=STILL conf=0.951 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:31:59.147 > [win] n=137 t_end=73779 valid=1 raw=STILL base=STILL p=0.962,0.000,0.024,0.014 state=STILL conf=0.960 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:31:59.632 > [win] n=138 t_end=74279 valid=1 raw=STILL base=STILL p=0.968,0.000,0.020,0.011 state=STILL conf=0.964 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:00.128 > [win] n=139 t_end=74779 valid=1 raw=STILL base=STILL p=0.959,0.000,0.026,0.014 state=STILL conf=0.963 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:00.631 > [win] n=140 t_end=75279 valid=1 raw=STILL base=STILL p=0.966,0.000,0.023,0.011 state=STILL conf=0.964 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:32:01.137 > [win] n=141 t_end=75779 valid=1 raw=STILL base=STILL p=0.935,0.000,0.043,0.021 state=STILL conf=0.953 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:32:01.637 > [win] n=142 t_end=76279 valid=1 raw=STILL base=STILL p=0.943,0.000,0.038,0.019 state=STILL conf=0.948 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:02.137 > [win] n=143 t_end=76779 valid=1 raw=STILL base=STILL p=0.968,0.000,0.021,0.011 state=STILL conf=0.949 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:02.635 > [win] n=144 t_end=77279 valid=1 raw=STILL base=STILL p=0.963,0.000,0.025,0.012 state=STILL conf=0.958 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:32:03.136 > [win] n=145 t_end=77779 valid=1 raw=STILL base=STILL p=0.968,0.000,0.021,0.011 state=STILL conf=0.966 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:03.629 > [win] n=146 t_end=78279 valid=1 raw=STILL base=STILL p=0.969,0.000,0.021,0.011 state=STILL conf=0.967 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:04.119 > [win] n=147 t_end=78779 valid=1 raw=STILL base=STILL p=0.972,0.000,0.018,0.009 state=STILL conf=0.970 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:32:04.662 > [win] n=148 t_end=79279 valid=1 raw=STILL base=STILL p=0.979,0.000,0.015,0.007 state=STILL conf=0.973 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:32:05.169 > [win] n=149 t_end=79779 valid=1 raw=STILL base=STILL p=0.975,0.000,0.017,0.008 state=STILL conf=0.975 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:32:05.612 > [win] n=150 t_end=80279 valid=1 raw=STILL base=STILL p=0.965,0.000,0.024,0.011 state=STILL conf=0.973 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:06.115 > [win] n=151 t_end=80779 valid=1 raw=STILL base=STILL p=0.961,0.000,0.028,0.011 state=STILL conf=0.967 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:06.617 > [win] n=152 t_end=81279 valid=1 raw=STILL base=STILL p=0.965,0.000,0.024,0.011 state=STILL conf=0.963 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:32:07.121 > [win] n=153 t_end=81779 valid=1 raw=STILL base=STILL p=0.959,0.000,0.028,0.013 state=STILL conf=0.962 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:32:07.623 > [win] n=154 t_end=82279 valid=1 raw=STILL base=STILL p=0.983,0.000,0.012,0.005 state=STILL conf=0.969 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:08.126 > [win] n=155 t_end=82779 valid=1 raw=STILL base=STILL p=0.986,0.000,0.010,0.004 state=STILL conf=0.976 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:08.624 > [win] n=156 t_end=83279 valid=1 raw=STILL base=STILL p=0.988,0.000,0.009,0.004 state=STILL conf=0.986 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:32:09.124 > [win] n=157 t_end=83779 valid=1 raw=STILL base=STILL p=0.987,0.000,0.009,0.004 state=STILL conf=0.987 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:09.623 > [win] n=158 t_end=84279 valid=1 raw=STILL base=STILL p=0.981,0.000,0.013,0.006 state=STILL conf=0.985 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:32:10.130 > [win] n=159 t_end=84779 valid=1 raw=STILL base=STILL p=0.969,0.000,0.021,0.011 state=STILL conf=0.979 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:10.632 > [win] n=160 t_end=85279 valid=1 raw=STILL base=STILL p=0.956,0.000,0.029,0.014 state=STILL conf=0.969 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:32:11.135 > [win] n=161 t_end=85779 valid=1 raw=STILL base=STILL p=0.937,0.000,0.043,0.021 state=STILL conf=0.954 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:32:11.636 > [win] n=162 t_end=86279 valid=1 raw=STILL base=STILL p=0.937,0.000,0.042,0.021 state=STILL conf=0.943 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:12.137 > [win] n=163 t_end=86779 valid=1 raw=STILL base=STILL p=0.959,0.000,0.027,0.014 state=STILL conf=0.944 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:32:12.641 > [win] n=164 t_end=87279 valid=1 raw=STILL base=STILL p=0.941,0.000,0.039,0.020 state=STILL conf=0.946 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:32:13.144 > [win] n=165 t_end=87779 valid=1 raw=STILL base=STILL p=0.962,0.000,0.026,0.013 state=STILL conf=0.954 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:32:13.644 > [win] n=166 t_end=88279 valid=1 raw=STILL base=STILL p=0.970,0.000,0.020,0.009 state=STILL conf=0.958 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:32:14.154 > [win] n=167 t_end=88779 valid=1 raw=STILL base=STILL p=0.976,0.000,0.017,0.007 state=STILL conf=0.969 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:14.653 > [win] n=168 t_end=89279 valid=1 raw=STILL base=STILL p=0.976,0.000,0.016,0.007 state=STILL conf=0.974 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:32:15.142 > [win] n=169 t_end=89779 valid=1 raw=STILL base=STILL p=0.973,0.000,0.019,0.008 state=STILL conf=0.975 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:15.645 > [win] n=170 t_end=90279 valid=1 raw=STILL base=STILL p=0.969,0.000,0.021,0.010 state=STILL conf=0.973 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:32:16.146 > [win] n=171 t_end=90779 valid=1 raw=STILL base=STILL p=0.975,0.000,0.017,0.008 state=STILL conf=0.972 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:16.644 > [win] n=172 t_end=91279 valid=1 raw=STILL base=STILL p=0.980,0.000,0.014,0.006 state=STILL conf=0.975 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:32:17.155 > [win] n=173 t_end=91779 valid=1 raw=STILL base=STILL p=0.980,0.000,0.014,0.006 state=STILL conf=0.979 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:17.654 > [win] n=174 t_end=92279 valid=1 raw=STILL base=STILL p=0.978,0.000,0.015,0.007 state=STILL conf=0.979 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:18.156 > [win] n=175 t_end=92779 valid=1 raw=STILL base=STILL p=0.967,0.000,0.022,0.011 state=STILL conf=0.975 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:32:18.661 > [win] n=176 t_end=93279 valid=1 raw=STILL base=STILL p=0.955,0.000,0.030,0.015 state=STILL conf=0.966 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=19
+13:32:19.163 > [win] n=177 t_end=93779 valid=1 raw=STILL base=STILL p=0.966,0.000,0.023,0.011 state=STILL conf=0.963 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:32:19.666 > [win] n=178 t_end=94279 valid=1 raw=STILL base=STILL p=0.974,0.000,0.017,0.008 state=STILL conf=0.965 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:20.169 > [win] n=179 t_end=94779 valid=1 raw=STILL base=STILL p=0.977,0.000,0.016,0.007 state=STILL conf=0.972 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:20.673 > [win] n=180 t_end=95279 valid=1 raw=STILL base=STILL p=0.978,0.000,0.015,0.007 state=STILL conf=0.976 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:32:21.113 > [win] n=181 t_end=95779 valid=1 raw=STILL base=STILL p=0.983,0.000,0.011,0.005 state=STILL conf=0.980 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:32:21.613 > [win] n=182 t_end=96279 valid=1 raw=STILL base=STILL p=0.982,0.000,0.013,0.006 state=STILL conf=0.981 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:32:22.116 > [win] n=183 t_end=96779 valid=1 raw=STILL base=STILL p=0.984,0.000,0.011,0.005 state=STILL conf=0.983 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:22.623 > [win] n=184 t_end=97279 valid=1 raw=STILL base=STILL p=0.986,0.000,0.010,0.004 state=STILL conf=0.984 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:32:23.129 > [win] n=185 t_end=97779 valid=1 raw=STILL base=STILL p=0.977,0.000,0.016,0.007 state=STILL conf=0.982 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:32:23.631 > [win] n=186 t_end=98279 valid=1 raw=STILL base=STILL p=0.972,0.000,0.020,0.008 state=STILL conf=0.978 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:24.132 > [win] n=187 t_end=98779 valid=1 raw=STILL base=STILL p=0.965,0.000,0.025,0.010 state=STILL conf=0.971 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:24.637 > [win] n=188 t_end=99279 valid=1 raw=STILL base=STILL p=0.969,0.000,0.022,0.010 state=STILL conf=0.969 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=19
+13:32:25.140 > [win] n=189 t_end=99779 valid=1 raw=STILL base=STILL p=0.971,0.000,0.020,0.009 state=STILL conf=0.968 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:25.645 > [win] n=190 t_end=100279 valid=1 raw=STILL base=STILL p=0.972,0.000,0.019,0.009 state=STILL conf=0.970 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:32:26.152 > [win] n=191 t_end=100779 valid=1 raw=STILL base=STILL p=0.979,0.000,0.014,0.007 state=STILL conf=0.974 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:32:26.657 > [win] n=192 t_end=101279 valid=1 raw=STILL base=STILL p=0.976,0.000,0.017,0.008 state=STILL conf=0.975 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:32:27.149 > [win] n=193 t_end=101779 valid=1 raw=STILL base=STILL p=0.975,0.000,0.017,0.008 state=STILL conf=0.976 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:27.649 > [win] n=194 t_end=102279 valid=1 raw=STILL base=STILL p=0.977,0.000,0.015,0.007 state=STILL conf=0.976 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:32:28.151 > [win] n=195 t_end=102779 valid=1 raw=STILL base=STILL p=0.967,0.000,0.022,0.011 state=STILL conf=0.973 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:28.652 > [win] n=196 t_end=103279 valid=1 raw=STILL base=STILL p=0.953,0.000,0.032,0.015 state=STILL conf=0.966 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:32:29.155 > [win] n=197 t_end=103779 valid=1 raw=STILL base=STILL p=0.947,0.000,0.035,0.018 state=STILL conf=0.956 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:29.658 > [win] n=198 t_end=104279 valid=1 raw=STILL base=STILL p=0.959,0.000,0.026,0.015 state=STILL conf=0.953 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:30.164 > [win] n=199 t_end=104779 valid=1 raw=STILL base=STILL p=0.955,0.000,0.030,0.016 state=STILL conf=0.953 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:32:30.665 > [win] n=200 t_end=105279 valid=1 raw=STILL base=STILL p=0.967,0.000,0.022,0.011 state=STILL conf=0.960 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:32:31.170 > [win] n=201 t_end=105779 valid=1 raw=STILL base=STILL p=0.971,0.000,0.020,0.009 state=STILL conf=0.964 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:32:31.613 > [win] n=202 t_end=106279 valid=1 raw=STILL base=STILL p=0.972,0.000,0.020,0.008 state=STILL conf=0.970 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:32:32.124 > [win] n=203 t_end=106779 valid=1 raw=STILL base=STILL p=0.975,0.000,0.017,0.007 state=STILL conf=0.973 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:32.622 > [win] n=204 t_end=107279 valid=1 raw=STILL base=STILL p=0.968,0.000,0.023,0.009 state=STILL conf=0.972 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=19
+13:32:33.167 > [win] n=205 t_end=107779 valid=1 raw=STILL base=STILL p=0.956,0.000,0.030,0.013 state=STILL conf=0.967 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:33.614 > [win] n=206 t_end=108279 valid=1 raw=STILL base=STILL p=0.966,0.000,0.023,0.010 state=STILL conf=0.964 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:32:34.117 > [win] n=207 t_end=108779 valid=1 raw=STILL base=STILL p=0.979,0.000,0.014,0.007 state=STILL conf=0.967 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:34.618 > [win] n=208 t_end=109279 valid=1 raw=STILL base=STILL p=0.983,0.000,0.012,0.005 state=STILL conf=0.976 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:32:35.125 > [win] n=209 t_end=109779 valid=1 raw=STILL base=STILL p=0.979,0.000,0.015,0.006 state=STILL conf=0.980 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:35.627 > [win] n=210 t_end=110279 valid=1 raw=STILL base=STILL p=0.983,0.000,0.013,0.005 state=STILL conf=0.982 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:32:36.128 > [win] n=211 t_end=110779 valid=1 raw=STILL base=STILL p=0.978,0.000,0.016,0.006 state=STILL conf=0.980 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:36.629 > [win] n=212 t_end=111279 valid=1 raw=STILL base=STILL p=0.970,0.000,0.022,0.008 state=STILL conf=0.977 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:32:37.128 > [win] n=213 t_end=111779 valid=1 raw=STILL base=STILL p=0.970,0.000,0.021,0.009 state=STILL conf=0.973 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:37.631 > [win] n=214 t_end=112279 valid=1 raw=STILL base=STILL p=0.965,0.000,0.024,0.011 state=STILL conf=0.968 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:32:38.132 > [win] n=215 t_end=112779 valid=1 raw=STILL base=STILL p=0.978,0.000,0.016,0.007 state=STILL conf=0.971 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:38.631 > [win] n=216 t_end=113279 valid=1 raw=STILL base=STILL p=0.982,0.000,0.013,0.005 state=STILL conf=0.975 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:32:39.136 > [win] n=217 t_end=113779 valid=1 raw=STILL base=STILL p=0.985,0.000,0.011,0.004 state=STILL conf=0.982 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:32:39.635 > [win] n=218 t_end=114279 valid=1 raw=STILL base=STILL p=0.981,0.000,0.014,0.005 state=STILL conf=0.983 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:40.136 > [win] n=219 t_end=114779 valid=1 raw=STILL base=STILL p=0.972,0.000,0.020,0.008 state=STILL conf=0.980 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:40.639 > [win] n=220 t_end=115279 valid=1 raw=STILL base=STILL p=0.959,0.000,0.029,0.013 state=STILL conf=0.971 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:32:41.139 > [win] n=221 t_end=115779 valid=1 raw=STILL base=STILL p=0.960,0.000,0.028,0.012 state=STILL conf=0.964 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:41.641 > [win] n=222 t_end=116279 valid=1 raw=STILL base=STILL p=0.961,0.000,0.027,0.012 state=STILL conf=0.960 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:32:42.149 > [win] n=223 t_end=116779 valid=1 raw=STILL base=STILL p=0.968,0.000,0.022,0.010 state=STILL conf=0.963 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:42.654 > [win] n=224 t_end=117279 valid=1 raw=STILL base=STILL p=0.977,0.000,0.016,0.007 state=STILL conf=0.969 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:32:43.154 > [win] n=225 t_end=117779 valid=1 raw=STILL base=STILL p=0.967,0.000,0.023,0.010 state=STILL conf=0.971 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:32:43.656 > [win] n=226 t_end=118279 valid=1 raw=STILL base=STILL p=0.965,0.000,0.024,0.011 state=STILL conf=0.970 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:32:44.162 > [win] n=227 t_end=118779 valid=1 raw=STILL base=STILL p=0.965,0.000,0.024,0.012 state=STILL conf=0.966 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:44.668 > [win] n=228 t_end=119279 valid=1 raw=STILL base=STILL p=0.951,0.000,0.033,0.016 state=STILL conf=0.960 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:32:45.173 > [win] n=229 t_end=119779 valid=1 raw=STILL base=STILL p=0.941,0.000,0.041,0.019 state=STILL conf=0.952 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:32:45.674 > [win] n=230 t_end=120279 valid=1 raw=STILL base=STILL p=0.927,0.000,0.049,0.024 state=STILL conf=0.940 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:46.117 > [win] n=231 t_end=120779 valid=1 raw=STILL base=STILL p=0.964,0.000,0.025,0.011 state=STILL conf=0.944 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:46.618 > [win] n=232 t_end=121279 valid=1 raw=STILL base=STILL p=0.975,0.000,0.018,0.007 state=STILL conf=0.955 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:32:47.120 > [win] n=233 t_end=121779 valid=1 raw=STILL base=STILL p=0.979,0.000,0.015,0.006 state=STILL conf=0.973 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:47.620 > [win] n=234 t_end=122279 valid=1 raw=STILL base=STILL p=0.975,0.000,0.018,0.007 state=STILL conf=0.976 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:32:48.120 > [win] n=235 t_end=122779 valid=1 raw=STILL base=STILL p=0.964,0.000,0.024,0.012 state=STILL conf=0.973 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:48.620 > [win] n=236 t_end=123279 valid=1 raw=STILL base=STILL p=0.965,0.000,0.023,0.012 state=STILL conf=0.968 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:32:49.117 > [win] n=237 t_end=123779 valid=1 raw=STILL base=STILL p=0.955,0.000,0.030,0.015 state=STILL conf=0.961 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:49.621 > [win] n=238 t_end=124279 valid=1 raw=STILL base=STILL p=0.956,0.000,0.028,0.016 state=STILL conf=0.958 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:50.123 > [win] n=239 t_end=124779 valid=1 raw=STILL base=STILL p=0.952,0.000,0.030,0.018 state=STILL conf=0.954 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:50.626 > [win] n=240 t_end=125279 valid=1 raw=STILL base=STILL p=0.949,0.000,0.031,0.020 state=STILL conf=0.952 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=19
+13:32:51.127 > [win] n=241 t_end=125779 valid=1 raw=STILL base=STILL p=0.926,0.000,0.047,0.028 state=STILL conf=0.942 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:51.631 > [win] n=242 t_end=126279 valid=1 raw=STILL base=STILL p=0.906,0.000,0.060,0.035 state=STILL conf=0.927 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:52.132 > [win] n=243 t_end=126779 valid=1 raw=STILL base=STILL p=0.890,0.000,0.072,0.038 state=STILL conf=0.907 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:52.635 > [win] n=244 t_end=127279 valid=1 raw=STILL base=STILL p=0.918,0.000,0.054,0.028 state=STILL conf=0.904 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:32:53.137 > [win] n=245 t_end=127779 valid=1 raw=STILL base=STILL p=0.915,0.000,0.057,0.028 state=STILL conf=0.908 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:53.646 > [win] n=246 t_end=128279 valid=1 raw=STILL base=STILL p=0.938,0.000,0.042,0.020 state=STILL conf=0.924 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:54.151 > [win] n=247 t_end=128779 valid=1 raw=STILL base=STILL p=0.949,0.000,0.033,0.018 state=STILL conf=0.934 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:54.654 > [win] n=248 t_end=129279 valid=1 raw=STILL base=STILL p=0.937,0.000,0.041,0.021 state=STILL conf=0.941 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:32:55.160 > [win] n=249 t_end=129779 valid=1 raw=STILL base=STILL p=0.924,0.000,0.049,0.027 state=STILL conf=0.937 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:55.654 > [win] n=250 t_end=130279 valid=1 raw=STILL base=STILL p=0.933,0.000,0.043,0.024 state=STILL conf=0.931 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:32:56.168 > [win] n=251 t_end=130779 valid=1 raw=STILL base=STILL p=0.912,0.000,0.060,0.028 state=STILL conf=0.923 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:32:56.616 > [win] n=252 t_end=131279 valid=1 raw=STILL base=STILL p=0.944,0.000,0.039,0.017 state=STILL conf=0.930 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:32:57.129 > [win] n=253 t_end=131779 valid=1 raw=STILL base=STILL p=0.961,0.000,0.028,0.012 state=STILL conf=0.939 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:32:57.630 > [win] n=254 t_end=132279 valid=1 raw=STILL base=STILL p=0.965,0.000,0.025,0.009 state=STILL conf=0.957 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:58.127 > [win] n=255 t_end=132779 valid=1 raw=STILL base=STILL p=0.974,0.000,0.018,0.008 state=STILL conf=0.967 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:32:58.626 > [win] n=256 t_end=133279 valid=1 raw=STILL base=STILL p=0.972,0.000,0.019,0.009 state=STILL conf=0.971 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:32:59.140 > [win] n=257 t_end=133779 valid=1 raw=STILL base=STILL p=0.953,0.000,0.032,0.015 state=STILL conf=0.966 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:32:59.644 > [win] n=258 t_end=134279 valid=1 raw=STILL base=STILL p=0.954,0.000,0.030,0.016 state=STILL conf=0.960 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:33:00.147 > [win] n=259 t_end=134779 valid=1 raw=STILL base=STILL p=0.960,0.000,0.028,0.013 state=STILL conf=0.956 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:33:00.647 > [win] n=260 t_end=135279 valid=1 raw=STILL base=STILL p=0.961,0.000,0.027,0.012 state=STILL conf=0.958 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:01.158 > [win] n=261 t_end=135779 valid=1 raw=STILL base=STILL p=0.954,0.000,0.032,0.015 state=STILL conf=0.958 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:33:01.655 > [win] n=262 t_end=136279 valid=1 raw=STILL base=STILL p=0.961,0.000,0.027,0.012 state=STILL conf=0.959 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:33:02.159 > [win] n=263 t_end=136779 valid=1 raw=STILL base=STILL p=0.930,0.000,0.045,0.025 state=STILL conf=0.948 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:33:02.662 > [win] n=264 t_end=137279 valid=1 raw=STILL base=STILL p=0.936,0.000,0.041,0.023 state=STILL conf=0.942 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:03.165 > [win] n=265 t_end=137779 valid=1 raw=STILL base=STILL p=0.952,0.000,0.031,0.017 state=STILL conf=0.939 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:33:03.673 > [win] n=266 t_end=138279 valid=1 raw=STILL base=STILL p=0.953,0.000,0.029,0.018 state=STILL conf=0.947 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:33:04.116 > [win] n=267 t_end=138779 valid=1 raw=STILL base=STILL p=0.927,0.000,0.047,0.026 state=STILL conf=0.944 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:33:04.678 > [win] n=268 t_end=139279 valid=1 raw=STILL base=STILL p=0.943,0.000,0.036,0.020 state=STILL conf=0.941 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:05.126 > [win] n=269 t_end=139779 valid=1 raw=STILL base=STILL p=0.941,0.000,0.037,0.021 state=STILL conf=0.937 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:33:05.629 > [win] n=270 t_end=140279 valid=1 raw=STILL base=STILL p=0.942,0.000,0.038,0.021 state=STILL conf=0.942 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:33:06.133 > [win] n=271 t_end=140779 valid=1 raw=STILL base=STILL p=0.934,0.000,0.043,0.023 state=STILL conf=0.939 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:33:06.635 > [win] n=272 t_end=141279 valid=1 raw=STILL base=STILL p=0.941,0.000,0.039,0.019 state=STILL conf=0.939 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:33:07.139 > [win] n=273 t_end=141779 valid=1 raw=STILL base=STILL p=0.960,0.000,0.028,0.012 state=STILL conf=0.945 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:33:07.646 > [win] n=274 t_end=142279 valid=1 raw=STILL base=STILL p=0.964,0.000,0.025,0.011 state=STILL conf=0.955 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:33:08.132 > [win] n=275 t_end=142779 valid=1 raw=STILL base=STILL p=0.975,0.000,0.017,0.007 state=STILL conf=0.966 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:33:08.632 > [win] n=276 t_end=143279 valid=1 raw=STILL base=STILL p=0.983,0.000,0.013,0.005 state=STILL conf=0.974 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:09.135 > [win] n=277 t_end=143779 valid=1 raw=STILL base=STILL p=0.971,0.000,0.020,0.009 state=STILL conf=0.976 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:33:09.638 > [win] n=278 t_end=144279 valid=1 raw=STILL base=STILL p=0.980,0.000,0.014,0.006 state=STILL conf=0.978 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:33:10.140 > [win] n=279 t_end=144779 valid=1 raw=STILL base=STILL p=0.976,0.000,0.016,0.008 state=STILL conf=0.976 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:33:10.646 > [win] n=280 t_end=145279 valid=1 raw=STILL base=STILL p=0.974,0.000,0.018,0.008 state=STILL conf=0.977 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:11.147 > [win] n=281 t_end=145779 valid=1 raw=STILL base=STILL p=0.971,0.000,0.020,0.009 state=STILL conf=0.974 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:33:11.651 > [win] n=282 t_end=146279 valid=1 raw=STILL base=STILL p=0.976,0.000,0.017,0.008 state=STILL conf=0.974 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:33:12.151 > [win] n=283 t_end=146779 valid=1 raw=STILL base=STILL p=0.977,0.000,0.017,0.007 state=STILL conf=0.974 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:33:12.654 > [win] n=284 t_end=147279 valid=1 raw=STILL base=STILL p=0.923,0.000,0.049,0.028 state=STILL conf=0.958 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:13.156 > [win] n=285 t_end=147779 valid=1 raw=STILL base=STILL p=0.865,0.000,0.075,0.060 state=STILL conf=0.922 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:33:13.656 > [win] n=286 t_end=148279 valid=1 raw=STILL base=STILL p=0.787,0.000,0.111,0.103 state=STILL conf=0.858 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:33:14.155 > [win] n=287 t_end=148779 valid=1 raw=STILL base=STILL p=0.844,0.000,0.084,0.072 state=STILL conf=0.832 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:33:14.650 > [win] n=288 t_end=149279 valid=1 raw=STILL base=ACCESS p=0.589,0.001,0.137,0.274 state=STILL conf=0.740 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:15.148 > [win] n=289 t_end=149779 valid=1 raw=ACCESS base=ACCESS p=0.341,0.003,0.123,0.533 state=STILL conf=0.591 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:33:15.647 > [win] n=290 t_end=150279 valid=1 raw=ACCESS base=ACCESS p=0.061,0.054,0.110,0.776 state=ACCESS conf=0.527 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:15.647 > [event] seq=2005 t=150282 rtc-unset boot=50 STATE mode=RUN state=ACCESS conf=53 a=0 b=0
+13:33:15.647 > [event] seq=2006 t=150282 rtc-unset boot=50 ACCESS mode=RUN state=ACCESS conf=53 a=0 b=0
+13:33:16.144 > [win] n=291 t_end=150779 valid=1 raw=ROUGH base=ACCESS p=0.085,0.087,0.518,0.309 state=ACCESS conf=0.539 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:33:16.643 > [win] n=292 t_end=151279 valid=1 raw=ROUGH base=ACCESS p=0.014,0.395,0.465,0.127 state=ROUGH conf=0.364 unc=1 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:16.643 > [event] seq=2007 t=151283 rtc-unset boot=50 STATE mode=RUN state=ROUGH conf=36 a=0 b=0
+13:33:17.141 > [win] n=293 t_end=151779 valid=1 raw=CARRIED base=ACCESS p=0.005,0.662,0.230,0.104 state=ROUGH conf=0.404 unc=1 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:17.638 > [win] n=294 t_end=152279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.942,0.023,0.035 state=CARRIED conf=0.666 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:17.638 > [event] seq=2008 t=152282 rtc-unset boot=50 STATE mode=RUN state=CARRIED conf=67 a=0 b=0
+13:33:18.134 > [win] n=295 t_end=152779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.947,0.022,0.031 state=CARRIED conf=0.850 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:18.638 > [win] n=296 t_end=153279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.946,0.025,0.029 state=CARRIED conf=0.945 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:19.137 > [win] n=297 t_end=153779 valid=1 raw=CARRIED base=ACCESS p=0.001,0.897,0.052,0.050 state=CARRIED conf=0.930 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:19.646 > [win] n=298 t_end=154279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.956,0.016,0.028 state=CARRIED conf=0.933 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:20.158 > [win] n=299 t_end=154779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.976,0.009,0.015 state=CARRIED conf=0.943 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:20.666 > [win] n=300 t_end=155279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.947,0.020,0.033 state=CARRIED conf=0.959 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:21.164 > [win] n=301 t_end=155779 valid=1 raw=CARRIED base=ACCESS p=0.001,0.827,0.072,0.099 state=CARRIED conf=0.917 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:21.674 > [win] n=302 t_end=156279 valid=1 raw=CARRIED base=ACCESS p=0.004,0.695,0.113,0.188 state=CARRIED conf=0.823 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:33:22.164 > [win] n=303 t_end=156779 valid=1 raw=CARRIED base=ACCESS p=0.006,0.619,0.153,0.222 state=CARRIED conf=0.714 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:22.662 > [win] n=304 t_end=157279 valid=1 raw=CARRIED base=ACCESS p=0.004,0.713,0.138,0.146 state=CARRIED conf=0.676 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:23.166 > [win] n=305 t_end=157779 valid=1 raw=CARRIED base=ACCESS p=0.003,0.743,0.121,0.133 state=CARRIED conf=0.692 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:33:23.672 > [win] n=306 t_end=158279 valid=1 raw=CARRIED base=ACCESS p=0.001,0.873,0.054,0.071 state=CARRIED conf=0.777 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:24.175 > [win] n=307 t_end=158779 valid=1 raw=CARRIED base=ACCESS p=0.001,0.848,0.067,0.084 state=CARRIED conf=0.822 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:24.676 > [win] n=308 t_end=159279 valid=1 raw=CARRIED base=ACCESS p=0.001,0.865,0.050,0.084 state=CARRIED conf=0.862 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:25.116 > [win] n=309 t_end=159779 valid=1 raw=CARRIED base=ACCESS p=0.001,0.891,0.028,0.081 state=CARRIED conf=0.868 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:25.657 > [win] n=310 t_end=160279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.949,0.010,0.041 state=CARRIED conf=0.902 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:26.154 > [win] n=311 t_end=160779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.957,0.008,0.035 state=CARRIED conf=0.932 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:26.661 > [win] n=312 t_end=161279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.936,0.011,0.052 state=CARRIED conf=0.947 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:27.161 > [win] n=313 t_end=161779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.930,0.008,0.062 state=CARRIED conf=0.941 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:27.662 > [win] n=314 t_end=162279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.936,0.016,0.048 state=CARRIED conf=0.934 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:33:28.165 > [win] n=315 t_end=162779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.928,0.023,0.049 state=CARRIED conf=0.931 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:28.668 > [win] n=316 t_end=163279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.929,0.024,0.047 state=CARRIED conf=0.931 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:29.170 > [win] n=317 t_end=163779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.953,0.022,0.025 state=CARRIED conf=0.936 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:33:29.676 > [win] n=318 t_end=164279 valid=1 raw=CARRIED base=ACCESS p=0.001,0.904,0.044,0.052 state=CARRIED conf=0.928 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:30.117 > [win] n=319 t_end=164779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.906,0.028,0.065 state=CARRIED conf=0.921 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:30.620 > [win] n=320 t_end=165279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.930,0.015,0.054 state=CARRIED conf=0.913 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:31.121 > [win] n=321 t_end=165779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.949,0.009,0.042 state=CARRIED conf=0.928 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:31.632 > [win] n=322 t_end=166279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.948,0.011,0.042 state=CARRIED conf=0.942 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:32.144 > [win] n=323 t_end=166779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.962,0.010,0.027 state=CARRIED conf=0.953 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:32.639 > [win] n=324 t_end=167279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.940,0.022,0.038 state=CARRIED conf=0.950 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:33:33.133 > [win] n=325 t_end=167779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.928,0.024,0.048 state=CARRIED conf=0.943 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:33:33.648 > [win] n=326 t_end=168279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.947,0.015,0.038 state=CARRIED conf=0.938 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:34.160 > [win] n=327 t_end=168779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.939,0.018,0.043 state=CARRIED conf=0.938 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:34.652 > [win] n=328 t_end=169279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.930,0.018,0.052 state=CARRIED conf=0.939 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:35.167 > [win] n=329 t_end=169779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.908,0.033,0.059 state=CARRIED conf=0.925 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:35.663 > [win] n=330 t_end=170279 valid=1 raw=CARRIED base=ACCESS p=0.001,0.816,0.020,0.163 state=CARRIED conf=0.885 unc=0 fault=0x0 bad=0/0 t_feat_us=3201 t_inf_us=123 lat_ms=19
+13:33:36.165 > [win] n=331 t_end=170779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.907,0.006,0.087 state=CARRIED conf=0.877 unc=0 fault=0x0 bad=0/0 t_feat_us=3202 t_inf_us=123 lat_ms=19
+13:33:36.668 > [win] n=332 t_end=171279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.917,0.005,0.079 state=CARRIED conf=0.880 unc=0 fault=0x0 bad=0/0 t_feat_us=3203 t_inf_us=123 lat_ms=19
+13:33:37.170 > [win] n=333 t_end=171779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.940,0.006,0.054 state=CARRIED conf=0.921 unc=0 fault=0x0 bad=0/0 t_feat_us=3204 t_inf_us=123 lat_ms=19
+13:33:37.680 > [win] n=334 t_end=172279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.966,0.006,0.028 state=CARRIED conf=0.941 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:38.121 > [win] n=335 t_end=172779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.958,0.014,0.027 state=CARRIED conf=0.955 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:38.624 > [win] n=336 t_end=173279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.958,0.017,0.025 state=CARRIED conf=0.961 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:39.127 > [win] n=337 t_end=173779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.937,0.023,0.040 state=CARRIED conf=0.951 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:39.621 > [win] n=338 t_end=174279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.928,0.032,0.040 state=CARRIED conf=0.941 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:33:40.176 > [win] n=339 t_end=174779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.911,0.041,0.047 state=CARRIED conf=0.925 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:33:40.669 > [win] n=340 t_end=175279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.942,0.016,0.042 state=CARRIED conf=0.927 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:41.176 > [win] n=341 t_end=175779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.982,0.008,0.010 state=CARRIED conf=0.945 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:41.668 > [win] n=342 t_end=176279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.978,0.009,0.013 state=CARRIED conf=0.968 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:42.168 > [win] n=343 t_end=176779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.974,0.009,0.016 state=CARRIED conf=0.978 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:42.662 > [win] n=344 t_end=177279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.965,0.017,0.018 state=CARRIED conf=0.973 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:43.173 > [win] n=345 t_end=177779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.966,0.008,0.025 state=CARRIED conf=0.968 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:43.625 > [win] n=346 t_end=178279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.957,0.011,0.032 state=CARRIED conf=0.963 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:33:44.128 > [win] n=347 t_end=178779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.917,0.015,0.068 state=CARRIED conf=0.947 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:44.634 > [win] n=348 t_end=179279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.950,0.011,0.040 state=CARRIED conf=0.941 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:45.138 > [win] n=349 t_end=179779 valid=1 raw=CARRIED base=ACCESS p=0.001,0.885,0.044,0.069 state=CARRIED conf=0.917 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:45.639 > [win] n=350 t_end=180279 valid=1 raw=CARRIED base=ACCESS p=0.001,0.883,0.033,0.083 state=CARRIED conf=0.906 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:46.140 > [win] n=351 t_end=180779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.909,0.022,0.068 state=CARRIED conf=0.893 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:46.644 > [win] n=352 t_end=181279 valid=1 raw=CARRIED base=ACCESS p=0.001,0.817,0.023,0.159 state=CARRIED conf=0.870 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:33:47.146 > [win] n=353 t_end=181779 valid=1 raw=CARRIED base=ACCESS p=0.001,0.801,0.025,0.173 state=CARRIED conf=0.843 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:47.641 > [win] n=354 t_end=182279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.976,0.009,0.015 state=CARRIED conf=0.865 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:48.143 > [win] n=355 t_end=182779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.914,0.055,0.030 state=CARRIED conf=0.897 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:48.646 > [win] n=356 t_end=183279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.959,0.028,0.013 state=CARRIED conf=0.950 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:49.141 > [win] n=357 t_end=183779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.960,0.025,0.014 state=CARRIED conf=0.944 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:49.640 > [win] n=358 t_end=184279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.939,0.027,0.034 state=CARRIED conf=0.953 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:50.138 > [win] n=359 t_end=184779 valid=1 raw=CARRIED base=ACCESS p=0.001,0.901,0.044,0.054 state=CARRIED conf=0.933 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:50.640 > [win] n=360 t_end=185279 valid=1 raw=CARRIED base=ACCESS p=0.001,0.891,0.048,0.060 state=CARRIED conf=0.910 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:51.131 > [win] n=361 t_end=185779 valid=1 raw=CARRIED base=ACCESS p=0.001,0.885,0.038,0.077 state=CARRIED conf=0.892 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:51.621 > [win] n=362 t_end=186279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.918,0.030,0.052 state=CARRIED conf=0.898 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:52.127 > [win] n=363 t_end=186779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.928,0.022,0.050 state=CARRIED conf=0.910 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:52.634 > [win] n=364 t_end=187279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.972,0.008,0.019 state=CARRIED conf=0.940 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:33:53.128 > [win] n=365 t_end=187779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.976,0.009,0.015 state=CARRIED conf=0.959 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:33:53.627 > [win] n=366 t_end=188279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.912,0.024,0.064 state=CARRIED conf=0.953 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:54.138 > [win] n=367 t_end=188779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.919,0.028,0.052 state=CARRIED conf=0.936 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:54.638 > [win] n=368 t_end=189279 valid=1 raw=CARRIED base=ACCESS p=0.001,0.865,0.044,0.090 state=CARRIED conf=0.899 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:55.139 > [win] n=369 t_end=189779 valid=1 raw=CARRIED base=ACCESS p=0.001,0.834,0.050,0.115 state=CARRIED conf=0.873 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:55.644 > [win] n=370 t_end=190279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.912,0.021,0.067 state=CARRIED conf=0.870 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:56.150 > [win] n=371 t_end=190779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.909,0.019,0.072 state=CARRIED conf=0.885 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:56.655 > [win] n=372 t_end=191279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.898,0.022,0.080 state=CARRIED conf=0.906 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:57.162 > [win] n=373 t_end=191779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.958,0.009,0.033 state=CARRIED conf=0.921 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:33:57.663 > [win] n=374 t_end=192279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.958,0.008,0.034 state=CARRIED conf=0.938 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:58.170 > [win] n=375 t_end=192779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.952,0.008,0.039 state=CARRIED conf=0.956 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:58.676 > [win] n=376 t_end=193279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.973,0.007,0.020 state=CARRIED conf=0.961 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:59.178 > [win] n=377 t_end=193779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.960,0.020,0.020 state=CARRIED conf=0.962 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:33:59.667 > [win] n=378 t_end=194279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.977,0.015,0.008 state=CARRIED conf=0.970 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:00.158 > [win] n=379 t_end=194779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.973,0.017,0.010 state=CARRIED conf=0.970 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:00.661 > [win] n=380 t_end=195279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.969,0.020,0.012 state=CARRIED conf=0.973 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:34:01.158 > [win] n=381 t_end=195779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.978,0.013,0.009 state=CARRIED conf=0.973 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:34:01.656 > [win] n=382 t_end=196279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.980,0.008,0.012 state=CARRIED conf=0.975 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:34:02.150 > [win] n=383 t_end=196779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.968,0.009,0.022 state=CARRIED conf=0.975 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:02.650 > [win] n=384 t_end=197279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.979,0.006,0.015 state=CARRIED conf=0.976 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:03.142 > [win] n=385 t_end=197779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.980,0.005,0.015 state=CARRIED conf=0.976 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:03.639 > [win] n=386 t_end=198279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.981,0.005,0.014 state=CARRIED conf=0.980 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:04.142 > [win] n=387 t_end=198779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.953,0.009,0.037 state=CARRIED conf=0.971 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:04.644 > [win] n=388 t_end=199279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.966,0.020,0.014 state=CARRIED conf=0.967 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:05.148 > [win] n=389 t_end=199779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.958,0.026,0.015 state=CARRIED conf=0.959 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:05.634 > [win] n=390 t_end=200279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.947,0.031,0.022 state=CARRIED conf=0.957 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:06.181 > [win] n=391 t_end=200779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.934,0.031,0.035 state=CARRIED conf=0.946 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:06.683 > [win] n=392 t_end=201279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.909,0.030,0.060 state=CARRIED conf=0.930 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:34:07.131 > [win] n=393 t_end=201779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.903,0.022,0.075 state=CARRIED conf=0.915 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:07.636 > [win] n=394 t_end=202279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.933,0.011,0.056 state=CARRIED conf=0.915 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:08.144 > [win] n=395 t_end=202779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.970,0.006,0.024 state=CARRIED conf=0.935 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:08.648 > [win] n=396 t_end=203279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.915,0.010,0.075 state=CARRIED conf=0.939 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:09.150 > [win] n=397 t_end=203779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.971,0.008,0.022 state=CARRIED conf=0.952 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:09.656 > [win] n=398 t_end=204279 valid=1 raw=CARRIED base=ACCESS p=0.001,0.897,0.031,0.072 state=CARRIED conf=0.927 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:10.161 > [win] n=399 t_end=204779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.920,0.037,0.042 state=CARRIED conf=0.929 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:10.666 > [win] n=400 t_end=205279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.934,0.031,0.035 state=CARRIED conf=0.917 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:34:11.170 > [win] n=401 t_end=205779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.909,0.035,0.055 state=CARRIED conf=0.921 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:11.680 > [win] n=402 t_end=206279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.956,0.015,0.029 state=CARRIED conf=0.933 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:12.123 > [win] n=403 t_end=206779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.976,0.010,0.014 state=CARRIED conf=0.947 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:12.621 > [win] n=404 t_end=207279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.954,0.025,0.020 state=CARRIED conf=0.962 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:34:13.126 > [win] n=405 t_end=207779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.982,0.013,0.005 state=CARRIED conf=0.970 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:13.629 > [win] n=406 t_end=208279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.981,0.010,0.009 state=CARRIED conf=0.972 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:14.135 > [win] n=407 t_end=208779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.982,0.005,0.013 state=CARRIED conf=0.982 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:14.638 > [win] n=408 t_end=209279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.988,0.003,0.009 state=CARRIED conf=0.984 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:15.144 > [win] n=409 t_end=209779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.986,0.004,0.011 state=CARRIED conf=0.985 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:15.645 > [win] n=410 t_end=210279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.978,0.004,0.018 state=CARRIED conf=0.984 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:16.160 > [win] n=411 t_end=210779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.971,0.004,0.024 state=CARRIED conf=0.978 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:16.657 > [win] n=412 t_end=211279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.948,0.004,0.047 state=CARRIED conf=0.966 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:17.151 > [win] n=413 t_end=211779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.910,0.013,0.076 state=CARRIED conf=0.943 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:17.654 > [win] n=414 t_end=212279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.941,0.006,0.053 state=CARRIED conf=0.933 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:18.156 > [win] n=415 t_end=212779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.948,0.003,0.049 state=CARRIED conf=0.933 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:18.659 > [win] n=416 t_end=213279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.953,0.005,0.042 state=CARRIED conf=0.947 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:19.164 > [win] n=417 t_end=213779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.982,0.004,0.014 state=CARRIED conf=0.961 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:19.665 > [win] n=418 t_end=214279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.961,0.009,0.030 state=CARRIED conf=0.965 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:20.147 > [win] n=419 t_end=214779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.952,0.025,0.023 state=CARRIED conf=0.965 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:20.667 > [win] n=420 t_end=215279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.971,0.012,0.017 state=CARRIED conf=0.961 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:21.169 > [win] n=421 t_end=215779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.935,0.025,0.040 state=CARRIED conf=0.953 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:21.669 > [win] n=422 t_end=216279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.940,0.024,0.035 state=CARRIED conf=0.949 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:34:22.174 > [win] n=423 t_end=216779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.933,0.027,0.040 state=CARRIED conf=0.936 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:22.676 > [win] n=424 t_end=217279 valid=1 raw=CARRIED base=ACCESS p=0.001,0.881,0.034,0.084 state=CARRIED conf=0.918 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:23.181 > [win] n=425 t_end=217779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.930,0.021,0.048 state=CARRIED conf=0.915 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:23.684 > [win] n=426 t_end=218279 valid=1 raw=CARRIED base=ACCESS p=0.000,0.902,0.030,0.068 state=CARRIED conf=0.904 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:24.120 > [win] n=427 t_end=218779 valid=1 raw=CARRIED base=ACCESS p=0.001,0.858,0.057,0.084 state=CARRIED conf=0.897 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:24.625 > [win] n=428 t_end=219279 valid=1 raw=CARRIED base=ACCESS p=0.001,0.870,0.057,0.072 state=CARRIED conf=0.877 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:34:25.129 > [win] n=429 t_end=219779 valid=1 raw=CARRIED base=ACCESS p=0.000,0.948,0.020,0.033 state=CARRIED conf=0.892 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:25.630 > [win] n=430 t_end=220279 valid=1 raw=CARRIED base=ACCESS p=0.004,0.676,0.254,0.066 state=CARRIED conf=0.831 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:34:26.128 > [win] n=431 t_end=220779 valid=1 raw=CARRIED base=ACCESS p=0.004,0.596,0.346,0.054 state=CARRIED conf=0.740 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:26.633 > [win] n=432 t_end=221279 valid=1 raw=CARRIED base=ACCESS p=0.004,0.551,0.408,0.037 state=CARRIED conf=0.608 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:34:27.133 > [win] n=433 t_end=221779 valid=1 raw=ACCESS base=STILL p=0.249,0.012,0.260,0.479 state=CARRIED conf=0.386 unc=1 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:27.637 > [win] n=434 t_end=222279 valid=1 raw=STILL base=STILL p=0.872,0.000,0.078,0.050 state=STILL conf=0.375 unc=1 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:27.637 > [event] seq=2009 t=222282 rtc-unset boot=50 STATE mode=RUN state=STILL conf=37 a=0 b=0
+13:34:28.141 > [win] n=435 t_end=222779 valid=1 raw=STILL base=STILL p=0.945,0.000,0.040,0.015 state=STILL conf=0.688 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:34:28.642 > [win] n=436 t_end=223279 valid=1 raw=STILL base=STILL p=0.944,0.000,0.039,0.017 state=STILL conf=0.920 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:34:29.141 > [win] n=437 t_end=223779 valid=1 raw=STILL base=STILL p=0.927,0.000,0.053,0.021 state=STILL conf=0.939 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:34:29.642 > [win] n=438 t_end=224279 valid=1 raw=STILL base=STILL p=0.931,0.000,0.049,0.020 state=STILL conf=0.934 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:34:30.143 > [win] n=439 t_end=224779 valid=1 raw=STILL base=STILL p=0.948,0.000,0.037,0.015 state=STILL conf=0.935 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:34:30.642 > [win] n=440 t_end=225279 valid=1 raw=STILL base=STILL p=0.924,0.000,0.050,0.026 state=STILL conf=0.935 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:31.143 > [win] n=441 t_end=225779 valid=1 raw=STILL base=STILL p=0.911,0.000,0.056,0.032 state=STILL conf=0.928 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:34:31.644 > [win] n=442 t_end=226279 valid=1 raw=STILL base=STILL p=0.842,0.000,0.099,0.058 state=STILL conf=0.893 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:34:32.147 > [win] n=443 t_end=226779 valid=1 raw=STILL base=STILL p=0.876,0.000,0.074,0.050 state=STILL conf=0.877 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:34:32.651 > [win] n=444 t_end=227279 valid=1 raw=STILL base=STILL p=0.880,0.000,0.075,0.044 state=STILL conf=0.866 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:33.153 > [win] n=445 t_end=227779 valid=1 raw=STILL base=STILL p=0.927,0.000,0.046,0.026 state=STILL conf=0.894 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:34:33.651 > [win] n=446 t_end=228279 valid=1 raw=STILL base=STILL p=0.901,0.000,0.061,0.037 state=STILL conf=0.903 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:34:34.154 > [win] n=447 t_end=228779 valid=1 raw=STILL base=STILL p=0.858,0.000,0.091,0.051 state=STILL conf=0.895 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:34:34.654 > [win] n=448 t_end=229279 valid=1 raw=STILL base=ACCESS p=0.627,0.001,0.155,0.217 state=STILL conf=0.796 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:35.152 > [win] n=449 t_end=229779 valid=1 raw=STILL base=ACCESS p=0.519,0.001,0.171,0.309 state=STILL conf=0.668 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:34:35.656 > [win] n=450 t_end=230279 valid=1 raw=STILL base=ACCESS p=0.542,0.001,0.152,0.305 state=STILL conf=0.563 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:34:36.158 > [win] n=451 t_end=230779 valid=1 raw=STILL base=ACCESS p=0.423,0.002,0.156,0.420 state=STILL conf=0.494 unc=1 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=122 lat_ms=19
+13:34:36.661 > [win] n=452 t_end=231279 valid=1 raw=ACCESS base=ACCESS p=0.419,0.002,0.155,0.423 state=STILL conf=0.461 unc=1 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=122 lat_ms=19
+13:34:37.162 > [win] n=453 t_end=231779 valid=1 raw=ACCESS base=ACCESS p=0.291,0.007,0.204,0.498 state=ACCESS conf=0.447 unc=1 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:37.162 > [event] seq=2010 t=231782 rtc-unset boot=50 STATE mode=RUN state=ACCESS conf=45 a=0 b=0
+13:34:37.668 > [win] n=454 t_end=232279 valid=1 raw=ACCESS base=ACCESS p=0.210,0.014,0.215,0.561 state=ACCESS conf=0.494 unc=1 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:38.173 > [win] n=455 t_end=232779 valid=1 raw=ACCESS base=ACCESS p=0.225,0.017,0.359,0.399 state=ACCESS conf=0.486 unc=1 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:38.658 > [win] n=456 t_end=233279 valid=1 raw=ACCESS base=ACCESS p=0.289,0.009,0.288,0.414 state=ACCESS conf=0.458 unc=1 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:39.155 > [win] n=457 t_end=233779 valid=1 raw=ACCESS base=ACCESS p=0.371,0.004,0.211,0.414 state=ACCESS conf=0.409 unc=1 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:34:39.658 > [win] n=458 t_end=234279 valid=1 raw=ACCESS base=ACCESS p=0.313,0.005,0.163,0.519 state=ACCESS conf=0.449 unc=1 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:40.159 > [win] n=459 t_end=234779 valid=1 raw=ACCESS base=ACCESS p=0.269,0.004,0.104,0.623 state=ACCESS conf=0.519 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:40.661 > [win] n=460 t_end=235279 valid=1 raw=ACCESS base=ACCESS p=0.219,0.004,0.076,0.701 state=ACCESS conf=0.614 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:41.162 > [win] n=461 t_end=235779 valid=1 raw=ACCESS base=ACCESS p=0.299,0.003,0.100,0.598 state=ACCESS conf=0.641 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:34:41.664 > [win] n=462 t_end=236279 valid=1 raw=ACCESS base=ACCESS p=0.304,0.007,0.246,0.443 state=ACCESS conf=0.580 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:42.166 > [win] n=463 t_end=236779 valid=1 raw=ACCESS base=ACCESS p=0.151,0.024,0.202,0.623 state=ACCESS conf=0.554 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:42.669 > [win] n=464 t_end=237279 valid=1 raw=ACCESS base=ACCESS p=0.042,0.087,0.103,0.768 state=ACCESS conf=0.611 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:43.174 > [win] n=465 t_end=237779 valid=1 raw=ACCESS base=ACCESS p=0.123,0.035,0.206,0.636 state=ACCESS conf=0.676 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:43.675 > [win] n=466 t_end=238279 valid=1 raw=ACCESS base=ACCESS p=0.056,0.147,0.316,0.481 state=ACCESS conf=0.628 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:44.178 > [win] n=467 t_end=238779 valid=1 raw=ACCESS base=ACCESS p=0.055,0.159,0.358,0.429 state=ACCESS conf=0.515 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:44.681 > [win] n=468 t_end=239279 valid=1 raw=ROUGH base=ACCESS p=0.071,0.117,0.461,0.351 state=ACCESS conf=0.420 unc=1 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:34:45.124 > [win] n=469 t_end=239779 valid=1 raw=ROUGH base=ACCESS p=0.030,0.254,0.527,0.189 state=ROUGH conf=0.448 unc=1 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:45.186 > [event] seq=2011 t=239782 rtc-unset boot=50 STATE mode=RUN state=ROUGH conf=45 a=0 b=0
+13:34:45.625 > [win] n=470 t_end=240279 valid=1 raw=ACCESS base=ACCESS p=0.195,0.015,0.200,0.589 state=ROUGH conf=0.396 unc=1 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:46.126 > [win] n=471 t_end=240779 valid=1 raw=STILL base=ACCESS p=0.507,0.001,0.155,0.336 state=STILL conf=0.244 unc=1 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:46.191 > [event] seq=2012 t=240782 rtc-unset boot=50 STATE mode=RUN state=STILL conf=24 a=0 b=0
+13:34:46.629 > [win] n=472 t_end=241279 valid=1 raw=ACCESS base=ACCESS p=0.254,0.009,0.202,0.535 state=ACCESS conf=0.487 unc=1 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:46.691 > [event] seq=2013 t=241283 rtc-unset boot=50 STATE mode=RUN state=ACCESS conf=49 a=0 b=0
+13:34:47.132 > [win] n=473 t_end=241779 valid=1 raw=ACCESS base=ACCESS p=0.207,0.016,0.232,0.545 state=ACCESS conf=0.472 unc=1 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:47.636 > [win] n=474 t_end=242279 valid=1 raw=ACCESS base=ACCESS p=0.287,0.008,0.246,0.458 state=ACCESS conf=0.513 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:48.140 > [win] n=475 t_end=242779 valid=1 raw=ACCESS base=ACCESS p=0.295,0.007,0.223,0.475 state=ACCESS conf=0.493 unc=1 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:48.643 > [win] n=476 t_end=243279 valid=1 raw=STILL base=STILL p=0.868,0.000,0.081,0.051 state=ACCESS conf=0.328 unc=1 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:34:49.145 > [win] n=477 t_end=243779 valid=1 raw=STILL base=STILL p=0.925,0.000,0.049,0.025 state=STILL conf=0.696 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:49.145 > [event] seq=2014 t=243782 rtc-unset boot=50 STATE mode=RUN state=STILL conf=70 a=0 b=0
+13:34:49.648 > [win] n=478 t_end=244279 valid=1 raw=STILL base=STILL p=0.930,0.000,0.047,0.023 state=STILL conf=0.908 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:34:50.152 > [win] n=479 t_end=244779 valid=1 raw=STILL base=STILL p=0.952,0.000,0.033,0.015 state=STILL conf=0.936 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:34:50.657 > [win] n=480 t_end=245279 valid=1 raw=STILL base=STILL p=0.968,0.000,0.022,0.010 state=STILL conf=0.950 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:51.160 > [win] n=481 t_end=245779 valid=1 raw=STILL base=STILL p=0.961,0.000,0.028,0.011 state=STILL conf=0.960 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:34:51.666 > [win] n=482 t_end=246279 valid=1 raw=STILL base=STILL p=0.961,0.000,0.028,0.011 state=STILL conf=0.963 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:34:52.167 > [win] n=483 t_end=246779 valid=1 raw=STILL base=STILL p=0.951,0.000,0.035,0.014 state=STILL conf=0.958 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:34:52.667 > [win] n=484 t_end=247279 valid=1 raw=STILL base=STILL p=0.937,0.000,0.044,0.019 state=STILL conf=0.950 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:34:53.168 > [win] n=485 t_end=247779 valid=1 raw=STILL base=STILL p=0.944,0.000,0.040,0.016 state=STILL conf=0.944 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:34:53.672 > [win] n=486 t_end=248279 valid=1 raw=STILL base=STILL p=0.946,0.000,0.038,0.017 state=STILL conf=0.942 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:34:54.170 > [win] n=487 t_end=248779 valid=1 raw=STILL base=STILL p=0.932,0.000,0.047,0.021 state=STILL conf=0.940 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:34:54.673 > [win] n=488 t_end=249279 valid=1 raw=STILL base=STILL p=0.940,0.000,0.042,0.017 state=STILL conf=0.939 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:55.172 > [win] n=489 t_end=249779 valid=1 raw=STILL base=STILL p=0.926,0.000,0.054,0.020 state=STILL conf=0.933 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:34:55.676 > [win] n=490 t_end=250279 valid=1 raw=STILL base=STILL p=0.936,0.000,0.047,0.017 state=STILL conf=0.934 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:34:56.178 > [win] n=491 t_end=250779 valid=1 raw=STILL base=STILL p=0.933,0.000,0.049,0.018 state=STILL conf=0.932 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:34:56.679 > [win] n=492 t_end=251279 valid=1 raw=STILL base=STILL p=0.939,0.000,0.045,0.017 state=STILL conf=0.936 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:57.181 > [win] n=493 t_end=251779 valid=1 raw=STILL base=STILL p=0.952,0.000,0.033,0.015 state=STILL conf=0.941 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:34:57.680 > [win] n=494 t_end=252279 valid=1 raw=STILL base=STILL p=0.955,0.000,0.031,0.014 state=STILL conf=0.949 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:34:58.183 > [win] n=495 t_end=252779 valid=1 raw=STILL base=STILL p=0.935,0.000,0.044,0.021 state=STILL conf=0.948 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:34:58.684 > [win] n=496 t_end=253279 valid=1 raw=STILL base=STILL p=0.960,0.000,0.028,0.012 state=STILL conf=0.950 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:34:59.123 > [win] n=497 t_end=253779 valid=1 raw=STILL base=STILL p=0.950,0.000,0.035,0.015 state=STILL conf=0.949 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:34:59.628 > [win] n=498 t_end=254279 valid=1 raw=STILL base=STILL p=0.949,0.000,0.036,0.015 state=STILL conf=0.953 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:00.134 > [win] n=499 t_end=254779 valid=1 raw=STILL base=STILL p=0.942,0.000,0.040,0.018 state=STILL conf=0.947 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:00.624 > [win] n=500 t_end=255279 valid=1 raw=STILL base=STILL p=0.925,0.000,0.052,0.022 state=STILL conf=0.939 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:01.165 > [win] n=501 t_end=255779 valid=1 raw=STILL base=STILL p=0.907,0.000,0.066,0.027 state=STILL conf=0.925 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:35:01.659 > [win] n=502 t_end=256279 valid=1 raw=STILL base=STILL p=0.917,0.000,0.058,0.025 state=STILL conf=0.917 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:02.162 > [win] n=503 t_end=256779 valid=1 raw=STILL base=STILL p=0.920,0.000,0.055,0.025 state=STILL conf=0.915 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:02.676 > [win] n=504 t_end=257279 valid=1 raw=STILL base=STILL p=0.933,0.000,0.045,0.022 state=STILL conf=0.923 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=19
+13:35:03.124 > [win] n=505 t_end=257779 valid=1 raw=STILL base=STILL p=0.938,0.000,0.042,0.020 state=STILL conf=0.930 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:03.624 > [win] n=506 t_end=258279 valid=1 raw=STILL base=STILL p=0.930,0.000,0.048,0.022 state=STILL conf=0.933 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:04.134 > [win] n=507 t_end=258779 valid=1 raw=STILL base=STILL p=0.947,0.000,0.036,0.017 state=STILL conf=0.938 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:04.647 > [win] n=508 t_end=259279 valid=1 raw=STILL base=STILL p=0.920,0.000,0.055,0.025 state=STILL conf=0.932 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:05.133 > [win] n=509 t_end=259779 valid=1 raw=STILL base=STILL p=0.944,0.000,0.039,0.017 state=STILL conf=0.937 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:35:05.639 > [win] n=510 t_end=260279 valid=1 raw=STILL base=STILL p=0.947,0.000,0.036,0.018 state=STILL conf=0.937 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:35:06.142 > [win] n=511 t_end=260779 valid=1 raw=STILL base=STILL p=0.914,0.000,0.059,0.028 state=STILL conf=0.935 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:35:06.645 > [win] n=512 t_end=261279 valid=1 raw=STILL base=STILL p=0.928,0.000,0.049,0.023 state=STILL conf=0.929 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:35:07.150 > [win] n=513 t_end=261779 valid=1 raw=STILL base=STILL p=0.924,0.000,0.051,0.025 state=STILL conf=0.922 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:35:07.652 > [win] n=514 t_end=262279 valid=1 raw=STILL base=STILL p=0.926,0.000,0.051,0.023 state=STILL conf=0.926 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:35:08.155 > [win] n=515 t_end=262779 valid=1 raw=STILL base=STILL p=0.944,0.000,0.040,0.016 state=STILL conf=0.932 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:08.662 > [win] n=516 t_end=263279 valid=1 raw=STILL base=STILL p=0.957,0.000,0.032,0.011 state=STILL conf=0.943 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:09.163 > [win] n=517 t_end=263779 valid=1 raw=STILL base=STILL p=0.949,0.000,0.037,0.014 state=STILL conf=0.950 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:35:09.666 > [win] n=518 t_end=264279 valid=1 raw=STILL base=STILL p=0.944,0.000,0.041,0.016 state=STILL conf=0.950 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:35:10.169 > [win] n=519 t_end=264779 valid=1 raw=STILL base=STILL p=0.945,0.000,0.039,0.016 state=STILL conf=0.946 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:10.670 > [win] n=520 t_end=265279 valid=1 raw=STILL base=STILL p=0.939,0.000,0.044,0.018 state=STILL conf=0.943 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:11.174 > [win] n=521 t_end=265779 valid=1 raw=STILL base=STILL p=0.964,0.000,0.026,0.010 state=STILL conf=0.949 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:11.677 > [win] n=522 t_end=266279 valid=1 raw=STILL base=STILL p=0.975,0.000,0.018,0.007 state=STILL conf=0.959 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:12.179 > [win] n=523 t_end=266779 valid=1 raw=STILL base=STILL p=0.965,0.000,0.026,0.009 state=STILL conf=0.968 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:35:12.677 > [win] n=524 t_end=267279 valid=1 raw=STILL base=STILL p=0.965,0.000,0.025,0.010 state=STILL conf=0.968 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=19
+13:35:13.179 > [win] n=525 t_end=267779 valid=1 raw=STILL base=STILL p=0.953,0.000,0.034,0.014 state=STILL conf=0.961 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:35:13.684 > [win] n=526 t_end=268279 valid=1 raw=STILL base=STILL p=0.947,0.000,0.037,0.016 state=STILL conf=0.955 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:14.124 > [win] n=527 t_end=268779 valid=1 raw=STILL base=STILL p=0.959,0.000,0.029,0.012 state=STILL conf=0.953 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:14.627 > [win] n=528 t_end=269279 valid=1 raw=STILL base=STILL p=0.966,0.000,0.024,0.010 state=STILL conf=0.957 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:15.130 > [win] n=529 t_end=269779 valid=1 raw=STILL base=STILL p=0.967,0.000,0.024,0.010 state=STILL conf=0.964 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:15.633 > [win] n=530 t_end=270279 valid=1 raw=STILL base=STILL p=0.952,0.000,0.034,0.015 state=STILL conf=0.962 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:16.136 > [win] n=531 t_end=270779 valid=1 raw=STILL base=STILL p=0.956,0.000,0.030,0.014 state=STILL conf=0.958 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:16.640 > [win] n=532 t_end=271279 valid=1 raw=STILL base=STILL p=0.932,0.000,0.046,0.022 state=STILL conf=0.946 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:17.143 > [win] n=533 t_end=271779 valid=1 raw=STILL base=STILL p=0.954,0.000,0.031,0.015 state=STILL conf=0.947 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:17.646 > [win] n=534 t_end=272279 valid=1 raw=STILL base=STILL p=0.962,0.000,0.026,0.012 state=STILL conf=0.949 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:18.134 > [win] n=535 t_end=272779 valid=1 raw=STILL base=STILL p=0.952,0.000,0.033,0.016 state=STILL conf=0.956 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:35:18.683 > [win] n=536 t_end=273279 valid=1 raw=STILL base=STILL p=0.967,0.000,0.023,0.010 state=STILL conf=0.960 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:19.175 > [win] n=537 t_end=273779 valid=1 raw=STILL base=ACCESS p=0.465,0.001,0.087,0.447 state=STILL conf=0.795 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:19.661 > [win] n=538 t_end=274279 valid=1 raw=CARRIED base=ACCESS p=0.002,0.807,0.129,0.063 state=STILL conf=0.478 unc=1 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:20.178 > [win] n=539 t_end=274779 valid=1 raw=ROUGH base=ROUGH p=0.037,0.024,0.917,0.023 state=ROUGH conf=0.377 unc=1 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:20.178 > [event] seq=2015 t=274782 rtc-unset boot=50 STATE mode=RUN state=ROUGH conf=38 a=0 b=0
+13:35:20.671 > [win] n=540 t_end=275279 valid=1 raw=ROUGH base=ROUGH p=0.040,0.111,0.725,0.123 state=ROUGH conf=0.590 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:21.171 > [win] n=541 t_end=275779 valid=1 raw=ROUGH base=ROUGH p=0.047,0.072,0.785,0.096 state=ROUGH conf=0.809 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:21.667 > [win] n=542 t_end=276279 valid=1 raw=ROUGH base=ROUGH p=0.021,0.124,0.802,0.053 state=ROUGH conf=0.771 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:22.152 > [win] n=543 t_end=276779 valid=1 raw=ROUGH base=ROUGH p=0.007,0.172,0.804,0.016 state=ROUGH conf=0.797 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:22.640 > [win] n=544 t_end=277279 valid=1 raw=ROUGH base=ROUGH p=0.007,0.298,0.661,0.034 state=ROUGH conf=0.756 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:23.154 > [win] n=545 t_end=277779 valid=1 raw=ROUGH base=ROUGH p=0.025,0.079,0.853,0.043 state=ROUGH conf=0.773 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:23.656 > [win] n=546 t_end=278279 valid=1 raw=ROUGH base=ROUGH p=0.033,0.020,0.930,0.017 state=ROUGH conf=0.815 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:35:24.158 > [win] n=547 t_end=278779 valid=1 raw=ROUGH base=ROUGH p=0.027,0.001,0.972,0.001 state=ROUGH conf=0.918 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:35:24.659 > [win] n=548 t_end=279279 valid=1 raw=ROUGH base=ROUGH p=0.018,0.002,0.979,0.001 state=ROUGH conf=0.960 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:35:25.163 > [win] n=549 t_end=279779 valid=1 raw=ROUGH base=ROUGH p=0.004,0.092,0.899,0.004 state=ROUGH conf=0.950 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:25.662 > [win] n=550 t_end=280279 valid=1 raw=ROUGH base=ACCESS p=0.004,0.028,0.966,0.001 state=ROUGH conf=0.948 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:26.164 > [win] n=551 t_end=280779 valid=1 raw=ROUGH base=ROUGH p=0.001,0.184,0.814,0.001 state=ROUGH conf=0.893 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:26.671 > [win] n=552 t_end=281279 valid=1 raw=ROUGH base=ROUGH p=0.001,0.000,0.999,0.000 state=ROUGH conf=0.926 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:35:27.179 > [win] n=553 t_end=281779 valid=1 raw=ROUGH base=ROUGH p=0.001,0.000,0.999,0.000 state=ROUGH conf=0.937 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:35:27.678 > [win] n=554 t_end=282279 valid=1 raw=ROUGH base=ROUGH p=0.001,0.000,0.999,0.000 state=ROUGH conf=0.999 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:35:28.180 > [win] n=555 t_end=282779 valid=1 raw=ROUGH base=ROUGH p=0.001,0.000,0.999,0.000 state=ROUGH conf=0.999 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:28.681 > [win] n=556 t_end=283279 valid=1 raw=STILL base=STILL p=0.459,0.003,0.280,0.259 state=ROUGH conf=0.759 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:29.185 > [win] n=557 t_end=283779 valid=1 raw=STILL base=STILL p=0.888,0.000,0.081,0.031 state=STILL conf=0.449 unc=1 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:29.185 > [event] seq=2016 t=283782 rtc-unset boot=50 STATE mode=RUN state=STILL conf=45 a=0 b=0
+13:35:29.683 > [win] n=558 t_end=284279 valid=1 raw=STILL base=STILL p=0.907,0.000,0.066,0.026 state=STILL conf=0.751 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:35:30.130 > [win] n=559 t_end=284779 valid=1 raw=STILL base=STILL p=0.916,0.000,0.058,0.026 state=STILL conf=0.904 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:30.640 > [win] n=560 t_end=285279 valid=1 raw=CARRIED base=ACCESS p=0.006,0.565,0.353,0.076 state=STILL conf=0.610 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:35:31.148 > [win] n=561 t_end=285779 valid=1 raw=ROUGH base=ROUGH p=0.003,0.168,0.824,0.004 state=ROUGH conf=0.412 unc=1 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:31.148 > [event] seq=2017 t=285782 rtc-unset boot=50 STATE mode=RUN state=ROUGH conf=41 a=0 b=0
+13:35:31.646 > [win] n=562 t_end=286279 valid=1 raw=CARRIED base=ROUGH p=0.002,0.495,0.495,0.009 state=CARRIED conf=0.409 unc=1 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=122 lat_ms=19
+13:35:31.646 > [event] seq=2018 t=286282 rtc-unset boot=50 STATE mode=RUN state=CARRIED conf=41 a=0 b=0
+13:35:32.146 > [win] n=563 t_end=286779 valid=1 raw=CARRIED base=ROUGH p=0.001,0.786,0.203,0.010 state=CARRIED conf=0.483 unc=1 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:32.650 > [win] n=564 t_end=287279 valid=1 raw=CARRIED base=ROUGH p=0.001,0.577,0.419,0.004 state=CARRIED conf=0.619 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:33.156 > [win] n=565 t_end=287779 valid=1 raw=STILL base=ACCESS p=0.624,0.001,0.138,0.237 state=CARRIED conf=0.454 unc=1 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:33.662 > [win] n=566 t_end=288279 valid=1 raw=STILL base=STILL p=0.946,0.000,0.035,0.019 state=STILL conf=0.523 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:33.662 > [event] seq=2019 t=288282 rtc-unset boot=50 STATE mode=RUN state=STILL conf=52 a=0 b=0
+13:35:34.150 > [win] n=567 t_end=288779 valid=1 raw=STILL base=STILL p=0.960,0.000,0.026,0.014 state=STILL conf=0.843 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:35:34.659 > [win] n=568 t_end=289279 valid=1 raw=STILL base=STILL p=0.951,0.000,0.032,0.016 state=STILL conf=0.952 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:35:35.147 > [win] n=569 t_end=289779 valid=1 raw=STILL base=STILL p=0.965,0.000,0.024,0.011 state=STILL conf=0.959 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:35.628 > [win] n=570 t_end=290279 valid=1 raw=STILL base=STILL p=0.941,0.000,0.041,0.018 state=STILL conf=0.952 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:36.129 > [win] n=571 t_end=290779 valid=1 raw=STILL base=STILL p=0.945,0.000,0.038,0.017 state=STILL conf=0.950 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:35:36.627 > [win] n=572 t_end=291279 valid=1 raw=STILL base=STILL p=0.953,0.000,0.033,0.014 state=STILL conf=0.946 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:35:37.182 > [win] n=573 t_end=291779 valid=1 raw=STILL base=STILL p=0.955,0.000,0.032,0.013 state=STILL conf=0.951 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:37.679 > [win] n=574 t_end=292279 valid=1 raw=STILL base=STILL p=0.964,0.000,0.025,0.010 state=STILL conf=0.957 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:35:38.181 > [win] n=575 t_end=292779 valid=1 raw=STILL base=STILL p=0.946,0.000,0.037,0.016 state=STILL conf=0.955 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:35:38.688 > [win] n=576 t_end=293279 valid=1 raw=STILL base=STILL p=0.952,0.000,0.033,0.016 state=STILL conf=0.954 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:39.128 > [win] n=577 t_end=293779 valid=1 raw=STILL base=STILL p=0.944,0.000,0.037,0.020 state=STILL conf=0.947 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:39.685 > [win] n=578 t_end=294279 valid=1 raw=STILL base=STILL p=0.920,0.000,0.051,0.029 state=STILL conf=0.939 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:40.152 > [win] n=579 t_end=294779 valid=1 raw=STILL base=STILL p=0.909,0.000,0.058,0.033 state=STILL conf=0.924 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:35:40.664 > [win] n=580 t_end=295279 valid=1 raw=STILL base=STILL p=0.917,0.000,0.054,0.029 state=STILL conf=0.915 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:41.162 > [win] n=581 t_end=295779 valid=1 raw=STILL base=STILL p=0.932,0.000,0.046,0.022 state=STILL conf=0.919 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:41.664 > [win] n=582 t_end=296279 valid=1 raw=STILL base=STILL p=0.954,0.000,0.033,0.014 state=STILL conf=0.934 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:42.170 > [win] n=583 t_end=296779 valid=1 raw=STILL base=STILL p=0.963,0.000,0.025,0.012 state=STILL conf=0.949 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:42.673 > [win] n=584 t_end=297279 valid=1 raw=STILL base=STILL p=0.945,0.000,0.038,0.018 state=STILL conf=0.954 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:43.172 > [win] n=585 t_end=297779 valid=1 raw=STILL base=STILL p=0.939,0.000,0.042,0.019 state=STILL conf=0.949 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:43.677 > [win] n=586 t_end=298279 valid=1 raw=STILL base=STILL p=0.936,0.000,0.043,0.021 state=STILL conf=0.940 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:44.179 > [win] n=587 t_end=298779 valid=1 raw=STILL base=STILL p=0.933,0.000,0.047,0.021 state=STILL conf=0.936 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:44.683 > [win] n=588 t_end=299279 valid=1 raw=STILL base=STILL p=0.947,0.000,0.038,0.015 state=STILL conf=0.939 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:45.186 > [win] n=589 t_end=299779 valid=1 raw=STILL base=STILL p=0.943,0.000,0.041,0.016 state=STILL conf=0.941 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:35:45.630 > [win] n=590 t_end=300279 valid=1 raw=STILL base=STILL p=0.920,0.000,0.056,0.024 state=STILL conf=0.937 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:46.129 > [win] n=591 t_end=300779 valid=1 raw=STILL base=STILL p=0.912,0.000,0.061,0.028 state=STILL conf=0.925 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:46.632 > [win] n=592 t_end=301279 valid=1 raw=STILL base=STILL p=0.878,0.000,0.083,0.039 state=STILL conf=0.903 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:47.142 > [win] n=593 t_end=301779 valid=1 raw=STILL base=STILL p=0.863,0.000,0.093,0.044 state=STILL conf=0.884 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:47.644 > [win] n=594 t_end=302279 valid=1 raw=STILL base=STILL p=0.914,0.000,0.059,0.026 state=STILL conf=0.885 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:48.150 > [win] n=595 t_end=302779 valid=1 raw=STILL base=STILL p=0.930,0.000,0.049,0.021 state=STILL conf=0.902 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:48.654 > [win] n=596 t_end=303279 valid=1 raw=STILL base=STILL p=0.959,0.000,0.029,0.012 state=STILL conf=0.934 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=19
+13:35:49.156 > [win] n=597 t_end=303779 valid=1 raw=STILL base=STILL p=0.970,0.000,0.022,0.008 state=STILL conf=0.953 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:35:49.646 > [win] n=598 t_end=304279 valid=1 raw=STILL base=STILL p=0.980,0.000,0.015,0.005 state=STILL conf=0.969 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:50.152 > [win] n=599 t_end=304779 valid=1 raw=STILL base=STILL p=0.980,0.000,0.015,0.005 state=STILL conf=0.976 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:35:50.654 > [win] n=600 t_end=305279 valid=1 raw=STILL base=STILL p=0.982,0.000,0.014,0.004 state=STILL conf=0.980 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:51.161 > [win] n=601 t_end=305779 valid=1 raw=STILL base=STILL p=0.970,0.000,0.022,0.008 state=STILL conf=0.977 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:51.672 > [win] n=602 t_end=306279 valid=1 raw=STILL base=STILL p=0.967,0.000,0.025,0.008 state=STILL conf=0.973 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:52.186 > [win] n=603 t_end=306779 valid=1 raw=STILL base=STILL p=0.942,0.000,0.042,0.016 state=STILL conf=0.960 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:52.628 > [win] n=604 t_end=307279 valid=1 raw=STILL base=STILL p=0.929,0.000,0.050,0.020 state=STILL conf=0.946 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:53.187 > [win] n=605 t_end=307779 valid=1 raw=STILL base=STILL p=0.950,0.000,0.035,0.015 state=STILL conf=0.941 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:53.627 > [win] n=606 t_end=308279 valid=1 raw=STILL base=STILL p=0.951,0.000,0.033,0.017 state=STILL conf=0.944 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:35:54.132 > [win] n=607 t_end=308779 valid=1 raw=STILL base=STILL p=0.959,0.000,0.028,0.013 state=STILL conf=0.954 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:35:54.635 > [win] n=608 t_end=309279 valid=1 raw=STILL base=STILL p=0.957,0.000,0.030,0.013 state=STILL conf=0.956 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:55.140 > [win] n=609 t_end=309779 valid=1 raw=STILL base=STILL p=0.947,0.000,0.035,0.017 state=STILL conf=0.955 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:35:55.644 > [win] n=610 t_end=310279 valid=1 raw=STILL base=STILL p=0.957,0.000,0.030,0.013 state=STILL conf=0.954 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:35:56.150 > [win] n=611 t_end=310779 valid=1 raw=STILL base=STILL p=0.967,0.000,0.023,0.010 state=STILL conf=0.957 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:56.654 > [win] n=612 t_end=311279 valid=1 raw=STILL base=STILL p=0.958,0.000,0.029,0.013 state=STILL conf=0.961 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:35:57.155 > [win] n=613 t_end=311779 valid=1 raw=STILL base=STILL p=0.942,0.000,0.040,0.019 state=STILL conf=0.956 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:57.663 > [win] n=614 t_end=312279 valid=1 raw=STILL base=STILL p=0.946,0.000,0.038,0.016 state=STILL conf=0.949 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:58.143 > [win] n=615 t_end=312779 valid=1 raw=STILL base=STILL p=0.921,0.000,0.056,0.023 state=STILL conf=0.936 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:35:58.631 > [win] n=616 t_end=313279 valid=1 raw=STILL base=STILL p=0.942,0.000,0.042,0.017 state=STILL conf=0.936 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:35:59.172 > [win] n=617 t_end=313779 valid=1 raw=STILL base=STILL p=0.937,0.000,0.045,0.018 state=STILL conf=0.933 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:35:59.679 > [win] n=618 t_end=314279 valid=1 raw=STILL base=STILL p=0.937,0.000,0.044,0.018 state=STILL conf=0.939 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:00.171 > [win] n=619 t_end=314779 valid=1 raw=STILL base=STILL p=0.932,0.000,0.047,0.020 state=STILL conf=0.936 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:00.668 > [win] n=620 t_end=315279 valid=1 raw=STILL base=STILL p=0.928,0.000,0.048,0.023 state=STILL conf=0.933 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:36:01.180 > [win] n=621 t_end=315779 valid=1 raw=STILL base=STILL p=0.939,0.000,0.042,0.019 state=STILL conf=0.933 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:01.629 > [win] n=622 t_end=316279 valid=1 raw=STILL base=STILL p=0.908,0.000,0.064,0.029 state=STILL conf=0.925 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:02.186 > [win] n=623 t_end=316779 valid=1 raw=STILL base=STILL p=0.931,0.000,0.049,0.020 state=STILL conf=0.926 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:36:02.627 > [win] n=624 t_end=317279 valid=1 raw=STILL base=STILL p=0.942,0.000,0.042,0.017 state=STILL conf=0.927 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:36:03.185 > [win] n=625 t_end=317779 valid=1 raw=STILL base=STILL p=0.956,0.000,0.032,0.012 state=STILL conf=0.943 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:36:03.689 > [win] n=626 t_end=318279 valid=1 raw=STILL base=STILL p=0.974,0.000,0.018,0.008 state=STILL conf=0.957 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:36:04.129 > [win] n=627 t_end=318779 valid=1 raw=STILL base=STILL p=0.975,0.000,0.018,0.007 state=STILL conf=0.968 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:04.636 > [win] n=628 t_end=319279 valid=1 raw=STILL base=STILL p=0.976,0.000,0.018,0.007 state=STILL conf=0.975 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:36:05.141 > [win] n=629 t_end=319779 valid=1 raw=STILL base=STILL p=0.980,0.000,0.015,0.005 state=STILL conf=0.977 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:05.640 > [win] n=630 t_end=320279 valid=1 raw=STILL base=STILL p=0.980,0.000,0.015,0.005 state=STILL conf=0.979 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:06.139 > [win] n=631 t_end=320779 valid=1 raw=STILL base=STILL p=0.978,0.000,0.017,0.005 state=STILL conf=0.979 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:36:06.650 > [win] n=632 t_end=321279 valid=1 raw=STILL base=STILL p=0.980,0.000,0.016,0.005 state=STILL conf=0.979 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:36:07.156 > [win] n=633 t_end=321779 valid=1 raw=STILL base=STILL p=0.969,0.000,0.022,0.009 state=STILL conf=0.975 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:36:07.663 > [win] n=634 t_end=322279 valid=1 raw=STILL base=STILL p=0.966,0.000,0.024,0.010 state=STILL conf=0.971 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:08.154 > [win] n=635 t_end=322779 valid=1 raw=STILL base=STILL p=0.964,0.000,0.026,0.010 state=STILL conf=0.966 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:08.666 > [win] n=636 t_end=323279 valid=1 raw=STILL base=STILL p=0.968,0.000,0.023,0.009 state=STILL conf=0.966 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:36:09.156 > [win] n=637 t_end=323779 valid=1 raw=STILL base=STILL p=0.963,0.000,0.027,0.010 state=STILL conf=0.965 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:09.637 > [win] n=638 t_end=324279 valid=1 raw=STILL base=STILL p=0.952,0.000,0.034,0.014 state=STILL conf=0.961 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:36:10.145 > [win] n=639 t_end=324779 valid=1 raw=STILL base=STILL p=0.959,0.000,0.030,0.012 state=STILL conf=0.958 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:10.647 > [win] n=640 t_end=325279 valid=1 raw=STILL base=STILL p=0.947,0.000,0.039,0.014 state=STILL conf=0.953 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:36:11.128 > [win] n=641 t_end=325779 valid=1 raw=STILL base=STILL p=0.970,0.000,0.022,0.008 state=STILL conf=0.958 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:36:11.689 > [win] n=642 t_end=326279 valid=1 raw=STILL base=STILL p=0.978,0.000,0.016,0.006 state=STILL conf=0.965 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:12.168 > [win] n=643 t_end=326779 valid=1 raw=STILL base=STILL p=0.982,0.000,0.013,0.005 state=STILL conf=0.977 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:12.670 > [win] n=644 t_end=327279 valid=1 raw=STILL base=STILL p=0.985,0.000,0.011,0.004 state=STILL conf=0.982 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:36:13.170 > [win] n=645 t_end=327779 valid=1 raw=STILL base=STILL p=0.989,0.000,0.008,0.003 state=STILL conf=0.985 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:13.678 > [win] n=646 t_end=328279 valid=1 raw=STILL base=STILL p=0.988,0.000,0.008,0.003 state=STILL conf=0.987 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:36:14.181 > [win] n=647 t_end=328779 valid=1 raw=STILL base=STILL p=0.978,0.000,0.015,0.006 state=STILL conf=0.985 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:14.629 > [win] n=648 t_end=329279 valid=1 raw=STILL base=STILL p=0.982,0.000,0.013,0.005 state=STILL conf=0.983 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:36:15.188 > [win] n=649 t_end=329779 valid=1 raw=STILL base=STILL p=0.975,0.000,0.018,0.007 state=STILL conf=0.978 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:36:15.629 > [win] n=650 t_end=330279 valid=1 raw=STILL base=STILL p=0.969,0.000,0.022,0.009 state=STILL conf=0.975 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:36:16.133 > [win] n=651 t_end=330779 valid=1 raw=STILL base=STILL p=0.968,0.000,0.022,0.009 state=STILL conf=0.970 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:16.634 > [win] n=652 t_end=331279 valid=1 raw=STILL base=STILL p=0.957,0.000,0.030,0.013 state=STILL conf=0.965 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:36:17.136 > [win] n=653 t_end=331779 valid=1 raw=STILL base=STILL p=0.956,0.000,0.030,0.013 state=STILL conf=0.961 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:17.639 > [win] n=654 t_end=332279 valid=1 raw=STILL base=STILL p=0.970,0.000,0.021,0.009 state=STILL conf=0.961 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:18.139 > [win] n=655 t_end=332779 valid=1 raw=STILL base=STILL p=0.961,0.000,0.028,0.011 state=STILL conf=0.963 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:18.636 > [win] n=656 t_end=333279 valid=1 raw=STILL base=STILL p=0.978,0.000,0.016,0.006 state=STILL conf=0.970 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:36:19.142 > [win] n=657 t_end=333779 valid=1 raw=STILL base=STILL p=0.970,0.000,0.023,0.008 state=STILL conf=0.970 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:36:19.640 > [win] n=658 t_end=334279 valid=1 raw=STILL base=STILL p=0.958,0.000,0.031,0.011 state=STILL conf=0.969 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:36:20.143 > [win] n=659 t_end=334779 valid=1 raw=STILL base=STILL p=0.962,0.000,0.029,0.009 state=STILL conf=0.963 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:36:20.639 > [win] n=660 t_end=335279 valid=1 raw=STILL base=STILL p=0.959,0.000,0.030,0.011 state=STILL conf=0.960 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:36:21.137 > [win] n=661 t_end=335779 valid=1 raw=STILL base=STILL p=0.970,0.000,0.022,0.008 state=STILL conf=0.964 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:21.683 > [win] n=662 t_end=336279 valid=1 raw=STILL base=STILL p=0.969,0.000,0.023,0.008 state=STILL conf=0.966 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:36:22.182 > [win] n=663 t_end=336779 valid=1 raw=STILL base=STILL p=0.966,0.000,0.024,0.010 state=STILL conf=0.968 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:36:22.687 > [win] n=664 t_end=337279 valid=1 raw=STILL base=STILL p=0.972,0.000,0.020,0.008 state=STILL conf=0.969 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:36:23.137 > [win] n=665 t_end=337779 valid=1 raw=STILL base=STILL p=0.970,0.000,0.022,0.008 state=STILL conf=0.969 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:36:23.641 > [win] n=666 t_end=338279 valid=1 raw=STILL base=STILL p=0.957,0.000,0.031,0.011 state=STILL conf=0.966 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:24.143 > [win] n=667 t_end=338779 valid=1 raw=STILL base=STILL p=0.972,0.000,0.021,0.007 state=STILL conf=0.966 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:24.642 > [win] n=668 t_end=339279 valid=1 raw=STILL base=STILL p=0.970,0.000,0.023,0.007 state=STILL conf=0.967 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=19
+13:36:25.144 > [win] n=669 t_end=339779 valid=1 raw=STILL base=STILL p=0.976,0.000,0.018,0.006 state=STILL conf=0.973 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:25.647 > [win] n=670 t_end=340279 valid=1 raw=STILL base=STILL p=0.981,0.000,0.014,0.004 state=STILL conf=0.976 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:36:26.153 > [win] n=671 t_end=340779 valid=1 raw=STILL base=STILL p=0.971,0.000,0.022,0.007 state=STILL conf=0.976 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:26.657 > [win] n=672 t_end=341279 valid=1 raw=STILL base=STILL p=0.978,0.000,0.016,0.006 state=STILL conf=0.977 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:36:27.160 > [win] n=673 t_end=341779 valid=1 raw=STILL base=STILL p=0.974,0.000,0.019,0.007 state=STILL conf=0.974 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:27.662 > [win] n=674 t_end=342279 valid=1 raw=STILL base=STILL p=0.974,0.000,0.019,0.007 state=STILL conf=0.975 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:28.171 > [win] n=675 t_end=342779 valid=1 raw=STILL base=STILL p=0.977,0.000,0.017,0.006 state=STILL conf=0.975 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:36:28.671 > [win] n=676 t_end=343279 valid=1 raw=STILL base=STILL p=0.969,0.000,0.022,0.008 state=STILL conf=0.973 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:36:29.184 > [win] n=677 t_end=343779 valid=1 raw=STILL base=STILL p=0.978,0.000,0.017,0.006 state=STILL conf=0.975 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:36:29.687 > [win] n=678 t_end=344279 valid=1 raw=STILL base=STILL p=0.960,0.000,0.029,0.011 state=STILL conf=0.969 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:30.189 > [win] n=679 t_end=344779 valid=1 raw=STILL base=STILL p=0.952,0.000,0.035,0.013 state=STILL conf=0.963 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:36:30.631 > [win] n=680 t_end=345279 valid=1 raw=STILL base=STILL p=0.965,0.000,0.026,0.009 state=STILL conf=0.959 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:36:31.133 > [win] n=681 t_end=345779 valid=1 raw=STILL base=STILL p=0.982,0.000,0.014,0.004 state=STILL conf=0.966 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=18
+13:36:31.634 > [win] n=682 t_end=346279 valid=1 raw=STILL base=STILL p=0.986,0.000,0.011,0.003 state=STILL conf=0.978 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:32.135 > [win] n=683 t_end=346779 valid=1 raw=STILL base=STILL p=0.979,0.000,0.016,0.005 state=STILL conf=0.982 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:32.638 > [win] n=684 t_end=347279 valid=1 raw=STILL base=STILL p=0.982,0.000,0.014,0.004 state=STILL conf=0.982 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:36:33.140 > [win] n=685 t_end=347779 valid=1 raw=STILL base=STILL p=0.978,0.000,0.017,0.005 state=STILL conf=0.980 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:33.641 > [win] n=686 t_end=348279 valid=1 raw=STILL base=STILL p=0.973,0.000,0.021,0.007 state=STILL conf=0.977 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:34.144 > [win] n=687 t_end=348779 valid=1 raw=STILL base=STILL p=0.969,0.000,0.023,0.008 state=STILL conf=0.973 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:34.646 > [win] n=688 t_end=349279 valid=1 raw=STILL base=STILL p=0.965,0.000,0.026,0.009 state=STILL conf=0.969 unc=0 fault=0x0 bad=0/0 t_feat_us=3126 t_inf_us=123 lat_ms=19
+13:36:35.146 > [win] n=689 t_end=349779 valid=1 raw=STILL base=STILL p=0.970,0.000,0.023,0.008 state=STILL conf=0.968 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:35.655 > [win] n=690 t_end=350279 valid=1 raw=STILL base=STILL p=0.982,0.000,0.014,0.004 state=STILL conf=0.972 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:36.158 > [win] n=691 t_end=350779 valid=1 raw=STILL base=STILL p=0.978,0.000,0.017,0.005 state=STILL conf=0.977 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:36.655 > [win] n=692 t_end=351279 valid=1 raw=STILL base=STILL p=0.976,0.000,0.018,0.006 state=STILL conf=0.979 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:36:37.157 > [win] n=693 t_end=351779 valid=1 raw=STILL base=STILL p=0.969,0.000,0.023,0.008 state=STILL conf=0.974 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:36:37.660 > [win] n=694 t_end=352279 valid=1 raw=STILL base=STILL p=0.977,0.000,0.017,0.006 state=STILL conf=0.974 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:36:38.165 > [win] n=695 t_end=352779 valid=1 raw=STILL base=STILL p=0.964,0.000,0.026,0.010 state=STILL conf=0.970 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:38.666 > [win] n=696 t_end=353279 valid=1 raw=STILL base=STILL p=0.954,0.000,0.032,0.014 state=STILL conf=0.965 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:36:39.168 > [win] n=697 t_end=353779 valid=1 raw=STILL base=STILL p=0.956,0.000,0.030,0.014 state=STILL conf=0.958 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:39.674 > [win] n=698 t_end=354279 valid=1 raw=STILL base=STILL p=0.920,0.000,0.054,0.026 state=STILL conf=0.943 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:40.169 > [win] n=699 t_end=354779 valid=1 raw=STILL base=STILL p=0.907,0.000,0.063,0.029 state=STILL conf=0.928 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:40.671 > [win] n=700 t_end=355279 valid=1 raw=STILL base=STILL p=0.898,0.000,0.070,0.032 state=STILL conf=0.908 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:36:41.171 > [win] n=701 t_end=355779 valid=1 raw=STILL base=STILL p=0.917,0.000,0.058,0.026 state=STILL conf=0.907 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:41.674 > [win] n=702 t_end=356279 valid=1 raw=STILL base=STILL p=0.941,0.000,0.040,0.018 state=STILL conf=0.919 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:42.178 > [win] n=703 t_end=356779 valid=1 raw=STILL base=STILL p=0.929,0.000,0.048,0.023 state=STILL conf=0.929 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:42.678 > [win] n=704 t_end=357279 valid=1 raw=STILL base=STILL p=0.945,0.000,0.038,0.017 state=STILL conf=0.939 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:36:43.182 > [win] n=705 t_end=357779 valid=1 raw=STILL base=STILL p=0.931,0.000,0.048,0.021 state=STILL conf=0.935 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:36:43.630 > [win] n=706 t_end=358279 valid=1 raw=STILL base=STILL p=0.942,0.000,0.042,0.016 state=STILL conf=0.939 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:36:44.131 > [win] n=707 t_end=358779 valid=1 raw=STILL base=STILL p=0.952,0.000,0.035,0.013 state=STILL conf=0.942 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:44.637 > [win] n=708 t_end=359279 valid=1 raw=STILL base=STILL p=0.937,0.000,0.045,0.017 state=STILL conf=0.944 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:36:45.133 > [win] n=709 t_end=359779 valid=1 raw=STILL base=STILL p=0.954,0.000,0.032,0.014 state=STILL conf=0.948 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:45.645 > [win] n=710 t_end=360279 valid=1 raw=STILL base=STILL p=0.965,0.000,0.024,0.011 state=STILL conf=0.952 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:46.158 > [win] n=711 t_end=360779 valid=1 raw=STILL base=STILL p=0.970,0.000,0.022,0.009 state=STILL conf=0.963 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:36:46.665 > [win] n=712 t_end=361279 valid=1 raw=STILL base=STILL p=0.976,0.000,0.017,0.006 state=STILL conf=0.970 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:36:47.179 > [win] n=713 t_end=361779 valid=1 raw=STILL base=STILL p=0.960,0.000,0.029,0.011 state=STILL conf=0.968 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:36:47.670 > [win] n=714 t_end=362279 valid=1 raw=STILL base=STILL p=0.967,0.000,0.024,0.008 state=STILL conf=0.968 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:48.178 > [win] n=715 t_end=362779 valid=1 raw=STILL base=STILL p=0.964,0.000,0.027,0.008 state=STILL conf=0.964 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:48.677 > [win] n=716 t_end=363279 valid=1 raw=STILL base=STILL p=0.961,0.000,0.029,0.010 state=STILL conf=0.964 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:36:49.175 > [win] n=717 t_end=363779 valid=1 raw=STILL base=STILL p=0.972,0.000,0.021,0.007 state=STILL conf=0.966 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:36:49.677 > [win] n=718 t_end=364279 valid=1 raw=STILL base=STILL p=0.961,0.000,0.029,0.010 state=STILL conf=0.965 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:36:50.190 > [win] n=719 t_end=364779 valid=1 raw=STILL base=STILL p=0.966,0.000,0.025,0.009 state=STILL conf=0.966 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:50.654 > [win] n=720 t_end=365279 valid=1 raw=STILL base=STILL p=0.962,0.000,0.027,0.010 state=STILL conf=0.963 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:36:51.137 > [win] n=721 t_end=365779 valid=1 raw=STILL base=STILL p=0.967,0.000,0.024,0.010 state=STILL conf=0.965 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:51.640 > [win] n=722 t_end=366279 valid=1 raw=STILL base=STILL p=0.960,0.000,0.029,0.012 state=STILL conf=0.963 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:36:52.169 > [win] n=723 t_end=366779 valid=1 raw=STILL base=STILL p=0.952,0.000,0.033,0.015 state=STILL conf=0.959 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:52.682 > [win] n=724 t_end=367279 valid=1 raw=STILL base=STILL p=0.951,0.000,0.034,0.015 state=STILL conf=0.954 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:36:53.185 > [win] n=725 t_end=367779 valid=1 raw=STILL base=STILL p=0.946,0.000,0.036,0.017 state=STILL conf=0.950 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:53.686 > [win] n=726 t_end=368279 valid=1 raw=STILL base=STILL p=0.935,0.000,0.045,0.020 state=STILL conf=0.944 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:54.189 > [win] n=727 t_end=368779 valid=1 raw=STILL base=STILL p=0.954,0.000,0.033,0.012 state=STILL conf=0.945 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:36:54.690 > [win] n=728 t_end=369279 valid=1 raw=STILL base=STILL p=0.933,0.000,0.050,0.017 state=STILL conf=0.941 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:36:55.132 > [win] n=729 t_end=369779 valid=1 raw=STILL base=STILL p=0.928,0.000,0.053,0.019 state=STILL conf=0.938 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:55.693 > [win] n=730 t_end=370279 valid=1 raw=STILL base=STILL p=0.920,0.000,0.059,0.021 state=STILL conf=0.927 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:56.143 > [win] n=731 t_end=370779 valid=1 raw=STILL base=STILL p=0.918,0.000,0.061,0.021 state=STILL conf=0.922 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:36:56.659 > [win] n=732 t_end=371279 valid=1 raw=STILL base=STILL p=0.948,0.000,0.038,0.014 state=STILL conf=0.929 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:36:57.149 > [win] n=733 t_end=371779 valid=1 raw=STILL base=STILL p=0.952,0.000,0.035,0.013 state=STILL conf=0.939 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:36:57.645 > [win] n=734 t_end=372279 valid=1 raw=STILL base=STILL p=0.958,0.000,0.031,0.011 state=STILL conf=0.953 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:58.157 > [win] n=735 t_end=372779 valid=1 raw=STILL base=STILL p=0.964,0.000,0.026,0.010 state=STILL conf=0.958 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:36:58.661 > [win] n=736 t_end=373279 valid=1 raw=STILL base=STILL p=0.968,0.000,0.023,0.009 state=STILL conf=0.963 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=19
+13:36:59.163 > [win] n=737 t_end=373779 valid=1 raw=STILL base=STILL p=0.977,0.000,0.016,0.006 state=STILL conf=0.970 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=18
+13:36:59.670 > [win] n=738 t_end=374279 valid=1 raw=STILL base=STILL p=0.966,0.000,0.024,0.010 state=STILL conf=0.970 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:37:00.170 > [win] n=739 t_end=374779 valid=1 raw=STILL base=STILL p=0.974,0.000,0.018,0.008 state=STILL conf=0.972 unc=0 fault=0x0 bad=0/0 t_feat_us=3128 t_inf_us=123 lat_ms=18
+13:37:00.679 > [win] n=740 t_end=375279 valid=1 raw=STILL base=STILL p=0.966,0.000,0.025,0.009 state=STILL conf=0.969 unc=0 fault=0x0 bad=0/0 t_feat_us=3127 t_inf_us=123 lat_ms=19
+13:37:00.927 > infer log off
+13:37:00.991 > > infer
+13:37:01.372 > [infer] t=376012 active, model present (688210ce), windows 741: valid 741, classified 741, rejected 0 (imu 0, als 0, gap 0), results dropped 0
+13:37:01.372 > [infer] decisions: STILL 442, CARRIED 145, ROUGH 23, ACCESS 131
+13:37:01.372 > [infer] timing over the last 128 windows: features median 3127 us p95 3128 us max 3128 us; MLP median 123 us p95 123 us max 123 us
+13:37:01.436 > [infer] last window 741: valid, why: motion sd 0.001 g, jerk 0.04 m/s2, light 0.0 lux, prox 1023, tilt 0.0 deg
+13:37:01.436 > > ui
+13:37:01.814 > [ui] mode RUN, alarm off, muted no, climate ok, lcd ok; window-close -> feedback over 128 windows: median 18 ms p95 19 ms max 19 ms
+13:37:01.814 > > wifi stats
+13:37:02.193 > [wifi] stats: transfers=10 retries=0 stage1_err=0 stage2_err=0 int_timeouts=0 int_edges=28 rx=5 unsolicited=0
+13:37:02.193 > > diag mem
+13:37:02.571 > [diag mem] t=377214 heap_free=40944 heap_min=40928 console_rx_dropped=0
+13:37:02.571 > [diag mem] task            prio state    hwm_words cpu_permille
+13:37:02.571 > [diag mem] CLI                2 run            782            0
+13:37:02.572 > [diag mem] IDLE               0 ready          101          939
+13:37:02.572 > [diag mem] Sensor             5 blocked        369            5
+13:37:02.634 > [diag mem] Ui                 3 blocked        463           44
+13:37:02.634 > [diag mem] Log                1 blocked        860            0
+13:37:02.634 > [diag mem] Infer              4 blocked        880            9
+13:37:02.634 > [diag mem] Heartbeat          1 blocked        124            0
+13:37:02.635 > [diag mem] Env                2 blocked        306            1
+13:37:02.635 > [diag mem] Capture            3 blocked        693            0
+13:37:02.635 > [diag mem] Tmr Svc            2 blocked        206            0
+13:37:02.635 > > log 40
+13:37:03.011 > [log] flash OK, 1955 records (capacity 2048), boot 50, written 22, write errors 0, dropped 0
+13:37:03.012 > [log] seq=1980 t=595828 rtc-unset boot=49 MODE mode=RUN state=- conf=0 a=1 b=2
+13:37:03.012 > [log] seq=1981 t=598782 rtc-unset boot=49 STATE mode=RUN state=ROUGH conf=60 a=0 b=0
+13:37:03.012 > [log] seq=1982 t=598782 rtc-unset boot=49 ROUGH mode=RUN state=ROUGH conf=60 a=0 b=0
+13:37:03.074 > [log] seq=1983 t=599782 rtc-unset boot=49 STATE mode=RUN state=ACCESS conf=25 a=0 b=0
+13:37:03.074 > [log] seq=1984 t=603782 rtc-unset boot=49 STATE mode=RUN state=ROUGH conf=46 a=0 b=0
+13:37:03.074 > [log] seq=1985 t=605782 rtc-unset boot=49 STATE mode=RUN state=STILL conf=66 a=0 b=0
+13:37:03.074 > [log] seq=1986 t=661782 rtc-unset boot=49 STATE mode=RUN state=ROUGH conf=33 a=0 b=0
+13:37:03.075 > [log] seq=1987 t=670282 rtc-unset boot=49 STATE mode=RUN state=STILL conf=61 a=0 b=0
+13:37:03.075 > [log] seq=1988 t=719283 rtc-unset boot=49 STATE mode=RUN state=ACCESS conf=41 a=0 b=0
+13:37:03.075 > [log] seq=1989 t=725688 rtc-unset boot=49 MODE mode=DIAG state=- conf=0 a=4 b=1
+13:37:03.075 > [log] seq=1990 t=733184 rtc-unset boot=49 MODE mode=RUN state=- conf=0 a=1 b=4
+13:37:03.075 > [log] seq=1991 t=749283 rtc-unset boot=49 STATE mode=RUN state=ROUGH conf=30 a=0 b=0
+13:37:03.138 > [log] seq=1992 t=751283 rtc-unset boot=49 STATE mode=RUN state=CARRIED conf=43 a=0 b=0
+13:37:03.138 > [log] seq=1993 t=819782 rtc-unset boot=49 STATE mode=RUN state=STILL conf=23 a=0 b=0
+13:37:03.138 > [log] seq=1994 t=1017283 rtc-unset boot=49 STATE mode=RUN state=ROUGH conf=37 a=0 b=0
+13:37:03.138 > [log] seq=1995 t=1018282 rtc-unset boot=49 STATE mode=RUN state=ACCESS conf=26 a=0 b=0
+13:37:03.139 > [log] seq=1996 t=1028279 rtc-unset boot=49 FAULT mode=RUN state=- conf=0 a=1 b=0
+13:37:03.139 > [log] seq=1997 t=1030284 rtc-unset boot=49 FAULT mode=RUN state=- conf=0 a=0 b=1
+13:37:03.139 > [log] seq=1998 t=1789 rtc-unset boot=50 BOOT mode=BOOT state=- conf=0 a=67108864 b=0
+13:37:03.139 > [log] seq=1999 t=3789 rtc-unset boot=50 MODE mode=RUN state=- conf=0 a=1 b=0
+13:37:03.201 > [log] seq=2000 t=5792 rtc-unset boot=50 STATE mode=RUN state=ACCESS conf=100 a=0 b=0
+13:37:03.201 > [log] seq=2001 t=5792 rtc-unset boot=50 ACCESS mode=RUN state=ACCESS conf=100 a=0 b=0
+13:37:03.201 > [log] seq=2002 t=59283 rtc-unset boot=50 STATE mode=RUN state=CARRIED conf=29 a=0 b=0
+13:37:03.201 > [log] seq=2003 t=59782 rtc-unset boot=50 STATE mode=RUN state=ACCESS conf=30 a=0 b=0
+13:37:03.201 > [log] seq=2004 t=60282 rtc-unset boot=50 STATE mode=RUN state=STILL conf=38 a=0 b=0
+13:37:03.201 > [log] seq=2005 t=150282 rtc-unset boot=50 STATE mode=RUN state=ACCESS conf=53 a=0 b=0
+13:37:03.201 > [log] seq=2006 t=150282 rtc-unset boot=50 ACCESS mode=RUN state=ACCESS conf=53 a=0 b=0
+13:37:03.203 > [log] seq=2007 t=151283 rtc-unset boot=50 STATE mode=RUN state=ROUGH conf=36 a=0 b=0
+13:37:03.203 > [log] seq=2008 t=152282 rtc-unset boot=50 STATE mode=RUN state=CARRIED conf=67 a=0 b=0
+13:37:03.264 > [log] seq=2009 t=222282 rtc-unset boot=50 STATE mode=RUN state=STILL conf=37 a=0 b=0
+13:37:03.264 > [log] seq=2010 t=231782 rtc-unset boot=50 STATE mode=RUN state=ACCESS conf=45 a=0 b=0
+13:37:03.265 > [log] seq=2011 t=239782 rtc-unset boot=50 STATE mode=RUN state=ROUGH conf=45 a=0 b=0
+13:37:03.265 > [log] seq=2012 t=240782 rtc-unset boot=50 STATE mode=RUN state=STILL conf=24 a=0 b=0
+13:37:03.265 > [log] seq=2013 t=241283 rtc-unset boot=50 STATE mode=RUN state=ACCESS conf=49 a=0 b=0
+13:37:03.265 > [log] seq=2014 t=243782 rtc-unset boot=50 STATE mode=RUN state=STILL conf=70 a=0 b=0
+13:37:03.265 > [log] seq=2015 t=274782 rtc-unset boot=50 STATE mode=RUN state=ROUGH conf=38 a=0 b=0
+13:37:03.265 > [log] seq=2016 t=283782 rtc-unset boot=50 STATE mode=RUN state=STILL conf=45 a=0 b=0
+13:37:03.325 > [log] seq=2017 t=285782 rtc-unset boot=50 STATE mode=RUN state=ROUGH conf=41 a=0 b=0
+13:37:03.326 > [log] seq=2018 t=286282 rtc-unset boot=50 STATE mode=RUN state=CARRIED conf=41 a=0 b=0
+13:37:03.326 > [log] seq=2019 t=288282 rtc-unset boot=50 STATE mode=RUN state=STILL conf=52 a=0 b=0

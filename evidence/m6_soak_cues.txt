@@ -1,0 +1,60 @@
+# operator cues shown by tools/capture_m2.py (PC time, 2026-12-14)
+13:14:08.082 sent: wifi on
+13:14:09.520 sent: infer log on
+13:14:09.949 sent: diag mem
+13:14:10.420 cue: bag closed on the desk or floor, hands off (150 s)
+13:16:40.425 cue: stop
+13:16:40.426 cue: pick the bag up and put it on your back (10 s)
+13:16:50.436 cue: stop
+13:16:50.436 cue: walk normally with the bag on your back (120 s)
+13:18:50.454 cue: stop
+13:18:50.454 cue: put the bag down gently, hands off (10 s)
+13:19:00.458 cue: stop
+13:19:00.458 cue: hands off (60 s)
+13:20:00.476 cue: stop
+13:20:00.477 cue: dummy load: set the bag down hard / swing it (15 s)
+13:20:15.479 cue: stop
+13:20:15.479 cue: put it down, hands off (45 s)
+13:21:00.497 cue: stop
+13:21:00.497 cue: open the bag, reach in, rummage, close (15 s)
+13:21:15.516 cue: stop
+13:21:15.516 cue: hands off (45 s)
+13:22:00.523 cue: stop
+13:22:00.523 cue: hold LEFT ~1 s: arm GUARD (5 s)
+13:22:05.530 cue: stop
+13:22:05.530 cue: GUARD armed, hands off (30 s)
+13:22:35.546 cue: stop
+13:22:35.547 cue: open the bag, reach in: the alarm should sound - press any key once to stop it, close (15 s)
+13:22:50.567 cue: stop
+13:22:50.568 cue: hold LEFT ~1 s: disarm (back to RUN) (5 s)
+13:22:55.568 cue: stop
+13:22:55.569 cue: hands off (60 s)
+13:23:55.575 cue: stop
+13:23:55.575 sent: diag mem
+13:23:56.043 cue: dummy load: toss the bag onto a cushion/bed (<= 50 cm), pick it up, again (15 s)
+13:24:11.062 cue: stop
+13:24:11.062 cue: put it down, hands off (45 s)
+13:24:56.083 cue: stop
+13:24:56.083 cue: press UP (DIAG), RIGHT 4 times (pages), UP (back to RUN) (20 s)
+13:25:16.091 cue: stop
+13:25:16.096 cue: hold DOWN ~1 s (mute), then hold DOWN ~1 s again (unmute) (10 s)
+13:25:26.110 cue: stop
+13:25:26.110 cue: pick the bag up and put it on your back (10 s)
+13:25:36.127 cue: stop
+13:25:36.127 cue: walk normally (60 s)
+13:26:36.134 cue: stop
+13:26:36.134 cue: put the bag down gently, hands off (10 s)
+13:26:46.134 cue: stop
+13:26:46.134 cue: hands off until the end (180 s)
+13:29:46.154 cue: stop
+13:29:46.154 sent: infer log off
+13:29:46.565 sent: infer
+13:29:46.977 sent: ui
+13:29:47.358 sent: fault
+13:29:47.814 sent: wifi stats
+13:29:48.254 sent: i2c stats
+13:29:48.687 sent: diag mem
+13:29:49.156 sent: log 80
+13:29:50.146 sent: uptime
+13:29:50.522 sent: version
+13:30:20.480 answer: Did the board restart, freeze or stop updating the LCD at any time? (y/n, or what happened) -> n

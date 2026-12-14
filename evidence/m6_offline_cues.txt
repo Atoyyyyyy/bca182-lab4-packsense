@@ -1,0 +1,27 @@
+# operator cues shown by tools/capture_m2.py (PC time, 2026-12-14)
+13:31:30.006 sent: wifi off
+13:31:30.394 sent: infer log on
+13:31:30.822 cue: bag closed, hands off (Wi-Fi is off) (100 s)
+13:33:10.837 cue: stop
+13:33:10.837 cue: pick the bag up and put it on your back (10 s)
+13:33:20.845 cue: stop
+13:33:20.845 cue: walk normally (60 s)
+13:34:20.853 cue: stop
+13:34:20.853 cue: put the bag down gently, hands off (10 s)
+13:34:30.860 cue: stop
+13:34:30.862 cue: open the bag, reach in, rummage, close (15 s)
+13:34:45.868 cue: stop
+13:34:45.868 cue: hands off (30 s)
+13:35:15.887 cue: stop
+13:35:15.887 cue: dummy load: set the bag down hard / swing it (15 s)
+13:35:30.891 cue: stop
+13:35:30.891 cue: put it down, hands off until the end (90 s)
+13:37:00.894 cue: stop
+13:37:00.894 sent: infer log off
+13:37:01.305 sent: infer
+13:37:01.756 sent: ui
+13:37:02.134 sent: wifi stats
+13:37:02.508 sent: diag mem
+13:37:02.955 sent: log 40
+13:37:19.250 answer: Did the LCD keep showing the state (and change with what you did) the whole time? (y/n, or what happened) -> y
+13:37:24.724 answer: Video of the LCD recorded? (type: done / skip) -> skip
