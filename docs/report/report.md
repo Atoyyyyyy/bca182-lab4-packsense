@@ -279,7 +279,8 @@ Test procedures and scoring rules: `docs/test_plan.md`.
 
 ## 9. Privacy, safety and accessibility
 
-Summary of `docs/test_sheets/T9_checklist.md` (TODO (H): checked and signed):
+Summary of `docs/test_sheets/T9_checklist.md`, checked by the team on 2026-12-14
+(16 of 17 items ticked; P6, wiping the raw capture log on the board, is done last):
 no audio or images are recorded; the event log holds states, times and the
 bag's T/RH only; data files use operator codes, never names; nearby Wi-Fi
 network names are never logged; nothing is sent over a network. Rough-handling
@@ -312,5 +313,11 @@ Build and flash: `README.md` (*Getting started*). Third-party licenses:
 
 ## 12. Contributions
 
-TODO (H): who did what (also in `README.md`); every member must be able to
-explain the firmware, the model, the hardware roles and the results.
+| Member | Contributions |
+|---|---|
+| Sherie Grace L. Lupoz | recorded data, T1 tests, report |
+| Renato G. Beroy | firmware, ML model |
+| Binyusoph P. Sansarona | hardware checks, photos, soak test |
+
+Every member must be able to explain the firmware, the model, the hardware
+roles and the results. The detailed record is the commit history.

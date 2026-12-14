@@ -165,9 +165,9 @@ BCA182 Embedded Systems Programming, Lab Activity No. 4, MSU-IIT CCS (group subm
 
 | Member | GitHub | Contributions |
 |---|---|---|
-| Sherie Grace L. Lupoz | [@Rie07](https://github.com/Rie07) | TODO: fill in |
-| Renato G. Beroy | [@Atoyyyyyy](https://github.com/Atoyyyyyy) | TODO: fill in |
-| Binyusoph P. Sansarona | [@BinSan21](https://github.com/BinSan21) | TODO: fill in |
+| Sherie Grace L. Lupoz | [@Rie07](https://github.com/Rie07) | recorded data, T1 tests, report |
+| Renato G. Beroy | [@Atoyyyyyy](https://github.com/Atoyyyyyy) | firmware, ML model |
+| Binyusoph P. Sansarona | [@BinSan21](https://github.com/BinSan21) | hardware checks, photos, soak test |
 
 Every member must be able to explain the firmware, the model, the hardware roles
 and the results (PRD, milestone M7). The detailed record of who changed what is the

@@ -158,7 +158,7 @@ Filled in only from the logs named above.
 | T6 | (a) IMU / ALS / AHT faults shown, DEGRADED after 3 reads, recovered; 220 of 514 windows rejected while the IMU or ALS failed. (b) SD `NOT_PRESENT`. (c) Wi-Fi off/on: 76 windows in 38 s, all valid. (d) RESET → RUN. (e) hung Infer → IWDG reset, Infer named. AC-8 PASS | `m6_fault.log`, cues |
 | T7 | run 3: every action 10/10, max response 108 ms (press → echo median 71 ms, p95 95 ms). AC-5 PASS. Runs 1–2 (22/70, 67/70 done, all < 150 ms) are kept as `m6_keys_run1/2` | `t7_keys.py` |
 | T8 | all 5 pages confirmed by the operator, every verified module answered its console check. PASS | `m6_diag.log`, cues |
-| T9 | TODO (H) | checklist |
+| T9 | 16 of 17 items checked by the team on 2026-12-14; P6 (wipe the raw capture log) open | checklist |
 
 ## Improvements supported by the test data
 
